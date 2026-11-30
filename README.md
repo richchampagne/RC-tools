@@ -166,4 +166,6 @@ rcsum [/c list] [/d] [/e] [/mt:n] [/s] [/w] [/x] source [source ...]
 
 Copyright (c) 2026 Rich Champagne. All rights reserved.
 
-The source code isn't public. Redistribution, modification, reverse engineering and commercial use are not allowed without written permission.
+**Free to share:** copy the tools and pass them around as much as you like, as long as they stay unmodified and free.
+
+The source code isn't public. Selling, modifying or reverse engineering the tools isn't allowed without written permission.
