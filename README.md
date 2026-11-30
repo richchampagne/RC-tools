@@ -19,7 +19,7 @@ Most of the RC tools are written in **pure x64 assembly (NASM)**. There's no C r
 - **One file, no dependencies.** Copy the `.exe` anywhere and run it.
 - **Any file name works:** spaces, `% & ! ^ [ ] ( )`, apostrophes and full Unicode.
 - **Nothing is case-sensitive.** Matching, sorting and comparing all ignore case.
-- **Switches go before paths:** `rccopy /e /f source dest`.
+- **Switches go anywhere:** `rccopy /e /f source dest` and `rccopy source dest /e /f` both work. In RClnk they go before the target, because everything after it becomes the shortcut's arguments.
 - **A consistent color scheme,** with a slim cyan progress bar. `/w` turns all of it white.
 - **Clean stops:** `q` or `Ctrl+C` stops at once, deletes any half-written output, keeps what's finished, and exits with errorlevel 3.
 - **Real errorlevels** for scripts (`0` = ok, and every failure has its own number, listed in `/?`).
