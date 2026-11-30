@@ -34,24 +34,24 @@ Most of the RC tools are written in **pure x64 assembly (NASM)**. There's no C r
 
 RCmux rewrites video files without touching a single frame. It cleans them up, drops the tracks you don't want, adds subtitle files, and converts MP4 and Blu-ray/TV transport streams to MKV. It does all of this with its own Matroska writer, **rcebml ('First Light')**, written from scratch in assembly.
 
-- **116 KB**, about 14,000 lines of hand-written x64 assembly.
+- **117 KB**, about 14,000 lines of hand-written x64 assembly.
 - **Faster than mkvmerge** in testing: an 805 MB transport stream took 3.2 s against mkvmerge's 4.0 s.
 - **Packet-identical** to mkvmerge on the TS/M2TS test files (H.264, HEVC, MPEG-2, AAC, AC-3, E-AC-3, DTS-HD, TrueHD, MP3 and PGS): every packet has the same bytes, and decoding gives identical frames and audio.
 
 **Reads**
 - **Matroska / WebM:** `.mkv` `.mka` `.mks` `.mk3d` `.webm`
 - **MP4 / QuickTime:** `.mp4` `.m4v` `.m4a` `.mov`, including fragmented MP4, edit lists, Dolby Vision and HDR10 metadata
-- **MPEG-TS / Blu-ray M2TS:** `.ts` `.m2ts` `.mts`
+- **MPEG-TS / Blu-ray M2TS:** `.ts` `.m2ts` `.mts`, including Dolby Vision and HDR10 metadata
 - **Video:** H.264, HEVC, AV1, VP9, VP8, MPEG-2, MPEG-4
 - **Audio:** AAC, AC-3, E-AC-3, DTS / DTS-HD, TrueHD, FLAC, ALAC, Opus, MP3, MP2, LPCM
 - **Subtitles:** SRT, ASS/SSA, WebVTT, PGS, MP4 timed text
 
 **Dolby Vision and HDR**
-- **Dolby Vision goes through untouched:** the RPU in every frame, the enhancement layer of profile 7 files, and the Dolby Vision configuration record, so players and TVs still switch into Dolby Vision mode.
+- **Dolby Vision goes through untouched:** the RPU in every frame, the enhancement layer of profile 7 MKV and MP4 files, and the Dolby Vision configuration record, so players and TVs still switch into Dolby Vision mode.
 - **MP4 Dolby Vision** (`dvcC` / `dvvC` / `dvwC`) is converted into Matroska's Dolby Vision block addition mapping.
 - **HDR10** color data, mastering display and content light levels are kept, and HDR10+ metadata inside the video stream passes through untouched.
 - **The info view shows it at a glance,** for example `HEVC  3840x2160  23.976 fps  10-bit  HDR10  DV 8.1  dvhe.08.06  BL+RPU`.
-- *(Dolby Vision from TS/M2TS sources isn't supported yet; MKV and MP4 are.)*
+- **TS/M2TS Dolby Vision** is read from the stream's Dolby Vision descriptor, and HDR10 color, mastering display and light levels straight from the video stream. Single-layer files (profile 8, as from streaming and TV) come through complete. On UHD Blu-ray profile 7 discs the enhancement layer sits on its own PID and isn't merged in yet, so those come out as the base layer plus RPU.
 
 **Does**
 - **Info view:** `rcmux movie.mkv` shows the container, size, duration, title and writing app, plus every track grouped as video, audio and subtitles, with codec, resolution, frame rate, bit depth, channels, language and flags. Non-English tracks are flagged in red.
