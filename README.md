@@ -46,6 +46,13 @@ RCmux rewrites video files without touching a single frame. It cleans them up, d
 - **Audio:** AAC, AC-3, E-AC-3, DTS / DTS-HD, TrueHD, FLAC, ALAC, Opus, MP3, MP2, LPCM
 - **Subtitles:** SRT, ASS/SSA, WebVTT, PGS, MP4 timed text
 
+**Dolby Vision and HDR**
+- **Dolby Vision goes through untouched:** the RPU in every frame, the enhancement layer of profile 7 files, and the Dolby Vision configuration record, so players and TVs still switch into Dolby Vision mode.
+- **MP4 Dolby Vision** (`dvcC` / `dvvC` / `dvwC`) is converted into Matroska's Dolby Vision block addition mapping.
+- **HDR10** color data, mastering display and content light levels are kept, and HDR10+ metadata inside the video stream passes through untouched.
+- **The info view shows it at a glance,** for example `HEVC  3840x2160  23.976 fps  10-bit  HDR10  DV 8.1  dvhe.08.06  BL+RPU`.
+- *(Dolby Vision from TS/M2TS sources isn't supported yet; MKV and MP4 are.)*
+
 **Does**
 - **Info view:** `rcmux movie.mkv` shows the container, size, duration, title and writing app, plus every track grouped as video, audio and subtitles, with codec, resolution, frame rate, bit depth, channels, language and flags. Non-English tracks are flagged in red.
 - **Drop tracks right from the info view:** `a2 s3`, ranges like `s2-s20`, or `e` to drop everything that isn't English.
@@ -157,4 +164,4 @@ rcsum [/c list] [/d] [/e] [/mt:n] [/s] [/w] [/x] source [source ...]
 
 Copyright (c) 2026 Rich Champagne. All rights reserved.
 
-The source code isn't public.. yet.
+The source code isn't public. Redistribution, modification, reverse engineering and commercial use are not allowed without written permission.
