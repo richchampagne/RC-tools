@@ -58,7 +58,7 @@ RCmux rewrites video files without touching a single frame. It cleans them up, d
 - **Atmos and DTS-HD spotted from the audio itself:** the container only says E-AC-3, TrueHD or DTS, so RCmux reads the first frame of each of those tracks and shows `E-AC-3 Atmos`, `TrueHD Atmos`, `DTS:X`, `DTS-HD MA`, `DTS-HD HRA` or `DTS Express`. It takes one small read per track, so the info view stays instant.
 - **Drop tracks right from the info view:** `a2 s3`, ranges like `s2-s20`, or `e` to drop everything that isn't English.
 - **One of each, the best one:** the info view marks every track that isn't the best of its kind with a `-` after its number (`a2-`) and shows it in dark gray, and typing `-` (or `/d -`) drops them all. Audio is ranked by codec (TrueHD Atmos, DTS:X, TrueHD, DTS-HD MA, lossless, DTS-HD HRA, E-AC-3 Atmos, E-AC-3, DTS, AC-3, Opus, AAC) and then channels. For subtitles, SRT with SDH beats SDH in any other format, which beats plain SRT, then PGS; forced-only tracks win only when there's nothing else. English or `und` always comes first.
-- **SDH is spotted** from the hearing-impaired flag or "SDH", "CC" or "hearing" in the track name, and the kept track gets the flag, so it's still known after the names are stripped.
+- **SDH is spotted** from the hearing-impaired flag or "SDH", "CC" or "hearing" in the track name, for picking the best subtitle. Like every other flag except default, it isn't written to the output.
 - **A guard against dropping the last audio or video track** by accident.
 - **Default cleanup:**
   - strips track names, tags, chapters and attachments
