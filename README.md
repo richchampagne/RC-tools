@@ -9,7 +9,7 @@ Most of the RC tools are written in **pure x64 assembly (NASM)**. There's no C r
 | [**RCmux**](#rcmux) | Matroska / MP4 / M2TS remuxer and track editor | x64 assembly |
 | [**RCsum**](#rcsum) | File hashing, checking and duplicate killer | x64 assembly |
 | [**RCcopy**](#rccopy) | Multithreaded file copier and mover | x64 assembly |
-| [**RCdel**](#rcdel) | File and folder deleter | x64 assembly |
+| [**RCdel**](#rcdel) | File and folder deleter with wildcards | x64 assembly |
 | [**RClnk**](#rclnk) | Shortcut (.lnk) maker | x64 assembly |
 | [**RCflac**](#rcflac) | FLAC re-encoder with its own FLAC codec | x64 assembly |
 | [**RCseek**](#rcseek) | Soulseek client | C, native Win32 |
