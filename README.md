@@ -56,10 +56,11 @@ RCmux rewrites video files without touching a single frame. It cleans them up, d
 **Does**
 - **Info view:** `rcmux movie.mkv` shows the container, size, duration, title and writing app, plus every track grouped as video, audio and subtitles, with codec, resolution, frame rate, bit depth, channels, language and flags. Non-English tracks are flagged in red.
 - **Atmos and DTS-HD spotted from the audio itself:** the container only says E-AC-3, TrueHD or DTS, so RCmux reads the first frame of each of those tracks and shows `E-AC-3 Atmos`, `TrueHD Atmos`, `DTS:X`, `DTS-HD MA`, `DTS-HD HRA` or `DTS Express`. It takes one small read per track, so the info view stays instant.
-- **Drop tracks right from the info view:** `a2 s3`, ranges like `s2-s20`, or `e` to drop everything that isn't English.
+- **Drop tracks right from the info view:** `a2 s3`, ranges like `s2-s20`, or `e` to drop everything that isn't English. `left`, `right`, `down` or `up` there turns the video too.
 - **One of each, the best one:** the info view marks every track that isn't the best of its kind with a `-` after its number (`a2-`) and shows it in dark gray, and typing `-` (or `/d -`) drops them all. Audio is ranked by codec (TrueHD Atmos, DTS:X, TrueHD, DTS-HD MA, lossless, DTS-HD HRA, E-AC-3 Atmos, E-AC-3, DTS, AC-3, Opus, AAC) and then channels. For subtitles, SRT with SDH beats SDH in any other format, which beats plain SRT, then PGS; forced-only tracks win only when there's nothing else. English or `und` always comes first.
 - **SDH is spotted** from the hearing-impaired flag or "SDH", "CC" or "hearing" in the track name, for picking the best subtitle. Like every other flag except default, it isn't written to the output.
-- **A guard against dropping the last audio or video track** by accident.
+- **A guard against dropping the last video, audio or subtitle track** by accident. A file with no subtitles may lose all its video or all its audio, to make an audio-only or a silent file.
+- **Lossless rotation** with `/r:left`, `/r:right`, `/r:down` (180°) or `/r:up` (none). Not a single frame is re-encoded: RCmux sets Matroska's rotation flag, which players such as MPC-BE, mpv and anything built on FFmpeg follow. It turns from how the video plays now, and the info view shows `rotated left`, `rotated right` or `upside down`. Phone videos keep their rotation when MP4 becomes MKV.
 - **Default cleanup:**
   - strips track names, tags, chapters and attachments
   - titles the file by its name
@@ -71,13 +72,13 @@ RCmux rewrites video files without touching a single frame. It cleans them up, d
 
   `/k` leaves everything as it is.
 - **In-place remux with `/o`:** the original is replaced only after a successful write.
-- **Up-to-date check:** files already written by the current rcebml are skipped. `/f` forces a remux anyway.
+- **Up-to-date check:** files already written by the current rcebml, still clean (no chapters, attachments, tags, track names or flags other than default) and titled by their file name are skipped. `/f` forces a remux anyway.
 - **Subtitle files beside the source go in:** `name.srt`, `.ass`, `.ssa`, `.vtt`, `.sup`, and tagged ones like `name.en.forced.srt` or `name.English.sdh.srt`. They're deleted once the remux succeeds.
 - **MP4, MOV and M2TS become MKV** next to the original, and the original is removed once the remux succeeds.
 - **Batches** with wildcards and several masks, a summary with totals and speed, `p` to pause between files, and `/h:command` to run your own header script before each file.
 
 ```
-rcmux [/d list] [/f] [/h:command] [/k] [/o] [/t title] [/w]
+rcmux [/d list] [/f] [/h:command] [/k] [/o] [/r:dir] [/t title] [/w]
       source [...] [destination]
 ```
 
@@ -90,13 +91,13 @@ rcmux [/d list] [/f] [/h:command] [/k] [/o] [/t title] [/w]
 - **xxHash64** by default for raw speed, or **SHA-256** with `/s`.
 - **Multithreaded** with automatic tuning: up to 64 threads on SSDs and network drives, and one thread on hard drives so they don't thrash.
 - **sha256sum-compatible lists**, both writing and checking (`/c`).
-- **Duplicate finder** (`/d`): it groups files by size first and only hashes candidates, then shows the biggest duplicates first.
-- **Duplicate killer** (`/x`): it keeps the first copy in the order you give the folders. xxHash64 matches are **checked byte by byte** before anything is deleted, so a hash collision can never cost you a file.
+- **Duplicate finder** (`/d`): it groups files by size, then compares only the first and last 64 KB of the candidates, and hashes in full only what still matches. Biggest duplicates are shown first.
+- **Duplicate killer** (`/x`): it keeps the first copy in the order you give the folders. xxHash64 matches are **checked byte by byte** before anything is deleted, so a hash collision can never cost you a file. It lists each file it deletes; `/q` keeps it quiet.
 - Never hashes its own output file.
 - **55 KB.**
 
 ```
-rcsum [/c list] [/d] [/e] [/mt:n] [/s] [/w] [/x] source [source ...]
+rcsum [/c list] [/d] [/e] [/mt:n] [/q] [/s] [/w] [/x] source [source ...]
 ```
 
 ---
