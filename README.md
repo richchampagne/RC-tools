@@ -74,11 +74,11 @@ RCmux rewrites video files without touching a single frame. It cleans them up, d
 - **In-place remux with `/o`:** the original is replaced only after a successful write.
 - **Up-to-date check:** files already written by the current rcebml, still clean (no chapters, attachments, tags, track names or flags other than default) and titled by their file name are skipped. `/f` forces a remux anyway.
 - **Subtitle files beside the source go in:** `name.srt`, `.ass`, `.ssa`, `.vtt`, `.sup`, and tagged ones like `name.en.forced.srt` or `name.English.sdh.srt`. They're deleted once the remux succeeds.
-- **MP4, MOV and M2TS become MKV** next to the original, and the original is removed once the remux succeeds.
+- **MP4, MOV and M2TS become MKV** next to the original, and the original is removed once the remux succeeds. `/m` (Matroska only) makes wildcards skip them.
 - **Batches** with wildcards and several masks, a summary with totals and speed, `p` to pause between files, and `/h:command` to run your own header script before each file.
 
 ```
-rcmux [/d list] [/f] [/h:command] [/k] [/o] [/r:dir] [/t title] [/w]
+rcmux [/d list] [/f] [/h:command] [/k] [/m] [/o] [/r:dir] [/t title] [/w]
       source [...] [destination]
 ```
 
