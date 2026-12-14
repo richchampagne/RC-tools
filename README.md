@@ -207,4 +207,3 @@ Copyright (c) 2026 Rich Champagne. All rights reserved.
 **Free to share:** copy the tools and pass them around as much as you like, as long as they stay unmodified and free.
 
 The source code isn't public yet.
-
