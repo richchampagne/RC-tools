@@ -59,8 +59,8 @@ RCmux rewrites video files without touching a single frame. It cleans them up, d
 **Does**
 - **Info view:** `rcmux movie.mkv` shows the container, size, duration, title and writing app, plus every track grouped as video, audio and subtitles, with codec, resolution, frame rate, bit depth, channels, language and flags. Non-English tracks are flagged in red.
 - **Atmos and DTS-HD spotted from the audio itself:** the container only says E-AC-3, TrueHD or DTS, so RCmux reads the first frame of each of those tracks and shows `E-AC-3 Atmos`, `TrueHD Atmos`, `DTS:X`, `DTS-HD MA`, `DTS-HD HRA` or `DTS Express`. It takes one small read per track, so the info view stays instant.
-- **Drop tracks right from the info view:** `a2 s3`, ranges like `s2-s20`, or `e` to drop everything that isn't English. `left`, `right`, `down` or `up` there turns the video too.
-- **One of each, the best one:** the info view marks every track that isn't the best of its kind with a `-` after its number (`a2-`) and shows it in dark gray, and typing `-` (or `/d -`) drops them all. Audio is ranked by codec (TrueHD Atmos, DTS:X, TrueHD, DTS-HD MA, lossless, DTS-HD HRA, E-AC-3 Atmos, E-AC-3, DTS, AC-3, Opus, AAC) and then channels. For subtitles, SRT with SDH beats SDH in any other format, which beats plain SRT, then PGS; forced-only tracks win only when there's nothing else. English or `und` always comes first.
+- **Tracks fixed on their own:** a remux keeps the best track of each kind and drops the rest, with no questions asked. Only when it can't tell, for example two tracks just as good or no English audio, does it show the file and wait for you: `a2 s3`, ranges like `s2-s20`, `e` for everything not English, `-` for the marked ones, `left` / `right` / `down` / `up` to turn the video, `r` to keep all. `/a` keeps every track, and `/p` asks after the info view.
+- **One of each, the best one:** the info view marks every track that isn't the best of its kind with a `-` after its number (`a2-`) and shows it in dark gray. Commentary and audio description tracks lose to the main track. Audio is ranked by codec (TrueHD Atmos, DTS:X, TrueHD, DTS-HD MA, lossless, DTS-HD HRA, E-AC-3 Atmos, E-AC-3, DTS, AC-3, Opus, AAC) and then channels. For subtitles, SRT with SDH beats SDH in any other format, which beats plain SRT, then PGS; forced-only tracks win only when there's nothing else. English or `und` always comes first.
 - **SDH is spotted** from the hearing-impaired flag or "SDH", "CC" or "hearing" in the track name, for picking the best subtitle. Like every other flag except default, it isn't written to the output.
 - **A guard against dropping the last video, audio or English subtitle track** by accident. Subtitles that are all in other languages can all go, and a file with no subtitles may lose all its video or all its audio, to make an audio-only or a silent file.
 - **Lossless rotation** with `/r:left`, `/r:right`, `/r:down` (180°) or `/r:up` (none). Not a single frame is re-encoded: RCmux sets Matroska's rotation flag, which players such as MPC-BE, mpv and anything built on FFmpeg follow. It turns from how the video plays now, and the info view shows `rotated left`, `rotated right` or `upside down`. Phone videos keep their rotation when MP4 becomes MKV.
@@ -77,12 +77,12 @@ RCmux rewrites video files without touching a single frame. It cleans them up, d
 - **In-place remux with `/o`:** the original is replaced only after a successful write.
 - **Up-to-date check:** files already written by the current rcebml, still clean (no chapters, attachments, tags, track names or flags other than default) and titled by their file name are skipped. `/f` forces a remux anyway.
 - **Subtitle files beside the source go in:** `name.srt`, `.ass`, `.ssa`, `.vtt`, `.sup`, and tagged ones like `name.en.forced.srt` or `name.English.sdh.srt`. They're deleted once the remux succeeds.
-- **MP4, MOV and M2TS become MKV** next to the original, and the original is removed once the remux succeeds.
+- **MP4, MOV and M2TS become MKV** next to the original, and the original is removed once the remux succeeds. `/m` (Matroska only) makes wildcards skip them.
 - **Batches** with wildcards and several masks, a summary with totals and speed, `p` to pause between files, and `/h:command` to run your own header script before each file.
 
 ```
-rcmux [/d list] [/f] [/h:command] [/k] [/o] [/r:dir] [/t title] [/w]
-      source [...] [destination]
+rcmux [/a] [/d list] [/f] [/h:command] [/k] [/m] [/o] [/p] [/r:dir]
+      [/t title] [/w] source [...] [destination]
 ```
 
 ---
