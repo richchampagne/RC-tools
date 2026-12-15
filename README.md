@@ -180,11 +180,98 @@ rclnk [/min | /max] [/o file.lnk | folder] target [args...]
 **FLAC encoder and re-encoder with its own FLAC codec written in assembly.**
 
 - **No flac.exe and no libFLAC.** The encoder and decoder are written from scratch in NASM.
-- **Maximum compression** by default: the equivalent of `-8 -e -p`, with a full search.
+- **Smaller than `flac -8ep`** on every test file: more windows, every predictor order and precision tried, and the final choice costed to the exact bit.
+- **Every frame verified:** each new frame is decoded again and compared sample by sample with the source before the file is replaced. If anything differs, the original is left untouched.
+- **Fast:** all logical processors, a 16-bit path that does 16 multiply-adds per instruction, AVX-VNNI on CPUs that have it, and decoding overlapped with encoding.
 - **WAV → FLAC,** with the WAV deleted after a successful conversion; `/k` keeps it.
 - **FLAC → WAV** with `/x`, or `/x-` to delete the FLAC once the WAV is written.
 - **Quiet modes** that work the same as RCcopy's (`/q` plus letters).
 - **Clear results:** names turn bright green when done, dark green when already up to date, and red when bad.
+
+```
+rcflac [/e] [/f] [/k] [/mt:n] [/q] [/t] [/w] [/x[-]] source [...]
+```
+
+| Switch | Meaning |
+|---|---|
+| `/e` | include subfolders |
+| `/f` | force: re-encode files the current engine already did; overwrite an existing `.flac` (from WAV) or `.wav` (with `/x`) |
+| `/k` | keep the WAV after converting it |
+| `/mt:n` | threads 1–64 (default: all logical processors) |
+| `/q` | quiet; letters show parts: `e` errors, `f` files, `p` progress, `s` summary (`/qes`) |
+| `/t` | test only: decode, CRC and MD5 check, nothing written |
+| `/w` | all white |
+| `/x` | extract `name.flac` to `name.wav`, keeping the FLAC; `/x-` deletes the FLAC |
+
+`source` is any mix of files, folders and masks (`*.flac`, `*.wav`, `m*`). A folder means every `.flac` and `.wav` in it. Folders named `.BAD` are always skipped.
+
+Errorlevels: `0` ok, `1` bad or failed files, `2` bad switch, no source or CPU too old, `3` stopped, `5` nothing found.
+
+**What it does to each file**
+- **FLAC is re-encoded in place:** written to `name.flac.rctmp` and swapped over the original only when every frame has round-tripped. Attributes such as read-only are kept.
+- **Junk in front or behind is dropped:** ID3v2 tags in front (even several), anything else before the `fLaC` marker (searched up to 16 MB), and ID3v1/APE tags at the end.
+- **The source is checked fully:** every frame's CRC-8 and CRC-16, the sample range, the total length and the MD5.
+- **WAV input:** 8, 16, 24 and 32-bit integer PCM, 1 to 8 channels, plain and extensible. Extra chunks are skipped, and a data size that runs past the end of the file (an unfinished recording) is cut to what's there. Float WAVs are reported and left alone. An existing `name.flac` is skipped unless `/f`.
+- **WAV output (`/x`):** byte-identical to `flac -d` in testing. Plain PCM header for 1–2 channels at 8 or 16 bits, extensible with the speaker layout for anything else. An existing `name.wav` is skipped unless `/f`.
+- **Bad files** (broken source: not FLAC, bad header, CRC error, lost sync, truncated, MD5 mismatch) are moved to a `.BAD` folder beside them.
+- **Failed files** (can't open, read or write error, out of memory, unsupported format, verify failure, can't replace) are left exactly as they were.
+
+**What it writes**
+
+Only `fLaC`, STREAMINFO (block size 4096, frame size range, rate, channels, bits, total samples, MD5), a SEEKTABLE with a point every 10 seconds, and a VORBIS_COMMENT holding just the vendor string `RCflac <engine>`. No padding, tags, pictures, cue sheets, ID3 or APE.
+
+**Up-to-date check and versions**
+- **Two version stamps:** the program version (title, help, exe properties), and the engine version (`261129.1457`), which is written into each file and changes only when the encoder's output changes.
+- **Files already done are skipped:** a file counts as done when its vendor stamp is the current engine or newer, it has no tags, and its blocks are exactly the three above. A program update that doesn't change the encoder never re-encodes the library.
+- **Skipping is instant:** only the first 256 KB is read, so a done file costs about a millisecond however big it is.
+
+**The encoder**
+- **Frames:** 4096 samples.
+- **Stereo:** left, right, side and mid are all encoded in full, and the cheapest of L/R, L/S, S/R and M/S is written. 32-bit stereo is coded independently.
+- **Subframes:** CONSTANT when every sample is the same, wasted low bits shifted out, VERBATIM as a fallback so a frame never costs more than raw PCM, and FIXED predictors of order 0 to 4.
+- **LPC, orders 1 to 12, 9 windows:** tukey(0.5), partial_tukey(2), partial_tukey(3) and punchout_tukey(3), which is `flac -8`'s set plus partial_tukey(3).
+- **The search:**
+  - autocorrelation in double precision and Levinson–Durbin for every order
+  - every window and order ranked at precision 15
+  - the best 8 tried at every precision from 5 to 15, quantized with error feedback
+  - the best 4 candidates overall costed to the exact bit
+- **Residual coding:** exact costing over partition orders 0 to 8 (up to 256 partitions), both rice methods (5-bit parameters when k > 14), and escape partitions with raw values when cheaper, including 0-bit ones for stretches of silence.
+- **Overflow-safe:** a predictor whose prediction or residual won't fit in 32 bits is ruled out instead of producing a bad file.
+
+Roughly `flac -8 -e -p -r 8` plus an extra window set and exact final costing.
+
+| Test file (bytes) | flac -8 | flac -8ep | RCflac |
+|---|---|---|---|
+| 16/44.1 stereo | 3,354,305 | 3,352,103 | 3,351,293 |
+| 24/96 mono | 1,782,469 | 1,781,330 | 1,780,981 |
+| 16/48 6-channel | 1,444,115 | 1,443,164 | 1,442,900 |
+| 24/48 stereo with silence | 1,812,577 | 1,811,141 | 1,809,419 |
+| 8-bit stereo | 53,656 | 52,841 | 52,809 |
+| 16-bit, mostly silence | 896 | 896 | 485 |
+
+`flac` is 1.4.3 with its metadata stripped. Every RCflac file decodes bit-exact with the reference decoder.
+
+**Speed**
+- **Threads:** one per logical processor (24 on a Core Ultra 9 285). Frames are handed out from a shared counter, so P-cores and E-cores balance themselves.
+- **Chunks:** audio goes through in chunks of threads × 8 frames, in two alternating buffers. While the threads encode one chunk, the main thread checks its MD5 and decodes the next into the other buffer.
+- **16-bit path:** when a signal fits in 16 bits (most music), the predictor loop uses `vpmaddwd` on sample pairs, with the coefficients kept in registers, a separate unrolled loop for each predictor size, and 32 samples per pass. 24-bit audio uses the general AVX2 path.
+- **AVX-VNNI:** on CPUs that have it (Intel Alder Lake and newer, including Arrow Lake), the multiply and add become one instruction (`vpdpwssd`). It's picked at startup, and both paths give identical output.
+- **Where the time goes** (one thread, 16-bit stereo): trying predictors 36%, rice cost estimates 26%, exact final costing 19%, autocorrelation 10%, everything else 9%.
+- **Not used:** ranking predictors by the Levinson error estimate instead of computing each one would be up to 1.8x faster, but it makes files 0.05% bigger.
+
+**Console**
+- Lines never go past 79 characters: long folder and file names are shortened in the middle with `…`, so the start and the `(2).flac` end stay visible.
+- Title in bright white with the version in gray.
+- The 20-cell cyan progress bar, then sizes in and out, the change and the time for each file.
+- When output is redirected to a file, there are no colors, and skipped files get a text line instead.
+
+**Requirements**
+- 64-bit Windows.
+- A CPU with AVX2, FMA, BMI1/2 and LZCNT: Intel Haswell (2013) or AMD Zen (2017) and newer. On anything older it says so and exits with errorlevel 2 instead of crashing.
+- AVX-VNNI is used when present.
+- **84 KB.**
+
+**Building:** NASM 2.16 and mingw-w64 `ld` and `windres`. The sources are `rcflac.asm` (front end, files, WAV, pipeline, threads, output), `enc.inc` (encoder and per-frame verify), `dec.inc` (decoder), `md5.inc`, `rcflac.rc` and `rcflac.ico`. The AVX-VNNI instruction is emitted as raw bytes by the `VDPW` macro, because NASM 2.16 can't encode it.
 
 ---
 
