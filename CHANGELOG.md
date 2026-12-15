@@ -17,6 +17,11 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.0110
+- The PMs RCseek sends by itself (the human check question, its thanks, slow-upload notices, retry notices) now show in your Chat too.
+- The human check question says it comes from RCseek, with a link to get it.
+- The human check takes the first number in the reply, so "it's 795" or "795." count.
+
 ### 261215.0108
 - **Start with Windows** follows RCseek when you move it: the startup entry is updated to wherever rcseek.exe is now.
 
