@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.0216
+- The human check's row is 6 letters now, like `e f g _ i j`.
+
 ### 261215.0159
 - **Fix:** Paste songs works again when the clipboard holds a copied file that isn't music (an exe, a zip...). Only music files, folders and lists are taken from copied files; anything else opens the paste box as before.
 
