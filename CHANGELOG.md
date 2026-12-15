@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.0159
+- **Fix:** Paste songs works again when the clipboard holds a copied file that isn't music (an exe, a zip...). Only music files, folders and lists are taken from copied files; anything else opens the paste box as before.
+
 ### 261215.0141
 - **Human check is a missing letter now**, easier than a sum: 10 letters of the alphabet in a row with one left out (like `a b c _ e f g h i j`), and they reply with the letter. "e", "E." and "it's e" all count.
 
