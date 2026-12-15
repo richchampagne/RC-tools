@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.0128
+- A .txt or .m3u list dropped or pasted on the Search list goes to the Recycle Bin once it's read. Music files and folders are never touched.
+
 ### 261215.0126
 - **Search list takes files:** files or folders copied in Explorer or Total Commander paste in as songs (the button or Ctrl+V), and files, folders, .m3u and .txt lists can be dropped on it. A folder adds every music file in it and under it; track numbers, paths and endings are tidied away.
 
