@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.0141
+- **Human check is a missing letter now**, easier than a sum: 10 letters of the alphabet in a row with one left out (like `a b c _ e f g h i j`), and they reply with the letter. "e", "E." and "it's e" all count.
+
 ### 261215.0134
 - Lists keep their column widths when they're empty, instead of shrinking to the headings (the Search list's copies, when a song has none).
 
