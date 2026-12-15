@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.0134
+- Lists keep their column widths when they're empty, instead of shrinking to the headings (the Search list's copies, when a song has none).
+
 ### 261215.0128
 - A .txt or .m3u list dropped or pasted on the Search list goes to the Recycle Bin once it's read. Music files and folders are never touched.
 
