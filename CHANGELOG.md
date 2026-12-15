@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.0108
+- **Start with Windows** follows RCseek when you move it: the startup entry is updated to wherever rcseek.exe is now.
+
 ### 261215.0105
 - **Updates itself from GitHub:** half a minute after starting and then every 6 hours, RCseek looks for a newer RCseek release here. A newer one is downloaded next to it as `rcseek.exe_`, checked, and goes in the next time RCseek starts (or right away from the icon menu's **Update**). Turn it off in Settings: **Get new versions of RCseek from GitHub on their own**.
 
