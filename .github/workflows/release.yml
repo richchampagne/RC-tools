@@ -1,0 +1,25 @@
+# Each tool whose version in versions.txt has no release yet gets one, with its exe attached.
+name: releases
+on:
+  push:
+    branches: [main]
+    paths: [versions.txt]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release new versions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          while read -r tool ver; do
+            [ -z "$tool" ] && continue
+            tag="$tool-$ver"
+            if gh release view "$tag" >/dev/null 2>&1; then continue; fi
+            gh release create "$tag" "$tool.exe" --target main --title "RC${tool#rc} $ver" \
+              --notes "What changed: see [CHANGELOG.md](https://github.com/${GITHUB_REPOSITORY}/blob/main/CHANGELOG.md)."
+          done < versions.txt
