@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.0118
+- **Retry** on an upload waiting for the human check lets that person through without answering: their files go into the upload line, and they're told by PM.
+
 ### 261215.0114
 - The human check's sums are small now: numbers from 1 to 20, like 1 + 9, 12 - 5 or 8 + 14.
 
