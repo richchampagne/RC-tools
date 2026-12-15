@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.0227
+- **Browse says when it can't:** if the person is offline, can't be reached, or doesn't answer within 2 minutes, the Browse status line says so ("Couldn't get name's files: User offline") instead of sitting on "Requesting file list...". It's in the Log too.
+
 ### 261215.0219
 - **Paste songs** on the Search list's right-click menu, anywhere in the list, empty space included.
 
