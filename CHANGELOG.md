@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.0219
+- **Paste songs** on the Search list's right-click menu, anywhere in the list, empty space included.
+
 ### 261215.0216
 - The human check's row is 6 letters now, like `e f g _ i j`.
 
