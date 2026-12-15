@@ -280,6 +280,8 @@ Roughly `flac -8 -e -p -r 8` plus an extra window set and exact final costing.
 
 **A fast Soulseek client.**
 
+> **Keep the `data` folder with rcseek.exe.** RCseek makes a `data` folder next to rcseek.exe the first time it runs, and keeps everything in it: your login and settings, searches, Search list, transfers, buddies, blocked users, Remembered, chat and stats. Nothing goes in the registry or AppData. If you move rcseek.exe, move the `data` folder with it, or it starts fresh. To back up or copy RCseek to another PC, copy both.
+
 - Written in **C with the native Win32 GUI**: no frameworks and no web views.
 - Search and download, sharing and uploads, browsing a user's files, and chat and rooms.
 - **Search list:** paste a list of songs (Artist - Title) and it searches for FLAC copies of each one in the background, shows every copy found, and downloads the one you pick. Songs nothing was found for are searched again about once a day.
