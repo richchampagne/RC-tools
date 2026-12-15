@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.0126
+- **Search list takes files:** files or folders copied in Explorer or Total Commander paste in as songs (the button or Ctrl+V), and files, folders, .m3u and .txt lists can be dropped on it. A folder adds every music file in it and under it; track numbers, paths and endings are tidied away.
+
 ### 261215.0118
 - **Retry** on an upload waiting for the human check lets that person through without answering: their files go into the upload line, and they're told by PM.
 
