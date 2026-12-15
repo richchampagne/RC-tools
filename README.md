@@ -289,7 +289,7 @@ Roughly `flac -8 -e -p -r 8` plus an extra window set and exact final costing.
 - **Remembered** albums and people, with your own notes.
 - Buddies, blocked users, your own user info with a description and a picture, and an all-time stats window.
 - Tooltips on everything, and they can be turned off in Settings.
-- **Updating:** put a newer build next to `rcseek.exe` as `rcseek.exe_`. RCseek switches to it when it starts, or from **Update to ... and restart** on the window's icon menu.
+- **Updates itself:** it checks the releases here every 6 hours, downloads a newer RCseek, and switches to it the next time it starts (or right away from **Update to ... and restart** on the window's icon menu). It can be turned off in Settings.
 
 ## RCnsp
 
