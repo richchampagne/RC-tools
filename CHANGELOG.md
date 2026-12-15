@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.0114
+- The human check's sums are small now: numbers from 1 to 20, like 1 + 9, 12 - 5 or 8 + 14.
+
 ### 261215.0110
 - The PMs RCseek sends by itself (the human check question, its thanks, slow-upload notices, retry notices) now show in your Chat too.
 - The human check question says it comes from RCseek, with a link to get it.
@@ -31,7 +34,7 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 ### 261215.0011
 - Tooltips on every button, box and checkbox, with a **Show tooltips** checkbox in Settings to turn them off.
 - Your GitHub page and a "Found a bug or have a great idea?" link on the start screen, in Settings and in the exe's properties.
-- **Human check** (Settings, off by default): someone new answers a sum by PM (2 or 3 digits, plus or minus) before you upload to them. A wrong answer gets one more try; a wrong second answer or no answer in 10 minutes denies their files. Buddies, Remembered users and anyone who passed are never asked.
+- **Human check** (Settings, off by default): someone new answers a sum by PM (plus or minus) before you upload to them. A wrong answer gets one more try; a wrong second answer or no answer in 10 minutes denies their files. Buddies, Remembered users and anyone who passed are never asked.
 - **Updating:** put a newer build next to rcseek.exe as `rcseek.exe_`. RCseek switches to it when it starts, or from **Update to ... and restart** on the window's icon menu.
 - **Search list** (was Song list):
   - A tab for good, next to Search.
