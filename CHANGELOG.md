@@ -1,6 +1,8 @@
 # Changelog
 
-What changed in each RC tool, newest first. Versions are the build's date and time, `yymmdd.hhmm`.
+What changed in the RC tools, newest first. Versions are the build's date and time, `yymmdd.hhmm`.
+
+Older entries are the highlights, gathered from the build notes, so not every build has its own line. From now on every build gets one.
 
 - [RCseek](#rcseek)
 - [RCmux](#rcmux)
@@ -9,6 +11,7 @@ What changed in each RC tool, newest first. Versions are the build's date and ti
 - [RCcopy](#rccopy)
 - [RCdel](#rcdel)
 - [RClnk](#rclnk)
+- [RCnsp](#rcnsp)
 
 ---
 
@@ -34,37 +37,130 @@ What changed in each RC tool, newest first. Versions are the build's date and ti
 - Browse: no more "Not responding" when opening a big user's files.
 - Upload retry on a slow-cut upload lets that person download again without being judged for speed, and tells them by PM.
 
-### 261214.1748 and earlier
-- Earlier history wasn't recorded here.
+### 261214.1748
+- The × that clears the search and browse boxes shows only while the mouse is over the box.
+- The uploads list no longer disappears when another tab is open.
+- The minimum upload speed is set in KB/s, like every other speed.
+- Settings and Log tabs are words again (no icons).
+- Shared-folder scans run at low priority, so the window stays usable while scanning.
+- Browsing a big user is quicker to draw, and saving their list happens in the background.
+- A hang logger writes where RCseek got stuck to `data\rcseek.hang`, so freezes can be tracked down.
+
+### December 2026 (earlier builds)
+- **Search:** `@user words` searches only that person's files; a Video checkbox; "By user" grouping; a filter history; the count shows files, users and how many are hidden.
+- **Search and browse boxes:** a × to clear them, and right-click or Shift+Del to remove an entry from the history.
+- **Browse:** filters apply to the folder tree too; folders are colored by what you've got (green), failed (red) and partly got (orange); right-click Cancel, Remember, Search for this album, Search only this user.
+- **Transfers:** find box (Ctrl+F), Retry failed, movie files in their own color, slow uploads' speed in orange, transferring rows first when sorted by speed, a wider time column, and the full folder on hover. Download and upload columns line up in combined view.
+- **Upload speed limit:** uploads slower than the minimum over a minute are stopped, the person is told why by PM, and they're held off for half an hour. One line per file per person: asking twice doesn't queue it twice.
+- **Partial files** go in a hidden `.incomplete` folder, named `name.ext.<id>.rcseek`, and the folder is removed when empty.
+- **Remember people** with your own notes (great speeds, etc.), from any right-click on a user.
+- **Settings:** shared folders sorted and typeable; one button for Minimize/X to tray; one Connect/Disconnect button that reconnects by itself when you change the login; automatic rescan every 1, 6 or 24 hours; on first run it opens Settings with the missing login in red.
+- A blinking red dot in the status bar when offline; click it to get to Connect.
+- Only one RCseek at a time: starting it again brings the running one up.
+- **Quit RCseek** on the window's icon menu, even when X goes to the tray.
+- Chat remembers the last room or person you were on.
+- Everything is saved when Windows shuts down.
+- The stats window off the Log page; your own user info (description and picture) set in Settings.
+
+### November 2026
+- First builds: a native Win32 Soulseek client in C. Search and download, sharing and uploads, browsing a user's files, and chat and rooms.
+- How long each transfer took, the Done column sized to fit, and right-click user info.
 
 ---
 
 ## RCmux
 
 ### 261214.0956
-- Current build. Earlier history wasn't recorded here.
+- Current build.
+
+### 261212.0648
+- Long names are shortened in the middle to fit the window, keeping the start and the `.mkv`.
+- A file counts as up to date only if it's clean: no junk tags, names or flags except default, exactly one default per kind, and the title is the file name.
+- The drop guard refuses to drop all the subtitles only when one is English or `und`.
+
+### Late November to early December 2026
+- **Input:** MP4/MOV and M2TS, alongside Matroska. Subtitle files beside an MP4/MOV (`name.srt`, `.ass`, `.ssa`, `.vtt`, `.sup`, with language and forced/SDH in the name) go in as tracks.
+- Dolby Vision and HDR10 kept, Atmos and DTS-HD detected.
+- **Drop prompt** after the info view: drop tracks (`a2 s3`, ranges like `s2-s20`), `e` for every track that isn't English, `-` for marked tracks, `r` to remux, a 30-second timer. Guards stop it dropping the last video or audio.
+- **Rotation** with `/r:left|right|down|up`, losslessly, by a Matroska flag.
+- Switches `/o` (overwrite, or remux in place and skip files already up to date), `/f` (force), `/d` (drop), `/h:` (run a command before each file), `/k`, `/m` (Matroska only), `/t`, `/w` (all white).
+- Info view grouped by video, audio and subtitles, labels lined up, help in color.
+- The writing library got its own version, rcebml 261123.1122 ('First Light'), which only changes when the code that writes the file changes.
+- "no files match" lists the masks it looked for.
+
+---
 
 ## RCsum
 
 ### 261214.1615
-- Current build. Earlier history wasn't recorded here.
+- Current build.
+
+### 261203.2333
+- `/x` deletes duplicates and lists what it deleted; `/q` silences that list.
+- The duplicate finder compares the first and last 64 KB before hashing in full, and treats 0-byte files as duplicates.
+- A missing source stops it with `/d` or `/x`.
+
+### November 2026
+- First builds: hashing, checking and duplicate finding, with the RC tools colors and copyright.
+
+---
 
 ## RCflac
 
 ### 261214.1630
-- Current build. Earlier history wasn't recorded here.
+- Current build.
+
+### 261209.1830
+- A 256 KB partial read makes the up-to-date check near-instant.
+- `/x-` deletes the FLAC after extracting, only for files that came from a WAV.
+
+### December 2026 (first builds)
+- Its own FLAC encoder and decoder in x64 assembly: no flac.exe or libFLAC. Smaller files than `flac -8ep`, and every frame is checked before the file is replaced.
+- Strips every tag, ID3, APE, picture and padding; keeps only what playback needs. Bad files go to `.BAD`.
+- WAV to FLAC (the WAV is deleted after a verified conversion, `/k` keeps it), and `/x` FLAC to WAV.
+- About 3 times faster encoding through smarter search pruning, multithreaded.
+- `/q` letter options like RCcopy (`/qefps`), and file names colored by result: green done, dark green already done, red bad.
+- Replaces the old flac2flac.cmd.
+
+---
 
 ## RCcopy
 
 ### 261213.2302
-- Current build. Earlier history wasn't recorded here.
+- Current build.
+
+### 261212.2038
+- Uses backup and restore privileges, and retries access-denied files with a forced delete.
+
+### November to December 2026
+- Renamed from acopy.
+- Copies while still scanning, with threads tuned on the fly (1 on hard drives, up to 64 on SSDs and network).
+- `/m` move (quiet by default, and a same-drive folder move is one rename), `/k` keep both (`/r` too), `/n` never overwrite, `/e-` skip empty folders, `/x:` path patterns, `/w` wipe, `/b` background, `/l` log file only when asked.
+- Switches combine (`/mf`, `/mqes`), SMB compression on network copies, millisecond timing and thread range in the summary, plurals, and zero counts hidden.
+
+---
 
 ## RCdel
 
 ### 261213.2308
-- Current build. Earlier history wasn't recorded here.
+- Current build.
+
+### 261212.2038
+- Uses backup and restore privileges, and retries access-denied files with a forced delete.
+
+### November 2026
+- Replaces RCrd, the old folder remover.
+
+---
 
 ## RClnk
 
 ### 261130.0741
-- Current build. Earlier history wasn't recorded here.
+- Current build: makes Windows shortcuts (.lnk). Renamed from alnk.
+
+---
+
+## RCnsp
+
+### 261130.2142
+- Cleans and compresses Switch files (.nsp, .nsz, .xci, .xcz, .nup): rebuilds a missing or bad cnmt.xml, checks NCA hashes, drops deltas, renames to `Title [TitleID] [vVersion]` from titledb, and compresses with nsz. Bad files go to `.BAD`, duplicates to `.DUPE`.
