@@ -13,6 +13,7 @@ Most of the RC tools are written in **pure x64 assembly (NASM)**. There's no C r
 | [**RClnk**](#rclnk) | Shortcut (.lnk) maker | x64 assembly |
 | [**RCflac**](#rcflac) | FLAC encoder / re-encoder with its own FLAC codec | x64 assembly |
 | [**RCseek**](#rcseek) | Soulseek client | C, native Win32 |
+| [**RCnsp**](#rcnsp) | Switch game cleaner, fixer, renamer and compressor | Python, one exe |
 
 RCrd, the old folder remover, is retired: RCdel does its job now.
 
@@ -289,6 +290,32 @@ Roughly `flac -8 -e -p -r 8` plus an extra window set and exact final costing.
 - Buddies, blocked users, your own user info with a description and a picture, and an all-time stats window.
 - Tooltips on everything, and they can be turned off in Settings.
 - **Updating:** put a newer build next to `rcseek.exe` as `rcseek.exe_`. RCseek switches to it when it starts, or from **Update to ... and restart** on the window's icon menu.
+
+## RCnsp
+
+**Cleans, fixes, renames and compresses Switch games in one pass.**
+
+```
+rcnsp [--keys file] [--db file] [--nocompress] [--verbose] [file|mask ...]
+```
+
+With no file or mask it does every `.nsp` `.nsz` `.xci` `.xcz` `.nup` in the current folder. Folders and other file types are never touched. Each file goes through:
+
+- **cnmt:** adds a missing cnmt.xml or fixes a broken one, rebuilt from the encrypted cnmt.nca so it always matches the real contents.
+- **nsp:** checks every NCA's size and SHA-256 against cnmt.xml, drops junk (deltas, leftovers) and puts the parts in the standard order. The file is rewritten only when something changes.
+- **name:** renames to `Title [TitleID] [vVersion]` with the official name from titledb. Updates and DLC are named after their game.
+- **nsz:** `.nsp` to `.nsz` and `.xci` to `.xcz`, with block compression on all cores. The result is verified, and the original is deleted only after a good verify.
+
+Bad files go to `.BAD`, duplicates to `.DUPE`, and a summary shows the total space saved. `q` or `Ctrl+C` stops cleanly (the half-written file is deleted, errorlevel 3).
+
+| Option | What it does |
+|---|---|
+| `--keys` | keys file (default: prod.keys or keys.txt in the current folder, next to rcnsp, or in `%USERPROFILE%\.switch`) |
+| `--db` | titledb (default: US.en.json next to rcnsp, downloaded once and refreshed weekly) |
+| `--nocompress` | check, fix and rename only |
+| `--verbose` | also show the cnmt result when it's already fine |
+
+Examples: `rcnsp` does everything in the folder, `rcnsp z*` only names starting with z, `rcnsp --nocompress` fixes and renames but keeps .nsp/.xci.
 
 ---
 
