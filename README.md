@@ -281,9 +281,14 @@ Roughly `flac -8 -e -p -r 8` plus an extra window set and exact final costing.
 
 - Written in **C with the native Win32 GUI**: no frameworks and no web views.
 - Search and download, sharing and uploads, browsing a user's files, and chat and rooms.
-- Shows how long each transfer took, right-click user info, and columns that size themselves.
-- Your own user info, with a description and a picture, set in Settings.
-- A stats window on the Log page.
+- **Search list:** paste a list of songs (Artist - Title) and it searches for FLAC copies of each one in the background, shows every copy found, and downloads the one you pick. Songs nothing was found for are searched again about once a day.
+- **Filters** for words, file types, 16-bit / 24-bit, video, free slots, and names to hide, with a history of filters you've used.
+- **Upload control:** a minimum upload speed (slow ones are stopped and told why), and an optional **human check**, where someone new answers a quick sum by PM before you upload to them.
+- **Transfers** with find (Ctrl+F), retry failed, sortable columns, and how long each one took.
+- **Remembered** albums and people, with your own notes.
+- Buddies, blocked users, your own user info with a description and a picture, and an all-time stats window.
+- Tooltips on everything, and they can be turned off in Settings.
+- **Updating:** put a newer build next to `rcseek.exe` as `rcseek.exe_`. RCseek switches to it when it starts, or from **Update to ... and restart** on the window's icon menu.
 
 ---
 
@@ -294,3 +299,7 @@ Copyright (c) 2026 Rich Champagne. All rights reserved.
 **Free to share:** copy the tools and pass them around as much as you like, as long as they stay unmodified and free.
 
 The source code isn't public yet.
+
+**Found a bug or have a great idea?** Post it on the [Issues](https://github.com/richchampagne/RC-tools/issues) page.
+
+What changed in each build is in the [changelog](CHANGELOG.md).
