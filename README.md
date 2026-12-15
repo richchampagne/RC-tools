@@ -280,7 +280,7 @@ Roughly `flac -8 -e -p -r 8` plus an extra window set and exact final costing.
 
 **A fast Soulseek client.**
 
-> **Keep the `data` folder with rcseek.exe.** RCseek makes a `data` folder next to rcseek.exe the first time it runs, and keeps everything in it: your login and settings, searches, Search list, transfers, buddies, blocked users, Remembered, chat and stats. Nothing goes in AppData, and the only registry entry is the **Start with Windows** one, which follows rcseek.exe when you move it. If you move rcseek.exe, move the `data` folder with it, or it starts fresh. To back up or copy RCseek to another PC, copy both.
+> **Keep the `data` folder with rcseek.exe.** RCseek makes a `data` folder next to rcseek.exe the first time it runs, and keeps everything in it: your login and settings, searches, Search list, transfers, buddies, blocked users, Notes, chat and stats. Nothing goes in AppData, and the only registry entry is the **Start with Windows** one, which follows rcseek.exe when you move it. If you move rcseek.exe, move the `data` folder with it, or it starts fresh. To back up or copy RCseek to another PC, copy both.
 
 - Written in **C with the native Win32 GUI**: no frameworks and no web views.
 - Search and download, sharing and uploads, browsing a user's files, and chat and rooms.
@@ -288,7 +288,7 @@ Roughly `flac -8 -e -p -r 8` plus an extra window set and exact final costing.
 - **Filters** for words, file types, 16-bit / 24-bit, video, free slots, and names to hide, with a history of filters you've used.
 - **Upload control:** a minimum upload speed (slow ones are stopped and told why), and an optional **human check**, where someone new names a missing letter by PM (like `e f g _ i j`) before you upload to them.
 - **Transfers** with find (Ctrl+F), retry failed, sortable columns, and how long each one took.
-- **Remembered** albums and people, with your own notes.
+- **Notes:** albums and people you want to come back to, with your own notes, on their own tab.
 - Buddies, blocked users, your own user info with a description and a picture, and an all-time stats window.
 - Tooltips on everything, and they can be turned off in Settings.
 - **Updates itself:** it checks the releases here every 6 hours, downloads a newer RCseek, and switches to it the next time it starts (or right away from **Update to ... and restart** on the window's icon menu). It can be turned off in Settings.

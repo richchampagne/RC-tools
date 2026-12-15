@@ -17,6 +17,12 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.0244
+- **Notes** (was Remembered) is a tab for good, next to the Search list; the Remembered button on the Search page is gone. Menus say "Add album to Notes", "Add user to Notes..." and "Edit note in Notes...".
+- The Search list tab sits next to Search.
+- The rooms list has a right-click menu: Join room, Refresh room list.
+- Leftover code for removed buttons taken out.
+
 ### 261215.0227
 - **Browse says when it can't:** if the person is offline, can't be reached, or doesn't answer within 2 minutes, the Browse status line says so ("Couldn't get name's files: User offline") instead of sitting on "Requesting file list...". It's in the Log too.
 
