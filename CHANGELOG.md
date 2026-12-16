@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.2204
+- **Chat colors:** your own name is green, buddies are in their color, everyone else in blue, and times and notices are dimmed.
+
 ### 261215.0244
 - **Notes** (was Remembered) is a tab for good, next to the Search list; the Remembered button on the Search page is gone. Menus say "Add album to Notes", "Add user to Notes..." and "Edit note in Notes...".
 - The Search list tab sits next to Search.
