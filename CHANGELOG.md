@@ -17,6 +17,12 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261216.1802
+- **Human check:** right-click a private chat for **Let through the human check** (for someone who clearly is a person but can't answer, like a language barrier). People who never answered, or answered wrong, now stay in Uploads as Aborted with the reason instead of vanishing; **Retry** on that line lets them through and tells them to ask again.
+- **Start with Windows** opens RCseek straight to the tray when minimize or X is set to the tray.
+- **Settings:** shorter checkbox labels (the details are in the tooltips), and checkboxes and buttons are only as wide as their words.
+- **Chat:** a message with more than one line shows each line under the first, so the human check's "(Asked by RCseek...)" is on its own line in your own chat too.
+
 ### 261215.2255
 - **Open chats colors:** a room or chat turns green when you talk there, and orange when someone answers after you. Right-click **Forget** puts it back to plain color and stops tracking it for good (the same menu turns it back on).
 - **Favorite rooms** (right-click in the rooms list or the open chats): shown in purple and listed first.
