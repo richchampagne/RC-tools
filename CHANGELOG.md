@@ -17,6 +17,12 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.2255
+- **Open chats colors:** a room or chat turns green when you talk there, and orange when someone answers after you. Right-click **Forget** puts it back to plain color and stops tracking it for good (the same menu turns it back on).
+- **Favorite rooms** (right-click in the rooms list or the open chats): shown in purple and listed first.
+- **Hide room** in the rooms list's right-click menu: it's never listed again ("Show the hidden rooms again" brings them back).
+- The human check's "(Asked by RCseek...)" is on its own line.
+
 ### 261215.2218
 - When someone is asked the human check, your chat with them shows each file they asked for ("-- wants Music\Pop\song.flac").
 
