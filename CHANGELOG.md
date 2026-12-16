@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261215.2218
+- When someone is asked the human check, your chat with them shows each file they asked for ("-- wants Music\Pop\song.flac").
+
 ### 261215.2204
 - **Chat colors:** your own name is green, buddies are in their color, everyone else in blue, and times and notices are dimmed.
 
