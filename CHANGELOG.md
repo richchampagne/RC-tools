@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261216.1843
+- **Tooltips on every right-click menu item** (they follow the Show tooltips setting).
+- Plainer menu names: **Pass human check** (was Let through the human check), **Stop coloring this chat** / **Color this chat again** (was Forget).
+
 ### 261216.1802
 - **Human check:** right-click a private chat for **Let through the human check** (for someone who clearly is a person but can't answer, like a language barrier). People who never answered, or answered wrong, now stay in Uploads as Aborted with the reason instead of vanishing; **Retry** on that line lets them through and tells them to ask again.
 - **Start with Windows** opens RCseek straight to the tray when minimize or X is set to the tray.

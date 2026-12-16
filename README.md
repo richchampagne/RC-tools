@@ -286,7 +286,7 @@ Roughly `flac -8 -e -p -r 8` plus an extra window set and exact final costing.
 - Search and download, sharing and uploads, browsing a user's files, and chat and rooms.
 - **Search list:** paste a list of songs (Artist - Title), or drop or paste music files, folders and .m3u lists, and it searches for FLAC copies of each one in the background, shows every copy found, and downloads the one you pick. Songs nothing was found for are searched again about once a day.
 - **Filters** for words, file types, 16-bit / 24-bit, video, free slots, and names to hide, with a history of filters you've used.
-- **Upload control:** a minimum upload speed (slow ones are stopped and told why), and an optional **human check**, where someone new names a missing letter by PM (like `e f g _ i j`) before you upload to them. Right-click their chat to let someone through yourself.
+- **Upload control:** a minimum upload speed (slow ones are stopped and told why), and an optional **human check**, where someone new names a missing letter by PM (like `e f g _ i j`) before you upload to them. Right-click their chat and pick **Pass human check** to let someone through yourself.
 - **Transfers** with find (Ctrl+F), retry failed, sortable columns, and how long each one took.
 - **Notes:** albums and people you want to come back to, with your own notes, on their own tab.
 - Buddies, blocked users, your own user info with a description and a picture, and an all-time stats window.
