@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.0941
+- **Settings:** shows when your shares were last scanned, under the sharing count.
+
 ### 261217.0938
 - **Settings:** the Clear search history button is gone, so it can't be hit by accident. To clear it, right-click a past search on the Search tab and pick Clear history.
 
