@@ -17,6 +17,12 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.0935
+- **Chat:** the Human check only section lists the newest first.
+- **Chat:** fixed lines going blank or missing until you highlight them.
+- **Pass human check** (or Retry on a held upload) only lets through the files they have waiting now. Anything they ask for later still waits for their answer.
+- **Transfers:** right-click no longer has All stats (use the Stats tab).
+
 ### 261217.0838
 - **Stats** has its own tab, right before Log (the Stats button on Log is gone).
 - **Settings > Clear finished transfers:** finished downloads and uploads leave Transfers on their own, 10 seconds after they're done.
