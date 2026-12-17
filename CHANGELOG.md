@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261216.1932
+- **Chat:** the chat box fills its background with the chat color itself, so it never shows white blocks.
+
 ### 261216.1931
 - **Chat:** the whole chat box is redrawn when a line comes in, so it no longer leaves blank lines and leftover bits of text.
 
