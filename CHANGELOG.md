@@ -17,6 +17,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.0322
+- **Ctrl+Z** brings back the last thing you closed or removed: search tabs (in their old spot), chats (text and all; a room is joined again), Search list songs and Notes. In a text box with typing to undo, Ctrl+Z undoes the typing first.
+- **Human check:** asked once per person, no time limit: they can answer days later, even after restarts. A wrong answer gets one short "not quite" and the same question stays open; nothing is turned away. A right answer puts everything they asked for back in line.
+- **Uploads you retry** are remembered across a restart, still in line, and so is "never stopped for speed" for those people.
+- **Downloads** show an **All time** total too (files, size, how many people).
+- **Search tabs:** the strip past the last tab is plain background, and the scroll arrows are plain < > without boxes (dim when there's nowhere to go).
+
 ### 261217.0256
 - **Updates:** when a new version is ready, the RCseek icon at the top left of the window blinks (the dot at the bottom is gone). Click the icon for **Update to ... and restart**.
 - **The icon's menu** (click it, Alt+Space, or right-click the title bar) is RCseek's own now: Update / Check for updates now, and Quit RCseek. Windows' Restore, Move, Size and so on are gone from it.
