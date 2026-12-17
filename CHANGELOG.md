@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.0219
+- **Search:** hover the "(N hidden)" count to see why they're hidden (Types, 16/24-bit, Hide words, Free slot, blocked users...); right-click it to **Show hidden** (turns Filter off) or hide them again.
+- **Search tabs:** closing tabs or widening the window scrolls the tab strip back, so there's no empty gap on the left or arrows that aren't needed.
+
 ### 261216.2320
 - **Search list**
   - Double-click a song (or right-click **Download all copies**) downloads every copy found, for every picked song.
