@@ -17,6 +17,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.0256
+- **Updates:** when a new version is ready, the RCseek icon at the top left of the window blinks (the dot at the bottom is gone). Click the icon for **Update to ... and restart**.
+- **The icon's menu** (click it, Alt+Space, or right-click the title bar) is RCseek's own now: Update / Check for updates now, and Quit RCseek. Windows' Restore, Move, Size and so on are gone from it.
+- **The window can't get lost off-screen:** at start, after you drag it, and when a monitor is unplugged or changed, it's moved back so the title bar is on a screen.
+- **Chat:** @server (Soulseek's own messages, like a ban notice) is red in the chat list and in the chat.
+- **Chat:** no second date line for the same day after a restart.
+
 ### 261217.0239
 - **Updates:** RCseek checks GitHub every half hour (was every 6 hours), and the icon menu has **Check for updates now**. When one is downloaded, the Log says so and the green light shows at the bottom left.
 - **Chat:** the chat box is fully redrawn when a line comes in, when you scroll and when it's shown, so lines don't go missing until you select them.
