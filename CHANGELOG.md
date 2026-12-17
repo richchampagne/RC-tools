@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261216.1921
+- **Pass human check** always PMs them that they can download now, even when nothing of theirs is left in Transfers.
+
 ### 261216.1843
 - **Tooltips on every right-click menu item** (they follow the Show tooltips setting).
 - Plainer menu names: **Pass human check** (was Let through the human check), **Stop coloring this chat** / **Color this chat again** (was Forget).
