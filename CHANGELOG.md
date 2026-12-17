@@ -17,6 +17,12 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.0756
+- **Human check fix:** a question that was made while offline or banned and then lost in a restart was counted as asked, so those people never got it and their downloads waited forever. A question now counts as asked only once it has really been sent; any that never went out are sent within 20 seconds of being online.
+- **Update ready:** the white note in RCseek's icon blinks green, on the title bar and the taskbar; no more big green dot.
+- **Uploads:** one slot per person, always. Free slots are no longer handed to someone who already has one.
+- **Downloads:** Retry on one file no longer knocks that person's other queued files back to "offline" when the connection to them fails; only the files that were waiting on that connection are retried.
+
 ### 261217.0322
 - **Ctrl+Z** brings back the last thing you closed or removed: search tabs (in their old spot), chats (text and all; a room is joined again), Search list songs and Notes. In a text box with typing to undo, Ctrl+Z undoes the typing first.
 - **Human check:** asked once per person, no time limit: they can answer days later, even after restarts. A wrong answer gets one short "not quite" and the same question stays open; nothing is turned away. A right answer puts everything they asked for back in line.
