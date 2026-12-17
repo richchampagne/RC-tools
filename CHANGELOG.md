@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261216.1951
+- **Open chats: newest on top.** A new chat goes to the top of the list, a new human-check-only chat to the top of its section, and a chat that leaves that section (someone said something real) goes to the top.
+
 ### 261216.1946
 - **Chat:** private chats that are nothing but the human check (the question, their letter, the "wants" lines and RCseek's own replies) go in their own **Human check only** section at the bottom of Open chats, newest last. As soon as they or you say anything else, the chat moves up with the rest. New chats now always go at the end of the list, above that section.
 
