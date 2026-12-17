@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261216.1946
+- **Chat:** private chats that are nothing but the human check (the question, their letter, the "wants" lines and RCseek's own replies) go in their own **Human check only** section at the bottom of Open chats, newest last. As soon as they or you say anything else, the chat moves up with the rest. New chats now always go at the end of the list, above that section.
+
 ### 261216.1932
 - **Chat:** the chat box fills its background with the chat color itself, so it never shows white blocks.
 
