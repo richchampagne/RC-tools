@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.1033
+- **Chat:** unread chats stay unread (and the Chat tab stays blue) after a restart.
+
 ### 261217.1015
 - **Chat:** fixed other tabs showing through the chat box (from 261217.0935). The chat box is also drawn whole every time you go to the Chat tab, so lines don't go missing.
 
