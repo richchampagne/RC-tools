@@ -284,9 +284,9 @@ Roughly `flac -8 -e -p -r 8` plus an extra window set and exact final costing.
 
 - Written in **C with the native Win32 GUI**: no frameworks and no web views.
 - Search and download, sharing and uploads, browsing a user's files, and chat and rooms.
-- **Search list:** paste a list of songs (Artist - Title), or drop or paste music files, folders and .m3u lists, and it searches for FLAC copies of each one in the background, shows every copy found, and downloads the one you pick. Songs nothing was found for are searched again about once a day.
+- **Search list:** paste a list of songs (Artist - Title), or drop or paste music files, folders and .m3u lists, and it searches for FLAC copies of each one in the background, shows every copy found, and downloads the ones you pick (double-click a song for every copy). Song lists dropped in RCseek's folder are picked up on their own. Songs nothing was found for are searched again about once a day.
 - **Filters** for words, file types, 16-bit / 24-bit, video, free slots, and names to hide, with a history of filters you've used.
-- **Upload control:** a minimum upload speed (slow ones are stopped and told why), and an optional **human check**, where someone new names a missing letter by PM (like `e f g _ i j`) before you upload to them. Right-click their chat and pick **Pass human check** to let someone through yourself.
+- **Upload control:** a minimum upload speed (slow ones are stopped and told why), and an optional **human check**, where someone new names a missing letter by PM (like `e f g _ i j`) before you upload to them. Right-click their chat and pick **Pass human check** to let someone through yourself. There's no time limit: what they asked for waits, even across restarts.
 - **Transfers** with find (Ctrl+F), retry failed, sortable columns, and how long each one took.
 - **Notes:** albums and people you want to come back to, with your own notes, on their own tab.
 - Buddies, blocked users, your own user info with a description and a picture, and an all-time stats window.

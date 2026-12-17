@@ -17,6 +17,24 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261216.2320
+- **Search list**
+  - Double-click a song (or right-click **Download all copies**) downloads every copy found, for every picked song.
+  - Click and drag over rows to pick them, like every other list. Nothing re-sorts, refits or deselects while you pick: rows update in place, copies found while you look go at the end, and the top list only sorts when you click a column or add songs.
+  - Picking any number of copies works (it used to drop all but 10).
+  - Right-click **Cancel downloads** / **Cancel download** takes them out of Transfers so the copies can be picked again.
+  - The Copies and Got columns are gone: a copy's color says it all, the same as Search (blue asked for, orange coming in, green here, red failed).
+  - Search's **Hide** words apply to the Search list too.
+  - **Paste songs** (button, Ctrl+V or right-click) pastes copied text straight in, with no box; files, folders and .txt / .m3u lists copied in Explorer still work. The status line says what happened ("12 songs added, 3 already on the list").
+  - Song lists (.txt, .m3u) put in RCseek's own folder are read within 30 seconds, then go to the Recycle Bin.
+- **Human check:** no 10-minute limit: what someone asked for waits until they answer or you let them through. Held requests and open questions survive a restart, and Retry / Pass human check puts everything they asked for back in line, even from before a restart.
+- **Update light:** a blinking green light at the bottom left when a newer rcseek.exe_ is ready (from GitHub or put there by you). Click it to update and restart.
+- **Status bar:** shares now show audio, video and total; right-click it for **Rescan shares**.
+- **Transfers:** a **Today** total (files and size) for downloads and uploads, and a **Colors?** key by the find box.
+- **Chat:** a date line whenever the day changes. A chat that starts with "hi" no longer lands in Human check only.
+- **Log:** dates on every line, the whole log is kept in data\rcseek.log and reloaded at start, and **Newest on top**.
+- **Settings:** the slow-upload line is just "Stop uploads slower than __ KB/s" (details in its tooltip); the Minimize / X button shows its choices in color.
+
 ### 261216.1951
 - **Open chats: newest on top.** A new chat goes to the top of the list, a new human-check-only chat to the top of its section, and a chat that leaves that section (someone said something real) goes to the top.
 
