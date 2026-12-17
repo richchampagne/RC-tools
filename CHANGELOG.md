@@ -17,6 +17,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.0838
+- **Stats** has its own tab, right before Log (the Stats button on Log is gone).
+- **Settings > Clear finished transfers:** finished downloads and uploads leave Transfers on their own, 10 seconds after they're done.
+- **Transfers > Today** keeps its own count for the day (saved, so it survives restarts and clearing the list), and starts over at midnight.
+- **Human check:** once someone passes and gets the "you're in line" message, a chat that was nothing but the human check closes on its own.
+- **Chat:** a chat closing in the background no longer switches the one you're reading.
+
 ### 261217.0803
 - **Transfers:** Downloads and Uploads each show just **Today** (files and size), always; the All time totals are gone from there (they're still under Log > Stats).
 
