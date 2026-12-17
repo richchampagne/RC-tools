@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.0803
+- **Transfers:** Downloads and Uploads each show just **Today** (files and size), always; the All time totals are gone from there (they're still under Log > Stats).
+
 ### 261217.0756
 - **Human check fix:** a question that was made while offline or banned and then lost in a restart was counted as asked, so those people never got it and their downloads waited forever. A question now counts as asked only once it has really been sent; any that never went out are sent within 20 seconds of being online.
 - **Update ready:** the white note in RCseek's icon blinks green, on the title bar and the taskbar; no more big green dot.
