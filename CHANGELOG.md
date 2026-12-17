@@ -17,6 +17,12 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.1251
+- **Chat:** only someone else talking turns the Chat tab blue. Your own messages, like the human check question, don't.
+- **Chat:** hover over a chat to get an x at the far right that closes it.
+- **Chat:** Ctrl+click or Shift+click picks several chats. Right-click to pass the human check, add to buddies, block or close all of them. Del closes them all, and Ctrl+Z brings them all back.
+- **Search list:** right-click on an album row only shows Download folder, since Download did the same thing there.
+
 ### 261217.1033
 - **Chat:** unread chats stay unread (and the Chat tab stays blue) after a restart.
 
