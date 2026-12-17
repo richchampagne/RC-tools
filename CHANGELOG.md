@@ -17,6 +17,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.0236
+- **No more server bans from RCseek itself:**
+  - Its own PMs (human check, "you're in line", retries) go out one every 3 seconds, and the same words never go to the same person twice within 10 minutes. Retrying a pile of uploads used to send one PM per line, which looks like a flood to the server.
+  - At login and on **Retry failed**, downloads are asked for a few people a second instead of all at once.
+  - If the server does ban the account, RCseek says so in the Log with the time it'll be over, and doesn't try to connect until then (trying earlier only starts the ban over).
+- **Retry on an upload** that was stopped for speed, failed or turned away now puts it straight back in line and sends it on its own, instead of waiting for them to ask again.
+
 ### 261217.0219
 - **Search:** hover the "(N hidden)" count to see why they're hidden (Types, 16/24-bit, Hide words, Free slot, blocked users...); right-click it to **Show hidden** (turns Filter off) or hide them again.
 - **Search tabs:** closing tabs or widening the window scrolls the tab strip back, so there's no empty gap on the left or arrows that aren't needed.
