@@ -17,6 +17,12 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.1425
+- **Search list:** double-clicking a song that's already on its way cancels it. Double-click again, or press Ctrl+Z, to get it back.
+- **Ctrl+Z** now also undoes downloads removed in Transfers, downloads cancelled in the Search list, and Search list downloads you just started.
+- **Chat:** right-click a person (or several) and pick Ask human check again. The message says which time it is ("Asking again (3rd time)").
+- **Search list:** Download is back on album rows.
+
 ### 261217.1251
 - **Chat:** only someone else talking turns the Chat tab blue. Your own messages, like the human check question, don't.
 - **Chat:** hover over a chat to get an x at the far right that closes it.
