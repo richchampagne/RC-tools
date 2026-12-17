@@ -17,6 +17,11 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.0239
+- **Updates:** RCseek checks GitHub every half hour (was every 6 hours), and the icon menu has **Check for updates now**. When one is downloaded, the Log says so and the green light shows at the bottom left.
+- **Chat:** the chat box is fully redrawn when a line comes in, when you scroll and when it's shown, so lines don't go missing until you select them.
+- **Chat:** human-check-only chats don't turn the Chat tab blue or flash the taskbar; only real messages do.
+
 ### 261217.0236
 - **No more server bans from RCseek itself:**
   - Its own PMs (human check, "you're in line", retries) go out one every 3 seconds, and the same words never go to the same person twice within 10 minutes. Retrying a pile of uploads used to send one PM per line, which looks like a flood to the server.
