@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261216.1931
+- **Chat:** the whole chat box is redrawn when a line comes in, so it no longer leaves blank lines and leftover bits of text.
+
 ### 261216.1921
 - **Pass human check** always PMs them that they can download now, even when nothing of theirs is left in Transfers.
 
