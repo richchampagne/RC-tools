@@ -17,6 +17,11 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.1530
+- **Search:** picking a past search from the list just puts it in the box so you can change it. Press Enter to search, or right-click it on the start page and pick Search.
+- **Search:** the tab strip's < > arrows no longer blink when the mouse is near them while results are counting.
+- **Search:** an album row's right-click shows just Download, which gets the whole folder.
+
 ### 261217.1425
 - **Search list:** double-clicking a song that's already on its way cancels it. Double-click again, or press Ctrl+Z, to get it back.
 - **Ctrl+Z** now also undoes downloads removed in Transfers, downloads cancelled in the Search list, and Search list downloads you just started.
