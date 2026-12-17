@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.0938
+- **Settings:** the Clear search history button is gone, so it can't be hit by accident. To clear it, right-click a past search on the Search tab and pick Clear history.
+
 ### 261217.0935
 - **Chat:** the Human check only section lists the newest first.
 - **Chat:** fixed lines going blank or missing until you highlight them.
