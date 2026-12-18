@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.2124
+- Download folder is gone from every right-click menu. Download does it: on an album or folder it gets all of it.
+
 ### 261217.2122
 - **Search:** switching By user or Open keeps the files you picked picked and scrolls to them.
 
