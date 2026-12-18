@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.2040
+- **Transfers:** the Colors? tip no longer explains Queued.
+
 ### 261217.2037
 - **Search list:** right-click shows Cancel downloads only when a picked song has something on its way; otherwise it shows Download all copies.
 - **Search list:** the song you clicked stays plainly picked while you look at its copies below.
