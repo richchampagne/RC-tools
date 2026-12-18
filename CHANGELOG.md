@@ -300,6 +300,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261218.0141
+- Lines never go past column 80, even in a wider window: long names are cut in the middle so "up to date" ends at column 80.
+
 ### 261218.0133
 - `i` stays on until pressed again: every file in a batch shows its tracks while it remuxes.
 
