@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.1300
+- **Search: Stop / Continue.** A Stop button next to Search (or Esc in the results) stops a tab from taking in more results. What still comes in is kept aside, and Continue (or Search again with the same words) adds it.
+- **Search: Types history.** A small button by Types lists the types you used before, plus handy sets: flac, mp3, flac wav aiff, epub mobi azw3 pdf (ebooks), mkv mp4 avi, zip rar 7z, Any type.
+
 ### 261218.1245
 - **Their average speed** (from the Soulseek server): on Browse's top line, and in Transfers' Speed column for downloads that aren't moving, in brackets, like "(1.2 MB/s)". Search and the Search list already had it.
 
