@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.1224
+- **Search:** just @user (like @offhook) opens their files in Browse. @user words still searches only their files.
+- **Esc** clears every find and search box that has an x (Search, Find in transfers, Find in chats, Browse, the filters).
+
 ### 261218.1221
 - **Find in chats:** stop typing and it goes straight to the first chat with it (a name match first), scrolls the list to it, and puts the place it's said in view. Enter keeps going.
 - **Human check only:** RCseek's own daily reminders no longer move a chat to the top, so the newest people stay on top. A wrong answer's "Not quite" no longer takes a chat out of the section.
