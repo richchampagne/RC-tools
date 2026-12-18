@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.1221
+- **Find in chats:** stop typing and it goes straight to the first chat with it (a name match first), scrolls the list to it, and puts the place it's said in view. Enter keeps going.
+- **Human check only:** RCseek's own daily reminders no longer move a chat to the top, so the newest people stay on top. A wrong answer's "Not quite" no longer takes a chat out of the section.
+
 ### 261218.1217
 - **Uploads: Send now.** Right-click an upload that's waiting and pick Send now: it starts right away, past the slots and the one-at-a-time rule. On a person's row it sends everything of theirs that's waiting. It lets them past the human check too.
 - **Uploads: stalled ones give up their slot.** An upload with nothing moving for 30 seconds (even a retried one) goes back in line, and the next person gets the slot. It waits 2 minutes before it can have a slot again.
