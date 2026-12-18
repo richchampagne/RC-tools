@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.1232
+- **Status bar:** shows your public IP next to your name, as the Soulseek server sees it.
+
 ### 261218.1228
 - **Uploads you retried or let through** stay that way after a restart or update, even ones cut off mid-transfer when RCseek closed. When their client asks for the same file again, it goes with no question.
 
