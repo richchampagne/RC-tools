@@ -76,6 +76,8 @@ RCmux rewrites video files without touching a single frame. It cleans them up, d
   - keeps codec data, HDR and Dolby Vision intact
 
   `/k` leaves everything as it is.
+- **Leaner files:** drops H.264/HEVC delimiters, filler and repeated parameter sets (picture, HDR and Dolby Vision untouched) and joins PCM audio blocks. `/k` leaves them as they are.
+- **Built for the disk:** reads run ahead of the parser, unbuffered. When source and destination share one hard drive, it reads and writes in big alternating turns (up to 1 GB, by free RAM). AVX2 handles the big copies.
 - **In-place remux with `/o`:** the original is replaced only after a successful write.
 - **Up-to-date check:** files already written by the current rcebml, still clean (no chapters, attachments, tags, track names or flags other than default) and titled by their file name are skipped. `/f` forces a remux anyway.
 - **Subtitle files beside the source go in:** `name.srt`, `.ass`, `.ssa`, `.vtt`, `.sup`, and tagged ones like `name.en.forced.srt` or `name.English.sdh.srt`. They're deleted once the remux succeeds.

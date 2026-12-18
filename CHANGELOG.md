@@ -356,6 +356,15 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261218.1441
+- **New rcebml 261218.1441:** files written by older versions get remuxed once more.
+- **Smaller video:** drops H.264/HEVC access unit delimiters, filler, and in-stream copies of the parameter sets the header already holds. The picture is untouched, and Dolby Vision and HDR10+ data are kept.
+- **Smaller PCM:** consecutive PCM audio blocks are joined, up to 100 ms each, in timestamp order.
+- **Faster reads:** four reads run ahead of the parser, unbuffered.
+- **Same spinning drive:** source and destination on one HDD read and write in big turns (64 MB to 1 GB, by free RAM), never at the same time, so the head stops jumping.
+- **AVX2:** large memory copies, and the start-code scan for TS/M2TS.
+- `p` shows "pausing" until the file ends.
+
 ### 261218.0150
 - "up to date" lines up on the right, ending at column 80 for every file.
 
