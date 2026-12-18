@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.2052
+- **Browse:** remembers the folder you were on for each person, even after a restart.
+
 ### 261217.2046
 - **Browse:** an artist folder whose own entry has no files now lists its albums on the right too (it showed nothing).
 - **Browse:** the file list's right-click has just Download (no Download folder).
