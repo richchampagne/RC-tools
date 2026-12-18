@@ -300,6 +300,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261218.0150
+- "up to date" lines up on the right, ending at column 80 for every file.
+
 ### 261218.0144
 - `i` and `d` stay on the same screen: the info and tracks print under the file's name, above the bar, with no screen switching or clearing.
 
