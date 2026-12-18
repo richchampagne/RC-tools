@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.1228
+- **Uploads you retried or let through** stay that way after a restart or update, even ones cut off mid-transfer when RCseek closed. When their client asks for the same file again, it goes with no question.
+
 ### 261218.1224
 - **Search:** just @user (like @offhook) opens their files in Browse. @user words still searches only their files.
 - **Esc** clears every find and search box that has an x (Search, Find in transfers, Find in chats, Browse, the filters).
