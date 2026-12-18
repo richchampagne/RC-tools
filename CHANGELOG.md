@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.1058
+- **Transfers:** sorting by Speed or Time keeps what's moving on top, both ways round, in uploads and downloads.
+- **Update:** the new copy waits 30 seconds for the old one to close again (was 5 minutes).
+
 ### 261218.0216
 - **Stats:** new Busy tab with charts of downloads (blue) and uploads (green):
   - by hour of day, by weekday, the last 30 days, or the last 48 hours
