@@ -38,7 +38,7 @@ RCrd, the old folder remover, is retired: RCdel does its job now.
 
 RCmux rewrites video files without touching a single frame. It cleans them up, drops the tracks you don't want, adds subtitle files, and converts MP4 and Blu-ray/TV transport streams to MKV. It does all of this with its own Matroska writer, **rcebml ('First Light')**, written from scratch in assembly.
 
-- **117 KB**, about 14,000 lines of hand-written x64 assembly.
+- **127 KB**, about 16,000 lines of hand-written x64 assembly.
 - **Faster than mkvmerge** in testing: an 805 MB transport stream took 3.2 s against mkvmerge's 4.0 s.
 - **Packet-identical** to mkvmerge on the TS/M2TS test files (H.264, HEVC, MPEG-2, AAC, AC-3, E-AC-3, DTS-HD, TrueHD, MP3 and PGS): every packet has the same bytes, and decoding gives identical frames and audio.
 
@@ -60,14 +60,15 @@ RCmux rewrites video files without touching a single frame. It cleans them up, d
 **Does**
 - **Info view:** `rcmux movie.mkv` shows the container, size, duration, title and writing app, plus every track grouped as video, audio and subtitles, with codec, resolution, frame rate, bit depth, channels, language and flags. Non-English tracks are flagged in red.
 - **Atmos and DTS-HD spotted from the audio itself:** the container only says E-AC-3, TrueHD or DTS, so RCmux reads the first frame of each of those tracks and shows `E-AC-3 Atmos`, `TrueHD Atmos`, `DTS:X`, `DTS-HD MA`, `DTS-HD HRA` or `DTS Express`. It takes one small read per track, so the info view stays instant.
-- **Tracks fixed on their own:** a remux keeps the best track of each kind and drops the rest, with no questions asked. Only when it can't tell, for example two tracks just as good or no English audio, does it show the file and wait for you: `a2 s3`, ranges like `s2-s20`, `e` for everything not English, `-` for the marked ones, `left` / `right` / `down` / `up` to turn the video, `r` to keep all. `/a` keeps every track, and `/p` asks after the info view.
+- **Tracks fixed on their own:** a remux keeps the best track of each kind and drops the rest, with no questions asked. Only when it can't tell, for example two tracks just as good or no English audio, does it show the file and wait for you: `a2 s3`, ranges like `s2-9` (same as `s2-s9`) or `s7-` (s7 to the last), `e` for everything not English, `-` for the marked ones, `left` / `right` / `down` / `up` to turn the video, `r` to keep all. `/a` keeps every track, and `/p` asks after the info view.
 - **One of each, the best one:** the info view marks every track that isn't the best of its kind with a `-` after its number (`a2-`) and shows it in dark gray. Commentary and audio description tracks lose to the main track. Audio is ranked by codec (TrueHD Atmos, DTS:X, TrueHD, DTS-HD MA, lossless, DTS-HD HRA, E-AC-3 Atmos, E-AC-3, DTS, AC-3, Opus, AAC) and then channels. For subtitles, SRT with SDH beats SDH in any other format, which beats plain SRT, then PGS; forced-only tracks win only when there's nothing else. English or `und` always comes first.
 - **SDH is spotted** from the hearing-impaired flag or "SDH", "CC" or "hearing" in the track name, for picking the best subtitle. Like every other flag except default, it isn't written to the output.
 - **A guard against dropping the last video, audio or English subtitle track** by accident. Subtitles that are all in other languages can all go, and a file with no subtitles may lose all its video or all its audio, to make an audio-only or a silent file.
 - **Lossless rotation** with `/r:left`, `/r:right`, `/r:down` (180°) or `/r:up` (none). Not a single frame is re-encoded: RCmux sets Matroska's rotation flag, which players such as MPC-BE, mpv and anything built on FFmpeg follow. It turns from how the video plays now, and the info view shows `rotated left`, `rotated right` or `upside down`. Phone videos keep their rotation when MP4 becomes MKV.
+- **Keys while it remuxes:** `i` shows the file's info and tracks on a screen of their own, with the bar still running; `i` again goes back. `d` pauses the remux and asks which tracks to drop: pick some and that file starts over without them, or press Enter and it carries on where it was.
 - **Default cleanup:**
   - strips track names, tags, chapters and attachments
-  - titles the file by its name
+  - titles the file by its name, less a `.dovi` or `.av1` marker (`movie.dovi.mkv` is titled `movie`)
   - writes BCP 47 languages (`en`, `fr`, `de`)
   - converts ASS, SSA and WebVTT subtitles to SRT
   - orders tracks video, audio, subtitles, with the first of each as default
@@ -95,13 +96,16 @@ rcmux [/a] [/d list] [/f] [/h:command] [/k] [/m] [/o] [/p] [/r:dir]
 - **xxHash64** by default for raw speed, or **SHA-256** with `/s`.
 - **Multithreaded** with automatic tuning: up to 64 threads on SSDs and network drives, and one thread on hard drives so they don't thrash.
 - **sha256sum-compatible lists**, both writing and checking (`/c`).
-- **Duplicate finder** (`/d`): it groups files by size, then compares only the first and last 64 KB of the candidates, and hashes in full only what still matches. Biggest duplicates are shown first.
-- **Duplicate killer** (`/x`): it keeps the first copy in the order you give the folders. xxHash64 matches are **checked byte by byte** before anything is deleted, so a hash collision can never cost you a file. It lists each file it deletes; `/q` keeps it quiet.
+- **Duplicate finder** (`/d`): it groups files by size, then compares only the first and last 64 KB of the candidates, and hashes in full only what still matches. Biggest duplicates are shown first. Folders are scanned by several threads at once on SSDs.
+- **Duplicate killer** (`/x`): **deletes as it scans**, so the copies in the folder you're in are gone before it reaches the subfolders. The first copy found is kept: your folder before its subfolders, earlier sources before later ones. Same-size files are compared by their first and last 64 KB, then **byte by byte** before anything is deleted, so nothing is ever deleted on a hash match alone. A live line shows files scanned, deleted and space freed, with the file at hand under it; deleted files are listed above it (`/q` keeps it quiet). `q` stops at once and keeps what's done.
+- **Empty files are never touched** unless you add `/0`, which counts them as duplicates of each other.
+- **A summary at the end,** stopped or not: `2068 files  8.9 GiB  485 deleted  2.3 GiB freed  in 0:42.710`.
 - Never hashes its own output file.
-- **55 KB.**
+- **60 KB.**
 
 ```
-rcsum [/c list] [/d] [/e] [/mt:n] [/q] [/s] [/w] [/x] source [source ...]
+rcsum [/0] [/c list] [/d] [/e] [/mt:n] [/q] [/s] [/w] [/x]
+      source [source ...]
 ```
 
 ---

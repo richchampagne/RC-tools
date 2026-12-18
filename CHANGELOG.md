@@ -288,8 +288,22 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261218.0103
+- **Keys while remuxing:** `i` shows the info and tracks on their own screen (`i` again goes back). `d` pauses and asks which tracks to drop: picked ones start the file over, Enter carries on where it was.
+
+### 261216.1927
+- The title leaves out a `.dovi` or `.av1` marker in the file name: `movie.dovi.mkv` is titled `movie`.
+
+### 261216.1800
+- Open-ended ranges: `s7-` drops s7 to the last. `s2-9` is the same as `s2-s9`; the help says so.
+- The version line no longer shows mid-batch when a file stops to ask which tracks to keep.
+
+### 261215.1939
+- The info view splits tags: `Tags: 1 file, 3 tracks`.
+
 ### 261214.0956
-- Current build.
+- A remux fixes tracks on its own (keeps the best of each kind) and only stops to ask when it can't tell. `/a` keeps all tracks. No timed pause.
+- Commentary and description tracks lose to the main track.
 
 ### 261212.0648
 - Long names are shortened in the middle to fit the window, keeping the start and the `.mkv`.
@@ -310,8 +324,17 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261214.1620
+- A summary line at the end of `/d` and `/x`, also after `q`: files, size, deleted, freed, skipped, time.
+
 ### 261214.1615
-- Current build.
+- `/0`: empty files count as duplicates only when asked. Without it they're never listed or deleted.
+- **`/x` deletes as it scans:** the folder you're in first, then its subfolders. The first copy found is kept, and every copy is checked byte by byte before it goes.
+- A live status line with files scanned, deleted and freed, and the file at hand under it.
+- `/d` scans folders with several threads on SSDs.
+- A header line says what it's doing and where.
+- `q` and `Ctrl+C` stop at every stage, including the folder scan and `/x`.
+- Switches can be joined: `/xe` = `/x /e`.
 
 ### 261203.2333
 - `/x` deletes duplicates and lists what it deleted; `/q` silences that list.
