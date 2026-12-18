@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.0208
+- **Chat:** right-click a person's chat: Delete (was Close). Rooms keep Leave room.
+
 ### 261218.0126
 - **Transfers:** a download that tries again on its own shows when, counting down: "User offline, retry in 1:45".
 - **Transfers:** the status no longer repeats itself ("User offline: User offline").
