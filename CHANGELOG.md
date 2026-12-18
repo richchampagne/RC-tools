@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.1107
+- **Stats:** They took, I took, Browsing and Chat have a switch row for their two lists (like "Who took (12) · What they took (13)"), so only one list shows at a time. Each tab remembers its list, and Stats remembers the tab, even after a restart.
+- **Right-click a person anywhere:** User stats sits under User info and opens their page on Stats.
+
 ### 261218.1058
 - **Transfers:** sorting by Speed or Time keeps what's moving on top, both ways round, in uploads and downloads.
 - **Update:** the new copy waits 30 seconds for the old one to close again (was 5 minutes).
