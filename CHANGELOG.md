@@ -17,6 +17,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.1950
+- **Search:** right-click has Cancel download for files still on their way (an album row cancels its whole folder). Double-clicking them cancels too. Ctrl+Z brings them back.
+- **Human check:** if there's no answer, the question goes out again a day later, up to the number set in Settings next to Human check (3 by default). The last one says "Final reminder". Asking for a file starts the day over. After the final reminder there are no more automatic ones, but asking for files still sends the question (at most once an hour).
+- **Chat:** right-click the Human check only title to remove every chat that got the final reminder and still no answer. Ctrl+Z brings them back.
+- **Chat:** the second line of a message is indented one more space.
+- Fixed: the human check's "asked again" count was lost on restart.
+
 ### 261217.1530
 - **Search:** picking a past search from the list just puts it in the box so you can change it. Press Enter to search, or right-click it on the start page and pick Search.
 - **Search:** the tab strip's < > arrows no longer blink when the mouse is near them while results are counting.
