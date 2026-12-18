@@ -17,6 +17,15 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.0216
+- **Stats:** new Busy tab with charts of downloads (blue) and uploads (green):
+  - by hour of day, by weekday, the last 30 days, or the last 48 hours
+  - by size or by number of files
+  - as bars or lines
+  - with totals and the busiest time; the choices are remembered
+- **Transfers:** the top lines show just what's moving, what's waiting, and Today (the list total is gone).
+- **Update:** fixed the new version sometimes not opening after "Update and restart"; it now waits for the old one to finish closing.
+
 ### 261218.0208
 - **Chat:** right-click a person's chat: Delete (was Close). Rooms keep Leave room.
 
