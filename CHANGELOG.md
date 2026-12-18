@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.1235
+- **Human check message:** the last line now just says "(Asked by RCseek: github link)".
+
 ### 261218.1232
 - **Status bar:** shows your public IP next to your name, as the Soulseek server sees it.
 
