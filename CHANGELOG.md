@@ -17,6 +17,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.0116
+- **Human check: daily free share.** Until someone answers, they still get up to 50 files and 5 GB a day with no question (set it in Settings, beside Human check).
+  - Anything past that waits for their answer, or for the next day's share, which lets it through on its own.
+  - Answering, or Pass human check, still lets them in with no limit.
+  - Set files to 0 to make everyone new answer first, like before.
+  - Kept across restarts in data\rcseek.allow.
+
 ### 261218.0006
 - **Chat:** Pass human check and Ask human check again only show for people who got the human check and haven't passed it.
 - **Search list:** fixed a double line in the right-click menu.
