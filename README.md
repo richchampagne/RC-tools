@@ -65,7 +65,7 @@ RCmux rewrites video files without touching a single frame. It cleans them up, d
 - **SDH is spotted** from the hearing-impaired flag or "SDH", "CC" or "hearing" in the track name, for picking the best subtitle. Like every other flag except default, it isn't written to the output.
 - **A guard against dropping the last video, audio or English subtitle track** by accident. Subtitles that are all in other languages can all go, and a file with no subtitles may lose all its video or all its audio, to make an audio-only or a silent file.
 - **Lossless rotation** with `/r:left`, `/r:right`, `/r:down` (180°) or `/r:up` (none). Not a single frame is re-encoded: RCmux sets Matroska's rotation flag, which players such as MPC-BE, mpv and anything built on FFmpeg follow. It turns from how the video plays now, and the info view shows `rotated left`, `rotated right` or `upside down`. Phone videos keep their rotation when MP4 becomes MKV.
-- **Keys while it remuxes:** `i` shows the file's info and tracks on a screen of their own, with the bar still running, for every file in the batch until you press `i` again. `d` pauses the remux and asks which tracks to drop: pick some and that file starts over without them, or press Enter and it carries on where it was.
+- **Keys while it remuxes:** `i` prints the file's info and tracks right above the bar, and does the same for every file in the batch until you press `i` again. `d` pauses the remux and asks which tracks to drop: pick some and that file starts over without them, or press Enter and it carries on where it was.
 - **Default cleanup:**
   - strips track names, tags, chapters and attachments
   - titles the file by its name, less a `.dovi` or `.av1` marker (`movie.dovi.mkv` is titled `movie`)
