@@ -17,6 +17,11 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.2037
+- **Search list:** right-click shows Cancel downloads only when a picked song has something on its way; otherwise it shows Download all copies.
+- **Search list:** the song you clicked stays plainly picked while you look at its copies below.
+- **Browse:** clicking a folder with no files of its own (like the top one) lists its albums on the right, with size and file count. Double-click one to open it, or right-click to download it.
+
 ### 261217.1950
 - **Search:** right-click has Cancel download for files still on their way (an album row cancels its whole folder). Double-clicking them cancels too. Ctrl+Z brings them back.
 - **Human check:** if there's no answer, the question goes out again a day later, up to the number set in Settings next to Human check (3 by default). The last one says "Final reminder". Asking for a file starts the day over. After the final reminder there are no more automatic ones, but asking for files still sends the question (at most once an hour).
