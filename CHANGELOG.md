@@ -392,6 +392,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261218.1211
+- **Variable block size**, on by default: each 4096-sample section is split into 2048 and 1024-sample frames wherever that's smaller. 0.28% smaller files on real music, at about 2.9x the encoding time.
+- **`/c` compatible mode:** fixed 4096-sample blocks, no escape codes, and 4-bit rice parameters for 16-bit audio, for older hardware players.
+- **`/m` keeps metadata:** tags, pictures, cue sheets and application blocks.
+- Already-done files are recognized by mode, so `/c` and default files don't get mixed up. New engine version, so existing files re-encode once.
+- Help rewritten, switches ordered by use, plainer colors, and no name after RCflac in the title line.
+
 ### 261218.0203
 - A FLAC that's a symlink re-encodes the real file it points to; the link stays a link (before, the link was replaced by a plain file and the real file kept the old version).
 

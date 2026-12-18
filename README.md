@@ -185,28 +185,32 @@ rclnk [/min | /max] [/o file.lnk | folder] target [args...]
 **FLAC encoder and re-encoder with its own FLAC codec written in assembly.**
 
 - **No flac.exe and no libFLAC.** The encoder and decoder are written from scratch in NASM.
-- **Smaller than `flac -8ep`** on every test file: more windows, every predictor order and precision tried, and the final choice costed to the exact bit.
+- **Smaller than `flac -8ep`** on every test file: more windows, every predictor order and precision tried, variable block sizes, and the final choice costed to the exact bit.
 - **Every frame verified:** each new frame is decoded again and compared sample by sample with the source before the file is replaced. If anything differs, the original is left untouched.
 - **Fast:** all logical processors, a 16-bit path that does 16 multiply-adds per instruction, AVX-VNNI on CPUs that have it, and decoding overlapped with encoding.
 - **WAV → FLAC,** with the WAV deleted after a successful conversion; `/k` keeps it.
+- **Strips all metadata** by default; `/m` keeps tags, pictures and cue sheets.
+- **`/c` compatible mode** for older hardware players: fixed 4096-sample blocks and only the most widely supported coding options.
 - **FLAC → WAV** with `/x`, or `/x-` to delete the FLAC once the WAV is written.
 - **Quiet modes** that work the same as RCcopy's (`/q` plus letters).
 - **Clear results:** names turn bright green when done, dark green when already up to date, and red when bad.
 
 ```
-rcflac [/e] [/f] [/k] [/mt:n] [/q] [/t] [/w] [/x[-]] source [...]
+rcflac [/c] [/e] [/f] [/k] [/m] [/mt:n] [/q[efps]] [/t] [/w] [/x[-]] source [...]
 ```
 
 | Switch | Meaning |
 |---|---|
 | `/e` | include subfolders |
-| `/f` | force: re-encode files the current engine already did; overwrite an existing `.flac` (from WAV) or `.wav` (with `/x`) |
-| `/k` | keep the WAV after converting it |
-| `/mt:n` | threads 1–64 (default: all logical processors) |
-| `/q` | quiet; letters show parts: `e` errors, `f` files, `p` progress, `s` summary (`/qes`) |
-| `/t` | test only: decode, CRC and MD5 check, nothing written |
-| `/w` | all white |
 | `/x` | extract `name.flac` to `name.wav`, keeping the FLAC; `/x-` deletes the FLAC |
+| `/k` | keep the WAV after converting it |
+| `/m` | keep metadata: tags, pictures, cue sheets and application blocks |
+| `/f` | force: re-encode up-to-date files; overwrite an existing `.flac` (from WAV) or `.wav` (with `/x`) |
+| `/t` | test only: decode, CRC and MD5 check, nothing written |
+| `/q` | quiet; letters show parts: `e` errors, `f` files, `p` progress, `s` summary (`/qes`) |
+| `/c` | compatible: fixed 4096-sample blocks, no escape codes, 4-bit rice parameters for 16-bit audio |
+| `/mt:n` | threads 1–64 (default: all logical processors) |
+| `/w` | no color |
 
 `source` is any mix of files, folders and masks (`*.flac`, `*.wav`, `m*`). A folder means every `.flac` and `.wav` in it. Folders named `.BAD` are always skipped.
 
@@ -224,15 +228,18 @@ Errorlevels: `0` ok, `1` bad or failed files, `2` bad switch, no source or CPU t
 
 **What it writes**
 
-Only `fLaC`, STREAMINFO (block size 4096, frame size range, rate, channels, bits, total samples, MD5), a SEEKTABLE with a point every 10 seconds, and a VORBIS_COMMENT holding just the vendor string `RCflac <engine>`. No padding, tags, pictures, cue sheets, ID3 or APE.
+Only `fLaC`, STREAMINFO (block size range, frame size range, rate, channels, bits, total samples, MD5), a SEEKTABLE with a point every 10 seconds, and a VORBIS_COMMENT holding just the vendor string `RCflac <engine>`. No padding, tags, pictures, cue sheets, ID3 or APE.
+
+With `/m`, the original tags go into that VORBIS_COMMENT after the vendor string, and pictures, cue sheets and application blocks follow it unchanged, in their original order. Padding and the old seek table are still dropped.
 
 **Up-to-date check and versions**
-- **Two version stamps:** the program version (title, help, exe properties), and the engine version (`261129.1457`), which is written into each file and changes only when the encoder's output changes.
-- **Files already done are skipped:** a file counts as done when its vendor stamp is the current engine or newer, it has no tags, and its blocks are exactly the three above. A program update that doesn't change the encoder never re-encodes the library.
+- **Two version stamps:** the program version (title, help, exe properties), and the engine version (`261218.1211`), which is written into each file and changes only when the encoder's output changes.
+- **Files already done are skipped:** a file counts as done when its vendor stamp is the current engine or newer, its block mode matches (variable by default, fixed with `/c`), and, without `/m`, it has no tags and its blocks are exactly the three above. A program update that doesn't change the encoder never re-encodes the library.
 - **Skipping is instant:** only the first 256 KB is read, so a done file costs about a millisecond however big it is.
 
 **The encoder**
-- **Frames:** 4096 samples.
+- **Variable block size:** each 4096-sample section is encoded as one frame and as two halves, each half again as one frame or two quarters, down to 1024 samples. The combination with the fewest bytes is written. On real music this is 0.28% smaller than fixed blocks (0.01% to 0.55% per song) at about 2.9x the encoding time. `/c` uses fixed 4096-sample frames.
+- **Compatible mode (`/c`):** fixed blocks, no escape-coded partitions, and 4-bit rice parameters for 16-bit audio, the spec's (RFC 9639) recommendation for the widest decoder support.
 - **Stereo:** left, right, side and mid are all encoded in full, and the cheapest of L/R, L/S, S/R and M/S is written. 32-bit stereo is coded independently.
 - **Subframes:** CONSTANT when every sample is the same, wasted low bits shifted out, VERBATIM as a fallback so a frame never costs more than raw PCM, and FIXED predictors of order 0 to 4.
 - **LPC, orders 1 to 12, 9 windows:** tukey(0.5), partial_tukey(2), partial_tukey(3) and punchout_tukey(3), which is `flac -8`'s set plus partial_tukey(3).
@@ -275,7 +282,7 @@ Roughly `flac -8 -e -p -r 8` plus an extra window set and exact final costing.
 - 64-bit Windows.
 - A CPU with AVX2, FMA, BMI1/2 and LZCNT: Intel Haswell (2013) or AMD Zen (2017) and newer. On anything older it says so and exits with errorlevel 2 instead of crashing.
 - AVX-VNNI is used when present.
-- **85 KB.**
+- **86 KB.**
 
 **Building:** NASM 2.16 and mingw-w64 `ld` and `windres`. The sources are `rcflac.asm` (front end, files, WAV, pipeline, threads, output), `enc.inc` (encoder and per-frame verify), `dec.inc` (decoder), `md5.inc`, `rcflac.rc` and `rcflac.ico`. The AVX-VNNI instruction is emitted as raw bytes by the `VDPW` macro, because NASM 2.16 can't encode it.
 
