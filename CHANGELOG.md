@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.0006
+- **Chat:** Pass human check and Ask human check again only show for people who got the human check and haven't passed it.
+- **Search list:** fixed a double line in the right-click menu.
+
 ### 261217.2124
 - Download folder is gone from every right-click menu. Download does it: on an album or folder it gets all of it.
 
