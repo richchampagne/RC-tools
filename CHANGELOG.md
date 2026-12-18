@@ -17,6 +17,11 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.1217
+- **Uploads: Send now.** Right-click an upload that's waiting and pick Send now: it starts right away, past the slots and the one-at-a-time rule. On a person's row it sends everything of theirs that's waiting. It lets them past the human check too.
+- **Uploads: stalled ones give up their slot.** An upload with nothing moving for 30 seconds (even a retried one) goes back in line, and the next person gets the slot. It waits 2 minutes before it can have a slot again.
+- **Check for updates now:** if there's a newer RCseek, it downloads, goes in, and RCseek restarts. No extra click.
+
 ### 261218.1212
 - **Chat:** Find in chats (Ctrl+F), above the chat list. It looks for a name or words in every open chat, and chats without it go dim. Enter goes to the next place it's said, through each chat and on to the next one; Shift+Enter goes back. Esc or the x clears it.
 - **Transfers:** Slots on the uploads line, with up/down arrows. It's the same setting as in Settings and is saved at once.
