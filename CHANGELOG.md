@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.1245
+- **Their average speed** (from the Soulseek server): on Browse's top line, and in Transfers' Speed column for downloads that aren't moving, in brackets, like "(1.2 MB/s)". Search and the Search list already had it.
+
 ### 261218.1235
 - **Human check message:** the last line now just says "(Asked by RCseek: github link)".
 
