@@ -300,6 +300,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261218.0133
+- `i` stays on until pressed again: every file in a batch shows its tracks while it remuxes.
+
 ### 261218.0103
 - **Keys while remuxing:** `i` shows the info and tracks on their own screen (`i` again goes back). `d` pauses and asks which tracks to drop: picked ones start the file over, Enter carries on where it was.
 
