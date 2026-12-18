@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261217.2055
+- Hovering Find in this user's files (Browse) and the Search filter, Types and Hide boxes shows an x that clears them, like the search box and Find in transfers.
+
 ### 261217.2052
 - **Browse:** remembers the folder you were on for each person, even after a restart.
 
