@@ -372,12 +372,19 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261218.0203
+- A FLAC that's a symlink re-encodes the real file it points to; the link stays a link (before, the link was replaced by a plain file and the real file kept the old version).
+
 ### 261214.1630
-- Current build.
+- **Faster, same files:** a 16-bit path for the predictor search (16 multiply-adds per instruction), AVX-VNNI on CPUs that have it (Alder Lake and newer), and the next chunk decoded while the threads encode the current one. Output is byte-identical to before.
+- **Already-done files stay skipped across updates:** files carry an engine version that only changes when the encoder's output does, so a program update no longer re-encodes the library.
+- Lines fit 80 columns: long folder and file names are shortened in the middle with `…`.
+- `q` also works while skipping done files and while scanning folders.
+- On a CPU without AVX2 it says the processor is too old instead of crashing.
 
 ### 261209.1830
 - A 256 KB partial read makes the up-to-date check near-instant.
-- `/x-` deletes the FLAC after extracting, only for files that came from a WAV.
+- `/x-` extracts to WAV, then deletes the FLAC once the WAV is written.
 
 ### December 2026 (first builds)
 - Its own FLAC encoder and decoder in x64 assembly: no flac.exe or libFLAC. Smaller files than `flac -8ep`, and every frame is checked before the file is replaced.

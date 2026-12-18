@@ -220,6 +220,7 @@ Errorlevels: `0` ok, `1` bad or failed files, `2` bad switch, no source or CPU t
 - **WAV output (`/x`):** byte-identical to `flac -d` in testing. Plain PCM header for 1–2 channels at 8 or 16 bits, extensible with the speaker layout for anything else. An existing `name.wav` is skipped unless `/f`.
 - **Bad files** (broken source: not FLAC, bad header, CRC error, lost sync, truncated, MD5 mismatch) are moved to a `.BAD` folder beside them.
 - **Failed files** (can't open, read or write error, out of memory, unsupported format, verify failure, can't replace) are left exactly as they were.
+- **Symlinks:** a FLAC that's a symlink has the real file it points to re-encoded, and the link stays a link.
 
 **What it writes**
 
@@ -274,7 +275,7 @@ Roughly `flac -8 -e -p -r 8` plus an extra window set and exact final costing.
 - 64-bit Windows.
 - A CPU with AVX2, FMA, BMI1/2 and LZCNT: Intel Haswell (2013) or AMD Zen (2017) and newer. On anything older it says so and exits with errorlevel 2 instead of crashing.
 - AVX-VNNI is used when present.
-- **84 KB.**
+- **85 KB.**
 
 **Building:** NASM 2.16 and mingw-w64 `ld` and `windres`. The sources are `rcflac.asm` (front end, files, WAV, pipeline, threads, output), `enc.inc` (encoder and per-frame verify), `dec.inc` (decoder), `md5.inc`, `rcflac.rc` and `rcflac.ico`. The AVX-VNNI instruction is emitted as raw bytes by the `VDPW` macro, because NASM 2.16 can't encode it.
 
