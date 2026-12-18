@@ -17,10 +17,15 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.0126
+- **Transfers:** a download that tries again on its own shows when, counting down: "User offline, retry in 1:45".
+- **Transfers:** the status no longer repeats itself ("User offline: User offline").
+- Corrected the docs: Pass human check only lets through what they have waiting at that moment, not everything later.
+
 ### 261218.0116
 - **Human check: daily free share.** Until someone answers, they still get up to 50 files and 5 GB a day with no question (set it in Settings, beside Human check).
   - Anything past that waits for their answer, or for the next day's share, which lets it through on its own.
-  - Answering, or Pass human check, still lets them in with no limit.
+  - Answering lets them in for good, with no limit. Pass human check only lets through what they have waiting at that moment.
   - Set files to 0 to make everyone new answer first, like before.
   - Kept across restarts in data\rcseek.allow.
 

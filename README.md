@@ -295,7 +295,7 @@ Roughly `flac -8 -e -p -r 8` plus an extra window set and exact final costing.
   - **Daily free share:** until they answer, a person still gets up to **50 files and 5 GB a day** (Settings, beside Human check), with no question. Anything past that waits for their answer, or for the next day's share, which releases it on its own. Set files to 0 to make everyone new answer first.
   - **Reminders:** no answer in a day sends the question again, up to **3** times (Settings); the last one says "Final reminder". Asking for a file starts the day over.
   - **No time limit:** what they asked for waits, even across restarts.
-  - **By hand:** right-click their chat: **Pass human check** lets through what they have waiting now; **Ask human check again** resends it, saying which time it is. Right-click the **Human check only** title to remove everyone past the final reminder.
+  - **By hand:** right-click their chat: **Pass human check** lets through only what they have waiting now (it doesn't let them in for good: later requests still need the answer or fit in the daily share); **Ask human check again** resends it, saying which time it is. Right-click the **Human check only** title to remove everyone past the final reminder.
 - **Transfers** with find (Ctrl+F), retry failed, sortable columns, and how long each one took.
 - **Notes:** albums and people you want to come back to, with your own notes, on their own tab.
 - Buddies, blocked users, your own user info with a description and a picture, and an all-time stats window.
