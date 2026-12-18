@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261218.1212
+- **Chat:** Find in chats (Ctrl+F), above the chat list. It looks for a name or words in every open chat, and chats without it go dim. Enter goes to the next place it's said, through each chat and on to the next one; Shift+Enter goes back. Esc or the x clears it.
+- **Transfers:** Slots on the uploads line, with up/down arrows. It's the same setting as in Settings and is saved at once.
+
 ### 261218.1107
 - **Stats:** They took, I took, Browsing and Chat have a switch row for their two lists (like "Who took (12) · What they took (13)"), so only one list shows at a time. Each tab remembers its list, and Stats remembers the tab, even after a restart.
 - **Right-click a person anywhere:** User stats sits under User info and opens their page on Stats.
