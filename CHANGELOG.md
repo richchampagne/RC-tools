@@ -366,6 +366,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261219.0042
+- `/u` updates rcmux.exe to the latest version here on GitHub.
+- Output is written as `name.mkv.rctmp` and renamed when done, so an unfinished file is easy to spot. A destination that already exists still needs `/o`.
+- Writing application is the official name: "RCmux 261219.0042".
+- The up-to-date check goes by the rcebml version only, so the name change to 'First Night' doesn't make files remux again. Older files saying "rcmux" still count.
+- Fixed: preallocating the output (261218.1441 had stopped doing it).
+
 ### 261219.0031
 - rcebml is now called 'First Night' (same engine, so nothing gets remuxed again).
 

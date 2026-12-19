@@ -79,6 +79,8 @@ RCmux rewrites video files without touching a single frame. It cleans them up, d
 - **Leaner files:** drops H.264/HEVC delimiters, filler and repeated parameter sets (picture, HDR and Dolby Vision untouched) and joins PCM audio blocks. `/k` leaves them as they are.
 - **Built for the disk:** reads run ahead of the parser, unbuffered. When source and destination share one hard drive, it reads and writes in big alternating turns (up to 1 GB, by free RAM). AVX2 handles the big copies.
 - **In-place remux with `/o`:** the original is replaced only after a successful write.
+- **Unfinished files show it:** output is written as `name.mkv.rctmp` and gets its real name once done.
+- **Updates itself** with `/u` from this repo.
 - **Up-to-date check:** files already written by the current rcebml, still clean (no chapters, attachments, tags, track names or flags other than default) and titled by their file name are skipped. `/f` forces a remux anyway.
 - **Subtitle files beside the source go in:** `name.srt`, `.ass`, `.ssa`, `.vtt`, `.sup`, and tagged ones like `name.en.forced.srt` or `name.English.sdh.srt`. They're deleted once the remux succeeds.
 - **MP4, MOV and M2TS become MKV** next to the original, and the original is removed once the remux succeeds. `/m` (Matroska only) makes wildcards skip them.
@@ -86,7 +88,7 @@ RCmux rewrites video files without touching a single frame. It cleans them up, d
 
 ```
 rcmux [/a] [/d list] [/f] [/h:command] [/k] [/m] [/o] [/p] [/r:dir]
-      [/t title] [/w] source [...] [destination]
+      [/t title] [/u] [/w] source [...] [destination]
 ```
 
 ---
