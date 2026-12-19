@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261219.1005
+- Search list: a double-clicked song or person changes color right away, also while picked, like Transfers.
+
 ### 261219.0952
 - Transfers: a person's average speed shows dimmed (hover says so) instead of in brackets; Slots shows in use / how many, like 2 / 3.
 
