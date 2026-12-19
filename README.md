@@ -99,14 +99,15 @@ rcmux [/a] [/d list] [/f] [/h:command] [/k] [/m] [/o] [/p] [/r:dir]
 - **Multithreaded** with automatic tuning: up to 64 threads on SSDs and network drives, and one thread on hard drives so they don't thrash.
 - **sha256sum-compatible lists**, both writing and checking (`/c`).
 - **Duplicate finder** (`/d`): it groups files by size, then compares only the first and last 64 KB of the candidates, and hashes in full only what still matches. Biggest duplicates are shown first. Folders are scanned by several threads at once on SSDs.
-- **Duplicate killer** (`/x`): **deletes as it scans**, so the copies in the folder you're in are gone before it reaches the subfolders. The first copy found is kept: your folder before its subfolders, earlier sources before later ones. Same-size files are compared by their first and last 64 KB, then **byte by byte** before anything is deleted, so nothing is ever deleted on a hash match alone. A live line shows files scanned, deleted and space freed, with the file at hand under it; deleted files are listed above it (`/q` keeps it quiet). `q` stops at once and keeps what's done.
+- **Duplicate killer** (`/x`): **deletes as it scans**, so the copies in the folder you're in are gone before it reaches the subfolders. The first copy found is kept: your folder before its subfolders, earlier sources before later ones. Same-size files are compared by their first and last 64 KB, then **byte by byte** before anything is deleted, so nothing is ever deleted on a hash match alone. A live line shows files scanned, deleted and space freed, with the file at hand under it; deleted files are listed above it. `q` stops at once and keeps what's done.
 - **Empty files are never touched** unless you add `/0`, which counts them as duplicates of each other.
 - **A summary at the end,** stopped or not: `2068 files  8.9 GiB  485 deleted  2.3 GiB freed  in 0:42.710`.
+- **Quiet modes** that work the same as RCcopy's (`/q` plus letters).
 - Never hashes its own output file.
 - **60 KB.**
 
 ```
-rcsum [/0] [/c list] [/d] [/e] [/mt:n] [/q] [/s] [/w] [/x]
+rcsum [/x] [/d] [/e] [/c list] [/0] [/s] [/q[efps]] [/mt:n] [/w]
       source [source ...]
 ```
 

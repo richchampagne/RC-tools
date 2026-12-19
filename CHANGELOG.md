@@ -413,6 +413,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261218.2343
+- `/q` works like the other RC tools: quiet, with letters showing parts: `e` errors, `f` files, `p` progress, `s` summary (`/qps`). `/q` and its letters go last when joined (`/xeqs`).
+- The usage line lists the switches in the same order as the switch list.
+
 ### 261218.2333
 - Help lists the switches most important first (`/x`, `/d`, `/e` ...).
 - Help's top line is just the name and version (the copyright line already names the author).
