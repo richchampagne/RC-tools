@@ -413,6 +413,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261218.2333
+- Help lists the switches most important first (`/x`, `/d`, `/e` ...).
+- Help's top line is just the name and version (the copyright line already names the author).
+
 ### 261214.1620
 - A summary line at the end of `/d` and `/x`, also after `q`: files, size, deleted, freed, skipped, time.
 
