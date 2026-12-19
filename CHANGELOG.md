@@ -361,6 +361,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261219.0031
+- rcebml is now called 'First Night' (same engine, so nothing gets remuxed again).
+
 ### 261218.1441
 - **New rcebml 261218.1441:** files written by older versions get remuxed once more.
 - **Smaller video:** drops H.264/HEVC access unit delimiters, filler, and in-stream copies of the parameter sets the header already holds. The picture is untouched, and Dolby Vision and HDR10+ data are kept.

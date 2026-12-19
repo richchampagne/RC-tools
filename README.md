@@ -36,7 +36,7 @@ RCrd, the old folder remover, is retired: RCdel does its job now.
 
 **Remuxes and edits Matroska, MP4 and M2TS at full disk speed. No transcoding.**
 
-RCmux rewrites video files without touching a single frame. It cleans them up, drops the tracks you don't want, adds subtitle files, and converts MP4 and Blu-ray/TV transport streams to MKV. It does all of this with its own Matroska writer, **rcebml ('First Light')**, written from scratch in assembly.
+RCmux rewrites video files without touching a single frame. It cleans them up, drops the tracks you don't want, adds subtitle files, and converts MP4 and Blu-ray/TV transport streams to MKV. It does all of this with its own Matroska writer, **rcebml ('First Night')**, written from scratch in assembly.
 
 - **127 KB**, about 16,000 lines of hand-written x64 assembly.
 - **Faster than mkvmerge** in testing: an 805 MB transport stream took 3.2 s against mkvmerge's 4.0 s.
