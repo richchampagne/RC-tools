@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261219.1103
+- Search: Stop stops (nothing kept in the background); Continue takes results in again.
+
 ### 261219.1059
 - Search: Stop stops for good; nothing more is taken in.
 - Settings: "They must share at least N files" to download from you (buddies and people you let through never counted).
