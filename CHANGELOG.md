@@ -17,6 +17,11 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261219.0010
+- Human check: the first daily reminder goes plain; "Reminder (n of N)" starts from the second.
+- Transfers: Started and Speed columns wide enough for the date and the average speed.
+- Search list: copies grouped by person with an arrow, like Transfers; columns auto-fit; hover shows cut-off text in every list; "Removed from Transfers" status.
+
 ### 261218.1338
 - Search: Types list trimmed to flac, mp3, 7z zip rar, Any type; history buttons use a down arrow like the search box.
 
