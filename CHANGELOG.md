@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261219.1348
+- Add folder to Notes / Add file to Notes on the right-click menus of Transfers, Search, the Search list and Browse; Download on a file in Notes gets just that file.
+
 ### 261219.1213
 - Chat: someone who passes the human check stays at the top of the Human check only section, in green and unread, and lights the Chat tab (it used to just close).
 
