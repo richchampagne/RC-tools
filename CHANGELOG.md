@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261219.1109
+- Stats, Busy: Pie charts (downloads and uploads side by side, one slice per hour/day; hover a slice for its numbers).
+
 ### 261219.1103
 - Search: Stop stops (nothing kept in the background); Continue takes results in again.
 
