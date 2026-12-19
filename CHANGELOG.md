@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261219.1358
+- Right-click: Add user to Notes sits with Add folder / Add file to Notes.
+- Notes: columns auto-fit like everywhere else.
+
 ### 261219.1348
 - Add folder to Notes / Add file to Notes on the right-click menus of Transfers, Search, the Search list and Browse; Download on a file in Notes gets just that file.
 
