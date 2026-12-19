@@ -17,6 +17,11 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261219.1059
+- Search: Stop stops for good; nothing more is taken in.
+- Settings: "They must share at least N files" to download from you (buddies and people you let through never counted).
+- Stats, Busy: hover a bar or point for its downloads and uploads.
+
 ### 261219.1005
 - Search list: a double-clicked song or person changes color right away, also while picked, like Transfers.
 
