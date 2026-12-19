@@ -17,6 +17,11 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261219.0033
+- Search: hover Filter, Types or Hide for what was used there before (right-click an entry to delete it); the arrow buttons are gone. Types adds images. Filter off grays out its whole row and really turns every filter off. A | before Free slot.
+- Search list: the Search filters (like -16/48) apply to the copies, and only hide them. Drag the bar between the lists. Right-click shows Download (Cancel too when something's on its way). F5 searches again. Tab and picked song remembered after a restart.
+- Browse: the Filter words apply too.
+
 ### 261219.0010
 - Human check: the first daily reminder goes plain; "Reminder (n of N)" starts from the second.
 - Transfers: Started and Speed columns wide enough for the date and the average speed.
