@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261219.2316
+- Hover tips wrap and stay on screen: long paths are no longer cut off at the screen edge
+
 ### 261219.2306
 - Chat: when someone asks for a word to prove you're human (ProveIt: ... type "word"), an Answer button sends it
 
