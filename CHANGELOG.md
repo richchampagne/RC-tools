@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261220.0118
+- Start screen says Updating... on the first start after an update
+
 ### 261220.0106
 - Hover tips always stay fully on screen
 
