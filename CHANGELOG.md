@@ -17,6 +17,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261220.1221
+- Transfers status shows just the reason (Timeout, Cancelled, Speed...), no Failed
+- Send now works on any upload line, failed ones too; Retry is for downloads
+- Chat list: ? marks a human check not answered yet, arrows show who wrote (up you, down them)
+- Stats: human check accepted / not accepted
+- Name and credits in Settings can be selected and copied
+
 ### 261220.1210
 - Stats updates live while it is open
 
