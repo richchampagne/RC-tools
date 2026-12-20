@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261220.0106
+- Hover tips always stay fully on screen
+
 ### 261219.2353
 - Start: a logo with "Loading..." shows while the saved lists load, then the window opens (it no longer looks locked up)
 
