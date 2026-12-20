@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261219.2351
+- Start: the window is redrawn while the saved lists load, and the title says "loading..." until they are in, so it no longer looks locked up
+
 ### 261219.2316
 - Hover tips wrap and stay on screen: long paths are no longer cut off at the screen edge
 
