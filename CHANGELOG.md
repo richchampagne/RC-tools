@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261219.2058
+- Uploads that fail (can't connect, user gone, no response, turned away) stay in Transfers with the reason instead of vanishing
+
 ### 261219.2047
 - Clear finished transfers now clears downloads only; uploads stay in Transfers
 
