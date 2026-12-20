@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261219.2306
+- Chat: when someone asks for a word to prove you're human (ProveIt: ... type "word"), an Answer button sends it
+
 ### 261219.2201
 - Notes: double-click the Folder / file column to edit the path; click a header to sort (Size etc.)
 - Search list: a person's row shows the size, quality and length that place it; song status counts only what the list shows ("N hidden by filters")
