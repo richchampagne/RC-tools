@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261220.1210
+- Stats updates live while it is open
+
 ### 261220.0137
 - Send now is kept after a restart
 
