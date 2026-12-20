@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261219.1922
+- Chat: green only for a real right answer to the human check, and only until you look at it; people let through by hand don't turn green.
+
 ### 261219.1358
 - Right-click: Add user to Notes sits with Add folder / Add file to Notes.
 - Notes: columns auto-fit like everywhere else.
