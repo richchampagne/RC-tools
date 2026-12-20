@@ -17,6 +17,11 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261219.2201
+- Notes: double-click the Folder / file column to edit the path; click a header to sort (Size etc.)
+- Search list: a person's row shows the size, quality and length that place it; song status counts only what the list shows ("N hidden by filters")
+- Transfers: a person's row sorts by what it shows (Done, Size, Status...); looking up downloads is fast on big lists (no more freezing)
+
 ### 261219.2058
 - Uploads that fail (can't connect, user gone, no response, turned away) stay in Transfers with the reason instead of vanishing
 
