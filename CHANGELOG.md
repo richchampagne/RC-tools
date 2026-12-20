@@ -17,6 +17,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261220.1350
+
+- Ctrl+Y / Ctrl+Shift+Z redo for everything Ctrl+Z undoes
+- Search list: User info, Message, Buddies, Block on copies; Clear finished; Status sorts by what it says
+- Stats: right-click a person or file
+- User info: Human check line (and the name no longer goes blank)
+
 ### 261220.1221
 - Transfers status shows just the reason (Timeout, Cancelled, Speed...), no Failed
 - Send now works on any upload line, failed ones too; Retry is for downloads
