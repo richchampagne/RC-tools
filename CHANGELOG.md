@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261220.0137
+- Send now is kept after a restart
+
 ### 261220.0118
 - Start screen says Updating... on the first start after an update
 
