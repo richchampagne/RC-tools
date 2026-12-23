@@ -46,3 +46,183 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 ### 261219.2353
 - Start: a logo with "Loading..." shows while the saved lists load, then the window opens (it no longer looks locked up)
 
+---
+
+## RCmux
+
+### 261223.1636
+- Subtitle or audio that is just as good as the one kept (same codec, language, default) is marked in magenta in the track list so you check it before it's dropped
+
+### 261219.0042
+- `/u` updates rcmux.exe to the latest version here on GitHub.
+- Output is written as `name.mkv.rctmp` and renamed when done, so an unfinished file is easy to spot. A destination that already exists still needs `/o`.
+- Writing application is the official name: "RCmux 261219.0042".
+- The up-to-date check goes by the rcebml version only, so the name change to 'First Night' doesn't make files remux again. Older files saying "rcmux" still count.
+- Fixed: preallocating the output (261218.1441 had stopped doing it).
+
+### 261219.0031
+- rcebml is now called 'First Night' (same engine, so nothing gets remuxed again).
+
+### 261218.1441
+- **New rcebml 261218.1441:** files written by older versions get remuxed once more.
+- **Smaller video:** drops H.264/HEVC access unit delimiters, filler, and in-stream copies of the parameter sets the header already holds. The picture is untouched, and Dolby Vision and HDR10+ data are kept.
+- **Smaller PCM:** consecutive PCM audio blocks are joined, up to 100 ms each, in timestamp order.
+- **Faster reads:** four reads run ahead of the parser, unbuffered.
+- **Same spinning drive:** source and destination on one HDD read and write in big turns (64 MB to 1 GB, by free RAM), never at the same time, so the head stops jumping.
+- **AVX2:** large memory copies, and the start-code scan for TS/M2TS.
+- `p` shows "pausing" until the file ends.
+
+### 261218.0150
+- "up to date" lines up on the right, ending at column 80 for every file.
+
+### 261218.0144
+- `i` and `d` stay on the same screen: the info and tracks print under the file's name, above the bar, with no screen switching or clearing.
+
+### 261218.0141
+- Lines never go past column 80, even in a wider window: long names are cut in the middle so "up to date" ends at column 80.
+
+### 261218.0133
+- `i` stays on until pressed again: every file in a batch shows its tracks while it remuxes.
+
+### 261218.0103
+- **Keys while remuxing:** `i` shows the info and tracks on their own screen (`i` again goes back). `d` pauses and asks which tracks to drop: picked ones start the file over, Enter carries on where it was.
+
+### 261216.1927
+- The title leaves out a `.dovi` or `.av1` marker in the file name: `movie.dovi.mkv` is titled `movie`.
+
+### 261216.1800
+- Open-ended ranges: `s7-` drops s7 to the last. `s2-9` is the same as `s2-s9`; the help says so.
+- The version line no longer shows mid-batch when a file stops to ask which tracks to keep.
+
+### 261215.1939
+- The info view splits tags: `Tags: 1 file, 3 tracks`.
+
+### 261214.0956
+- A remux fixes tracks on its own (keeps the best of each kind) and only stops to ask when it can't tell. `/a` keeps all tracks. No timed pause.
+- Commentary and description tracks lose to the main track.
+
+### 261212.0648
+- Long names are shortened in the middle to fit the window, keeping the start and the `.mkv`.
+- A file counts as up to date only if it's clean: no junk tags, names or flags except default, exactly one default per kind, and the title is the file name.
+- The drop guard refuses to drop all the subtitles only when one is English or `und`.
+
+### Late November to early December 2026
+- **Input:** MP4/MOV and M2TS, alongside Matroska. Subtitle files beside an MP4/MOV (`name.srt`, `.ass`, `.ssa`, `.vtt`, `.sup`, with language and forced/SDH in the name) go in as tracks.
+- Dolby Vision and HDR10 kept, Atmos and DTS-HD detected.
+- **Drop prompt** after the info view: drop tracks (`a2 s3`, ranges like `s2-s20`), `e` for every track that isn't English, `-` for marked tracks, `r` to remux, a 30-second timer. Guards stop it dropping the last video or audio.
+- **Rotation** with `/r:left|right|down|up`, losslessly, by a Matroska flag.
+- Switches `/o` (overwrite, or remux in place and skip files already up to date), `/f` (force), `/d` (drop), `/h:` (run a command before each file), `/k`, `/m` (Matroska only), `/t`, `/w` (all white).
+- Info view grouped by video, audio and subtitles, labels lined up, help in color.
+- The writing library got its own version, rcebml 261123.1122 ('First Light'), which only changes when the code that writes the file changes.
+- "no files match" lists the masks it looked for.
+
+---
+
+## RCsum
+
+### 261223.1636
+- /x lists the kept file each deleted one matches (= path under it)
+
+### 261218.2343
+- `/q` works like the other RC tools: quiet, with letters showing parts: `e` errors, `f` files, `p` progress, `s` summary (`/qps`). `/q` and its letters go last when joined (`/xeqs`).
+- The usage line lists the switches in the same order as the switch list.
+
+### 261218.2333
+- Help lists the switches most important first (`/x`, `/d`, `/e` ...).
+- Help's top line is just the name and version (the copyright line already names the author).
+
+### 261214.1620
+- A summary line at the end of `/d` and `/x`, also after `q`: files, size, deleted, freed, skipped, time.
+
+### 261214.1615
+- `/0`: empty files count as duplicates only when asked. Without it they're never listed or deleted.
+- **`/x` deletes as it scans:** the folder you're in first, then its subfolders. The first copy found is kept, and every copy is checked byte by byte before it goes.
+- A live status line with files scanned, deleted and freed, and the file at hand under it.
+- `/d` scans folders with several threads on SSDs.
+- A header line says what it's doing and where.
+- `q` and `Ctrl+C` stop at every stage, including the folder scan and `/x`.
+- Switches can be joined: `/xe` = `/x /e`.
+
+### 261203.2333
+- `/x` deletes duplicates and lists what it deleted; `/q` silences that list.
+- The duplicate finder compares the first and last 64 KB before hashing in full, and treats 0-byte files as duplicates.
+- A missing source stops it with `/d` or `/x`.
+
+### November 2026
+- First builds: hashing, checking and duplicate finding, with the RC tools colors and copyright.
+
+---
+
+## RCflac
+
+### 261218.1211
+- **Variable block size**, on by default: each 4096-sample section is split into 2048 and 1024-sample frames wherever that's smaller. 0.28% smaller files on real music, at about 2.9x the encoding time.
+- **`/c` compatible mode:** fixed 4096-sample blocks, no escape codes, and 4-bit rice parameters for 16-bit audio, for older hardware players.
+- **`/m` keeps metadata:** tags, pictures, cue sheets and application blocks.
+- Already-done files are recognized by mode, so `/c` and default files don't get mixed up. New engine version, so existing files re-encode once.
+- Help rewritten, switches ordered by use, plainer colors, and no name after RCflac in the title line.
+
+### 261218.0203
+- A FLAC that's a symlink re-encodes the real file it points to; the link stays a link (before, the link was replaced by a plain file and the real file kept the old version).
+
+### 261214.1630
+- **Faster, same files:** a 16-bit path for the predictor search (16 multiply-adds per instruction), AVX-VNNI on CPUs that have it (Alder Lake and newer), and the next chunk decoded while the threads encode the current one. Output is byte-identical to before.
+- **Already-done files stay skipped across updates:** files carry an engine version that only changes when the encoder's output does, so a program update no longer re-encodes the library.
+- Lines fit 80 columns: long folder and file names are shortened in the middle with `…`.
+- `q` also works while skipping done files and while scanning folders.
+- On a CPU without AVX2 it says the processor is too old instead of crashing.
+
+### 261209.1830
+- A 256 KB partial read makes the up-to-date check near-instant.
+- `/x-` extracts to WAV, then deletes the FLAC once the WAV is written.
+
+### December 2026 (first builds)
+- Its own FLAC encoder and decoder in x64 assembly: no flac.exe or libFLAC. Smaller files than `flac -8ep`, and every frame is checked before the file is replaced.
+- Strips every tag, ID3, APE, picture and padding; keeps only what playback needs. Bad files go to `.BAD`.
+- WAV to FLAC (the WAV is deleted after a verified conversion, `/k` keeps it), and `/x` FLAC to WAV.
+- About 3 times faster encoding through smarter search pruning, multithreaded.
+- `/q` letter options like RCcopy (`/qefps`), and file names colored by result: green done, dark green already done, red bad.
+- Replaces the old flac2flac.cmd.
+
+---
+
+## RCcopy
+
+### 261213.2302
+- Current build.
+
+### 261212.2038
+- Uses backup and restore privileges, and retries access-denied files with a forced delete.
+
+### November to December 2026
+- Renamed from acopy.
+- Copies while still scanning, with threads tuned on the fly (1 on hard drives, up to 64 on SSDs and network).
+- `/m` move (quiet by default, and a same-drive folder move is one rename), `/k` keep both (`/r` too), `/n` never overwrite, `/e-` skip empty folders, `/x:` path patterns, `/w` wipe, `/b` background, `/l` log file only when asked.
+- Switches combine (`/mf`, `/mqes`), SMB compression on network copies, millisecond timing and thread range in the summary, plurals, and zero counts hidden.
+
+---
+
+## RCdel
+
+### 261213.2308
+- Current build.
+
+### 261212.2038
+- Uses backup and restore privileges, and retries access-denied files with a forced delete.
+
+### November 2026
+- Replaces RCrd, the old folder remover.
+
+---
+
+## RClnk
+
+### 261130.0741
+- Current build: makes Windows shortcuts (.lnk). Renamed from alnk.
+
+---
+
+## RCnsp
+
+### 261130.2142
+- Cleans and compresses Switch files (.nsp, .nsz, .xci, .xcz, .nup): rebuilds a missing or bad cnmt.xml, checks NCA hashes, drops deltas, renames to `Title [TitleID] [vVersion]` from titledb, and compresses with nsz. Bad files go to `.BAD`, duplicates to `.DUPE`.
