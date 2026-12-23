@@ -17,6 +17,15 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261223.1642
+
+- User info is a card over the window, not a tab (Esc closes; Stats comes back)
+- Transfers: status says just Timeout / Offline / Connect; the full reason is in the hover
+- Letters typed in any list jump to the first name starting with them (quick letters add up)
+- Ctrl+Y works again in chat
+- Chat log repaints fully
+- Hover on a name no longer starts with spaces
+
 ### 261220.1350
 
 - Ctrl+Y / Ctrl+Shift+Z redo for everything Ctrl+Z undoes
