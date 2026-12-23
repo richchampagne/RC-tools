@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261223.1646
+
+- Chat: blank lines in a message no longer leave a big empty gap; the log has a left margin
+
 ### 261223.1642
 
 - User info is a card over the window, not a tab (Esc closes; Stats comes back)
