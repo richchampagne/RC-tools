@@ -217,7 +217,7 @@ rcflac [/c] [/e] [/f] [/k] [/m] [/mt:n] [/q[efps]] [/t] [/w] [/x[-]] source [...
 | `/mt:n` | threads 1–64 (default: all logical processors) |
 | `/w` | no color |
 
-`source` is any mix of files, folders and masks (`*.flac`, `*.wav`, `m*`). A folder means every `.flac` and `.wav` in it. Folders named `.BAD` are always skipped.
+`source` is any mix of files, folders and masks (`*.flac`, `*.wav`, `m*`). A folder means every `.flac` and `.wav` in it. Folders named `RCflac.BAD` (and the older `.BAD`) are always skipped.
 
 Errorlevels: `0` ok, `1` bad or failed files, `2` bad switch, no source or CPU too old, `3` stopped, `5` nothing found.
 
@@ -227,19 +227,19 @@ Errorlevels: `0` ok, `1` bad or failed files, `2` bad switch, no source or CPU t
 - **The source is checked fully:** every frame's CRC-8 and CRC-16, the sample range, the total length and the MD5.
 - **WAV input:** 8, 16, 24 and 32-bit integer PCM, 1 to 8 channels, plain and extensible. Extra chunks are skipped, and a data size that runs past the end of the file (an unfinished recording) is cut to what's there. Float WAVs are reported and left alone. An existing `name.flac` is skipped unless `/f`.
 - **WAV output (`/x`):** byte-identical to `flac -d` in testing. Plain PCM header for 1–2 channels at 8 or 16 bits, extensible with the speaker layout for anything else. An existing `name.wav` is skipped unless `/f`.
-- **Bad files** (broken source: not FLAC, bad header, CRC error, lost sync, truncated, MD5 mismatch) are moved to a `.BAD` folder beside them.
+- **Bad files** (broken source: not FLAC, bad header, CRC error, lost sync, truncated, MD5 mismatch) are moved to an `RCflac.BAD` folder beside them.
 - **Failed files** (can't open, read or write error, out of memory, unsupported format, verify failure, can't replace) are left exactly as they were.
 - **Symlinks:** a FLAC that's a symlink has the real file it points to re-encoded, and the link stays a link.
 
 **What it writes**
 
-Only `fLaC`, STREAMINFO (block size range, frame size range, rate, channels, bits, total samples, MD5), a SEEKTABLE with a point every 10 seconds, and a VORBIS_COMMENT holding just the vendor string `RCflac <engine>`. No padding, tags, pictures, cue sheets, ID3 or APE.
+Only `fLaC`, STREAMINFO (block size range, frame size range, rate, channels, bits, total samples, MD5), a SEEKTABLE with a point every 10 seconds, and a VORBIS_COMMENT holding just the vendor string `RCflac <version>`, the program version that wrote the file (shown by MediaInfo as the writing library). No padding, tags, pictures, cue sheets, ID3 or APE.
 
 With `/m`, the original tags go into that VORBIS_COMMENT after the vendor string, and pictures, cue sheets and application blocks follow it unchanged, in their original order. Padding and the old seek table are still dropped.
 
 **Up-to-date check and versions**
-- **Two version stamps:** the program version (title, help, exe properties), and the engine version (`261218.1211`), which is written into each file and changes only when the encoder's output changes.
-- **Files already done are skipped:** a file counts as done when its vendor stamp is the current engine or newer, its block mode matches (variable by default, fixed with `/c`), and, without `/m`, it has no tags and its blocks are exactly the three above. A program update that doesn't change the encoder never re-encodes the library.
+- **Two version stamps:** the program version, which is written into each file and shown in the title, help and exe properties, and the engine version (`261218.1211`), which changes only when the encoder's output changes.
+- **Files already done are skipped:** a file counts as done when its vendor stamp is the engine version or newer, its block mode matches (variable by default, fixed with `/c`), and, without `/m`, it has no tags and its blocks are exactly the three above. A program update that doesn't change the encoder never re-encodes the library.
 - **Skipping is instant:** only the first 256 KB is read, so a done file costs about a millisecond however big it is.
 
 **The encoder**
@@ -247,7 +247,7 @@ With `/m`, the original tags go into that VORBIS_COMMENT after the vendor string
 - **Compatible mode (`/c`):** fixed blocks, no escape-coded partitions, and 4-bit rice parameters for 16-bit audio, the spec's (RFC 9639) recommendation for the widest decoder support.
 - **Stereo:** left, right, side and mid are all encoded in full, and the cheapest of L/R, L/S, S/R and M/S is written. 32-bit stereo is coded independently.
 - **Subframes:** CONSTANT when every sample is the same, wasted low bits shifted out, VERBATIM as a fallback so a frame never costs more than raw PCM, and FIXED predictors of order 0 to 4.
-- **LPC, orders 1 to 12, 9 windows:** tukey(0.5), partial_tukey(2), partial_tukey(3) and punchout_tukey(3), which is `flac -8`'s set plus partial_tukey(3).
+- **LPC, orders 1 to 12, 9 windows:** tukey(0.5), partial_tukey(2), partial_tukey(3) and punchout_tukey(3), the same window set as flac 1.5's `-8` (`subdivide_tukey(3)`).
 - **The search:**
   - autocorrelation in double precision and Levinson–Durbin for every order
   - every window and order ranked at precision 15
@@ -256,7 +256,7 @@ With `/m`, the original tags go into that VORBIS_COMMENT after the vendor string
 - **Residual coding:** exact costing over partition orders 0 to 8 (up to 256 partitions), both rice methods (5-bit parameters when k > 14), and escape partitions with raw values when cheaper, including 0-bit ones for stretches of silence.
 - **Overflow-safe:** a predictor whose prediction or residual won't fit in 32 bits is ruled out instead of producing a bad file.
 
-Roughly `flac -8 -e -p -r 8` plus an extra window set and exact final costing.
+Roughly flac 1.5's `-8 -e -p -r 8` plus variable block sizes and exact final costing.
 
 | Test file (bytes) | flac -8 | flac -8ep | RCflac |
 |---|---|---|---|
@@ -280,6 +280,9 @@ Roughly `flac -8 -e -p -r 8` plus an extra window set and exact final costing.
 **Console**
 - Lines never go past 79 characters: long folder and file names are shortened in the middle with `…`, so the start and the `(2).flac` end stay visible.
 - Title in bright white with the version in gray.
+- File names too long for the line lose `.flac` first, then are shortened in the middle.
+- Up-to-date files show their name in dark green, with `up to date` in white at the right edge.
+- Keys while it runs: `p` pauses (p again continues), `s` keeps the window open at the end to read the summary, `q` or `Ctrl+C` stops.
 - The 20-cell cyan progress bar, then sizes in and out, the change and the time for each file.
 - When output is redirected to a file, there are no colors, and skipped files get a text line instead.
 

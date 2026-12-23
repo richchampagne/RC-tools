@@ -155,6 +155,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261223.1635
+- `p` pauses and resumes; `s` keeps the window open at the end to read the summary.
+- Up-to-date files show `up to date` in white at the right edge, with the name in dark green.
+- Names too long for 80 columns lose `.flac` first, then are shortened in the middle.
+- Bad files go to `RCflac.BAD` (old `.BAD` folders are still skipped).
+- The vendor string (MediaInfo's writing library) now shows the program version. The up-to-date check still uses the engine version, so files done by 261218.1211 stay skipped.
+
 ### 261218.1211
 - **Variable block size**, on by default: each 4096-sample section is split into 2048 and 1024-sample frames wherever that's smaller. 0.28% smaller files on real music, at about 2.9x the encoding time.
 - **`/c` compatible mode:** fixed 4096-sample blocks, no escape codes, and 4-bit rice parameters for 16-bit audio, for older hardware players.
