@@ -172,6 +172,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261224.0749
+- The place (n/N) moved to the start of the line, dim, with room kept on up to date lines so names stay lined up; it fits an 80 column console
+
 ### 261224.0743
 - Files that get re-encoded show their place (n/N) at the right of the name line; up to date lines don't, but still count
 - Summary shows n of N files when some were skipped
