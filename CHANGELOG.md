@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261224.0826
+- Retry, Send now and Add user to Notes no longer exempt anyone: a quiz answer is still needed next time
+- New right-click Exempt user / Remove exemption: never asked the human check, never stopped for speed
+
 ### 261223.2210
 
 - Chat: old chats are cleaned when opened (blank lines and stray control characters)
