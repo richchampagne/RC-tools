@@ -172,6 +172,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261224.0709
+- Blank line between files only after a progress bar, so skipped files list tight
+- With progress off (/qef) each file line is printed once, finished, with no cursor repainting
+
 ### 261224.0704
 - /f re-encodes only files not made by this exact version; new /ff re-encodes everything
 
