@@ -172,6 +172,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261223.2221
+- Help says up front that RCflac is written in x64 assembly with its own codec.
+
 ### 261223.1635
 - `p` pauses and resumes; `s` keeps the window open at the end to read the summary.
 - Up-to-date files show `up to date` in white at the right edge, with the name in dark green.
