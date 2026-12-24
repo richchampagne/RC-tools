@@ -182,6 +182,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261224.1302
+- Without progress bars (`/q` without `p`), a blank line separates up to date files from re-encoded ones.
+
 ### 261224.0813
 - `/u` updates rcflac.exe to the latest version on GitHub, like RCmux.
 
