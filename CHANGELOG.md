@@ -172,6 +172,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261224.0753
+- Up to date lines show the place (n/N) too
+
 ### 261224.0749
 - The place (n/N) moved to the start of the line, dim, with room kept on up to date lines so names stay lined up; it fits an 80 column console
 
