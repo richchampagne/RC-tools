@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261223.2210
+
+- Chat: old chats are cleaned when opened (blank lines and stray control characters)
+
 ### 261223.1646
 
 - Chat: blank lines in a message no longer leave a big empty gap; the log has a left margin
