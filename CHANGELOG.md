@@ -182,6 +182,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261224.1303
+- Help shows the encoder engine version under the program version.
+
 ### 261224.1302
 - Without progress bars (`/q` without `p`), a blank line separates up to date files from re-encoded ones.
 
