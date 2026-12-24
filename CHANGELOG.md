@@ -172,6 +172,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261223.2253
+- Faster rice parameter search (AVX2). Output is bit-for-bit identical; engine unchanged, so files are not re-encoded.
+
 ### 261223.2221
 - Help says up front that RCflac is written in x64 assembly with its own codec.
 
