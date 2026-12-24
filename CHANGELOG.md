@@ -71,6 +71,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261224.0856
+- Help: best-of-kind audio order reworded (TrueHD with Atmos / plain TrueHD, E-AC-3 with Atmos / plain E-AC-3)
+
 ### 261223.1636
 - Subtitle or audio that is just as good as the one kept (same codec, language, default) is marked in magenta in the track list so you check it before it's dropped
 
