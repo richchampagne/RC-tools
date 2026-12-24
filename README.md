@@ -201,7 +201,7 @@ rclnk [/min | /max] [/o file.lnk | folder] target [args...]
 - **Clear results:** names turn bright green when done, dark green when already up to date, and red when bad.
 
 ```
-rcflac [/c] [/e] [/f] [/ff] [/k] [/m] [/mt:n] [/q[efps]] [/t] [/w] [/x[-]] source [...]
+rcflac 261224.0800
 ```
 
 | Switch | Meaning |

@@ -172,6 +172,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261224.0800
+- /q gets a c letter: the n/N count is shown only with /qc (default run still shows it)
+
 ### 261224.0753
 - Up to date lines show the place (n/N) too
 
