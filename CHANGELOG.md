@@ -172,6 +172,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261224.0704
+- /f re-encodes only files not made by this exact version; new /ff re-encodes everything
+
 ### 261223.2253
 - Faster rice parameter search (AVX2). Output is bit-for-bit identical; engine unchanged, so files are not re-encoded.
 

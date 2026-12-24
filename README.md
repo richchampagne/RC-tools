@@ -201,7 +201,7 @@ rclnk [/min | /max] [/o file.lnk | folder] target [args...]
 - **Clear results:** names turn bright green when done, dark green when already up to date, and red when bad.
 
 ```
-rcflac [/c] [/e] [/f] [/k] [/m] [/mt:n] [/q[efps]] [/t] [/w] [/x[-]] source [...]
+rcflac [/c] [/e] [/f] [/ff] [/k] [/m] [/mt:n] [/q[efps]] [/t] [/w] [/x[-]] source [...]
 ```
 
 | Switch | Meaning |
@@ -210,7 +210,8 @@ rcflac [/c] [/e] [/f] [/k] [/m] [/mt:n] [/q[efps]] [/t] [/w] [/x[-]] source [...
 | `/x` | extract `name.flac` to `name.wav`, keeping the FLAC; `/x-` deletes the FLAC |
 | `/k` | keep the WAV after converting it |
 | `/m` | keep metadata: tags, pictures, cue sheets and application blocks |
-| `/f` | force: re-encode up-to-date files; overwrite an existing `.flac` (from WAV) or `.wav` (with `/x`) |
+| `/f` | update: re-encode every file not made by this exact version; overwrite an existing `.flac` (from WAV) or `.wav` (with `/x`) |
+| `/ff` | force: re-encode every file, even this version |
 | `/t` | test only: decode, CRC and MD5 check, nothing written |
 | `/q` | quiet; letters show parts: `e` errors, `f` files, `p` progress, `s` summary (`/qes`) |
 | `/c` | compatible: fixed 4096-sample blocks, no escape codes, 4-bit rice parameters for 16-bit audio |
