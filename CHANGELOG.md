@@ -172,6 +172,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261224.0733
+- A blank line now separates a file with a progress bar from the files around it, and short results (up to date) list tight
+
 ### 261224.0727
 - /w: up to date (and the other results) stay on the file's line
 
