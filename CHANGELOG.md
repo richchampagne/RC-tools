@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261224.1323
+- Slots box on Transfers: flat, no border
+
 ### 261224.0910
 - Upload slots arrows: small, dim, no bright white
 
