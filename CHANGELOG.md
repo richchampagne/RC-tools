@@ -172,6 +172,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261224.0727
+- /w: up to date (and the other results) stay on the file's line
+
 ### 261224.0709
 - Blank line between files only after a progress bar, so skipped files list tight
 - With progress off (/qef) each file line is printed once, finished, with no cursor repainting
