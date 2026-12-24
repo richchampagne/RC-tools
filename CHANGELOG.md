@@ -172,6 +172,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261224.0743
+- Files that get re-encoded show their place (n/N) at the right of the name line; up to date lines don't, but still count
+- Summary shows n of N files when some were skipped
+
 ### 261224.0733
 - A blank line now separates a file with a progress bar from the files around it, and short results (up to date) list tight
 
