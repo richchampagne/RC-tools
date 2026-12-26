@@ -201,7 +201,7 @@ rclnk [/min | /max] [/o file.lnk | folder] target [args...]
 - **Clear results:** names turn bright green when done, dark green when already up to date, and red when bad.
 
 ```
-rcflac 261226.1146
+rcflac 261226.1153
 ```
 
 | Switch | Meaning |
@@ -219,7 +219,7 @@ rcflac 261226.1146
 | `/w` | no color |
 | `/u` | update `rcflac.exe` to the latest version on GitHub |
 
-`source` is any mix of files, folders and masks (`*.flac`, `*.wav`, `m*`). A folder means every `.flac` and `.wav` in it. Folders named `.RCflac.BAD` are always skipped.
+`source` is any mix of files, folders and masks (`*.flac`, `*.wav`, `m*`). A folder means every `.flac` and `.wav` in it. Bad folders of any RC tool (`.RC*.BAD`, e.g. `.RCflac.BAD`, `.RCseek.BAD`) are always skipped.
 
 Errorlevels: `0` ok, `1` bad or failed files, `2` bad switch, no source or CPU too old, `3` stopped, `5` nothing found.
 
