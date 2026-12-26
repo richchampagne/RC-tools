@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261226.1213
+- Search list: Clear finished in the copies pane; clearing finished here also clears Transfers, and Transfers' Clear finished clears the got songs here
+- Search list: taking a song's download out of Transfers removes the song (Ctrl+Z brings it back); no more Removed from Transfers status
+
 ### 261226.1201
 - Search list, copies pane: no Exempt user there; Remove song added under the user items
 
