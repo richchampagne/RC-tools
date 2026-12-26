@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261226.1137
+- Search list: a person's row shows the total size and length of all their copies, not just the first
+
 ### 261226.1124
 - Uploads give way to other programs: when torrents, Plex or anything else uses your upload line, uploads slow down, then speed up when it is free (Settings: Give way to other programs)
 - Copy name (Ctrl+C) in the Search list; Copy name added to Transfers and Browse
