@@ -157,6 +157,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261226.1109
+- /x keeps the file that comes first in Total Commander's order: name without the extension first, then the extension (so Song.flac before Song (1).flac); source order and folder depth still come first
+
 ### 261226.1036
 - /x keeps the first copy found again (the cleaner-name rule of 261226.1034 is gone)
 
