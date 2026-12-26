@@ -218,6 +218,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261226.1146
+- Long names lose only as much of `.flac` as needed (down to the dot) before being shortened in the middle.
+
 ### 261226.1140
 - "up to date" lines up at the right edge again when `.flac` was dropped from a long name.
 
