@@ -157,6 +157,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261226.1030
+- /x: a blank line under the header
+
 ### 261226.1027
 - /x list: the kept file first in green, the deleted one under it in red, paths without the leading .\ and the full folder in the header
 - p pauses while it runs (p again continues), s shows the summary and pauses
