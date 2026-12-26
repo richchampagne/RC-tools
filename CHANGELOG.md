@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261226.1201
+- Search list, copies pane: no Exempt user there; Remove song added under the user items
+
 ### 261226.1137
 - Search list: a person's row shows the total size and length of all their copies, not just the first
 
