@@ -229,7 +229,7 @@ Errorlevels: `0` ok, `1` bad or failed files, `2` bad switch, no source or CPU t
 - **The source is checked fully:** every frame's CRC-8 and CRC-16, the sample range, the total length and the MD5.
 - **WAV input:** 8, 16, 24 and 32-bit integer PCM, 1 to 8 channels, plain and extensible. Extra chunks are skipped, and a data size that runs past the end of the file (an unfinished recording) is cut to what's there. Float WAVs are reported and left alone. An existing `name.flac` is skipped unless `/f`.
 - **WAV output (`/x`):** byte-identical to `flac -d` in testing. Plain PCM header for 1–2 channels at 8 or 16 bits, extensible with the speaker layout for anything else. An existing `name.wav` is skipped unless `/f`.
-- **Bad files** (broken source: not FLAC, bad header, CRC error, lost sync, truncated, MD5 mismatch) are moved to an `RCflac.BAD` folder beside them.
+- **Bad files** (broken source: not FLAC, bad header, CRC error, lost sync, truncated, MD5 mismatch) are moved to a `.RCflac.BAD` folder beside them.
 - **Failed files** (can't open, read or write error, out of memory, unsupported format, verify failure, can't replace) are left exactly as they were.
 - **Symlinks:** a FLAC that's a symlink has the real file it points to re-encoded, and the link stays a link.
 
