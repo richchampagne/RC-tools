@@ -201,7 +201,7 @@ rclnk [/min | /max] [/o file.lnk | folder] target [args...]
 - **Clear results:** names turn bright green when done, dark green when already up to date, and red when bad.
 
 ```
-rcflac 261226.1300
+rcflac 261226.1344
 ```
 
 | Switch | Meaning |
@@ -242,7 +242,7 @@ With `/m`, the original tags go into that VORBIS_COMMENT after the vendor string
 **Up-to-date check and versions**
 - **Two version stamps:** the program version, which is written into each file and shown in the title, help and exe properties, and the engine version (`261218.1211`), which changes only when the encoder's output changes.
 - **Files already done are skipped:** a file counts as done when its vendor stamp is the engine version or newer, its block mode matches (variable by default, fixed with `/c`), and, without `/m`, it has no tags and its blocks are exactly the three above. A program update that doesn't change the encoder never re-encodes the library.
-- **Skipping is instant:** only the first 256 KB is read, so a done file costs about a millisecond however big it is.
+- **Skipping is instant:** only the first 64 KB is read, so a done file costs about a millisecond however big it is.
 
 **The encoder**
 - **Variable block size:** each 4096-sample section is encoded as one frame and as two halves, each half again as one frame or two quarters, down to 1024 samples. The combination with the fewest bytes is written. On real music this is 0.28% smaller than fixed blocks (0.01% to 0.55% per song) at about 2.9x the encoding time. `/c` uses fixed 4096-sample frames.

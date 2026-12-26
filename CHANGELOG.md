@@ -225,6 +225,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261226.1344
+- The up to date check reads 64 KB instead of 256 KB (files with big metadata still read the rest).
+
 ### 261226.1300
 - Read-ahead: while a song encodes, the next one is read from disk, and the starts of the next 8 files are read for the up to date check.
 - Runs at full speed even in the background (no Windows power throttling / E-core-only scheduling).
