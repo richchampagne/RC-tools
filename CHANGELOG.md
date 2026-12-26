@@ -157,6 +157,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261226.1027
+- /x list: the kept file first in green, the deleted one under it in red, paths without the leading .\ and the full folder in the header
+- p pauses while it runs (p again continues), s shows the summary and pauses
+
 ### 261226.0940
 - Listed paths (/d groups, /x deleted and kept) never wrap: too long, the extension goes first (or part of it), then the middle is cut with ...
 
