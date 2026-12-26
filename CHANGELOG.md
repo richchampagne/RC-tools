@@ -225,6 +225,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261226.1229
+- Faster rice size estimate (AVX2 for every partition size). Output is bit-for-bit identical; Core unchanged.
+- Running it on a path inside a `.RC*.BAD` folder says so instead of doing nothing.
+
 ### 261226.1203
 - Removed unused constants and data. Output unchanged.
 
