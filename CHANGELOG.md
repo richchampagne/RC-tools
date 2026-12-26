@@ -192,6 +192,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261225.2359
+- Names too long for the line drop `.flac` first, then are shortened in the middle (also on up to date lines and with the file count).
+
 ### 261224.1303
 - Help shows the encoder engine version under the program version.
 
