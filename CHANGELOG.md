@@ -221,6 +221,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261226.1203
+- Removed unused constants and data. Output unchanged.
+
 ### 261226.1153
 - Skips every RC tool's bad folder (`.RC*.BAD`, e.g. `.RCseek.BAD`), not just its own.
 
