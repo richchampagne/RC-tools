@@ -218,6 +218,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261226.1140
+- "up to date" lines up at the right edge again when `.flac` was dropped from a long name.
+
 ### 261226.0951
 - Corrupt files go to `.RCflac.BAD` (sorts to the top). The old `RCflac.BAD` and `.BAD` folders are no longer recognized.
 - Title reads `RCflac <ver>  Core <ver>` on one line; help has a blank line after it.
