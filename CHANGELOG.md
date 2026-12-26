@@ -225,6 +225,12 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261226.1300
+- Read-ahead: while a song encodes, the next one is read from disk, and the starts of the next 8 files are read for the up to date check.
+- Runs at full speed even in the background (no Windows power throttling / E-core-only scheduling).
+- Larger work batches per thread, so fast cores wait less on slow ones.
+- Output is bit-for-bit identical; Core unchanged.
+
 ### 261226.1235
 - 24-bit and other wide audio encodes about 1.7x faster (8 samples per step, unrolled predictor). Output is bit-for-bit identical; Core unchanged.
 
