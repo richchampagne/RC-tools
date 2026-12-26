@@ -174,6 +174,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261226.1809
+- /x header folder ends in a backslash
+
 ### 261226.1109
 - /x keeps the file that comes first in Total Commander's order: name without the extension first, then the extension (so Song.flac before Song (1).flac); source order and folder depth still come first
 
