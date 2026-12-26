@@ -17,6 +17,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261225.2357
+- Downloads list: saved safely (never half-written), backed up, and restored if it ever comes up empty
+- Search list: right-click a Status that says "hidden by filters" for Show hidden / Hide filtered again
+- Search list: Clear finished also on the empty-area menu; the tab shows how many are on the list
+- Drop a list or music anywhere in RCseek: straight to the Search list; lines with nothing to search (___ - ___) are skipped
+- Slow uploaders keep their slot until someone is waiting, then the slowest goes back in line (no more stopping for speed)
+
 ### 261224.1323
 - Slots box on Transfers: flat, no border
 
