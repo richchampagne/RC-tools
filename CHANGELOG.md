@@ -195,6 +195,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261226.0951
+- Corrupt files go to `.RCflac.BAD` (sorts to the top). The old `RCflac.BAD` and `.BAD` folders are no longer recognized.
+- Title reads `RCflac <ver>  Core <ver>` on one line; help has a blank line after it.
+
 ### 261226.0030
 - The title shown when it runs also has the engine version under the program version.
 
