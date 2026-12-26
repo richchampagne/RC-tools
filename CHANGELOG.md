@@ -225,6 +225,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261226.1235
+- 24-bit and other wide audio encodes about 1.7x faster (8 samples per step, unrolled predictor). Output is bit-for-bit identical; Core unchanged.
+
 ### 261226.1229
 - Faster rice size estimate (AVX2 for every partition size). Output is bit-for-bit identical; Core unchanged.
 - Running it on a path inside a `.RC*.BAD` folder says so instead of doing nothing.
