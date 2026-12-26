@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261226.1124
+- Uploads give way to other programs: when torrents, Plex or anything else uses your upload line, uploads slow down, then speed up when it is free (Settings: Give way to other programs)
+- Copy name (Ctrl+C) in the Search list; Copy name added to Transfers and Browse
+
 ### 261225.2357
 - Downloads list: saved safely (never half-written), backed up, and restored if it ever comes up empty
 - Search list: right-click a Status that says "hidden by filters" for Show hidden / Hide filtered again
