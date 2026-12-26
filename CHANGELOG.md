@@ -157,6 +157,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261226.1034
+- /x keeps the cleaner name: no track number in front (12. , 01 - ), no copy number at the end ( (2)), checked after source order and folder depth; the better one now replaces the kept one when found later
+
 ### 261226.1030
 - /x: a blank line under the header
 
