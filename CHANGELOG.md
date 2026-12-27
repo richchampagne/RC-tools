@@ -110,6 +110,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261227.1437
+- Fixed: on one spinning drive the first bar took up to 30 s and q / Ctrl+C didn't work meanwhile. It read up to 4 GB before starting; turns are now 128 MB at most and the first one is read alone
+
 ### 261227.1415
 - `p` and `q` now work between files too, so they work while it goes through up-to-date files
 
