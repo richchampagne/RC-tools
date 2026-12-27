@@ -276,6 +276,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261227.1624
+- The pause line also shows `s keep open`.
+
 ### 261227.1622
 - Help lists what each run does first (/f, /ff, /t, /x), then what to keep, then where and how it shows, then setup.
 
