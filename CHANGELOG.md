@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261227.1256
+- Leftover .tmp files from a crash during a save are deleted at start
+
 ### 261227.1251
 - Every data file is now written whole beside itself and swapped in (lists, history, Search list, stats, hidden answers, Notes), so a crash or power loss can't leave a half file
 
