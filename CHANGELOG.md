@@ -261,6 +261,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261227.1323
+- Help lists the options by how often they're used.
+
 ### 261227.1322
 - No leading space: every line (output and help) starts at column 1, so names get one more character.
 
