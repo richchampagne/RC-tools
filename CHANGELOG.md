@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261227.1251
+- Every data file is now written whole beside itself and swapped in (lists, history, Search list, stats, hidden answers, Notes), so a crash or power loss can't leave a half file
+
 ### 261227.0740
 - Human check: the missing item is now randomly a letter (a to z) or a digit (1 to 9), for people who can't read English
 
