@@ -174,6 +174,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261227.0720
+- Skips $Recycle.Bin and System Volume Information folders
+
 ### 261227.0712
 - /q hides the header, scanning line and bar unless p is given (/qf shows only the files)
 
