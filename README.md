@@ -106,10 +106,11 @@ rcmux [/a] [/d list] [/f] [/h:command] [/k] [/m] [/o] [/p] [/r:dir]
 - **A summary at the end,** stopped or not: `2068 files  8.9 GiB  485 deleted  2.3 GiB freed  in 0:42.710`.
 - **Quiet modes** that work the same as RCcopy's (`/q` plus letters).
 - Never hashes its own output file.
+- **Updates itself** with `/u`: rcsum.exe from GitHub, if newer.
 - **60 KB.**
 
 ```
-rcsum [/x] [/d] [/e] [/c list] [/0] [/s] [/q[efps]] [/mt:n] [/w]
+rcsum [/x] [/d] [/e] [/c list] [/0] [/s] [/q[efps]] [/mt:n] [/u] [/w]
       source [source ...]
 ```
 

@@ -174,6 +174,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261227.0633
+- /u updates rcsum.exe from GitHub (like RCmux and RCflac)
+
 ### 261227.0631
 - Skips .RC*.BAD folders (.RCflac.BAD, ...) and *.rcseek files (partial downloads): corrupt files and unfinished downloads are not copies
 
