@@ -177,6 +177,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261227.0744
+- /x deletes live while it scans again (as in 261227.0633); the threaded version is dropped. /q and recycle bin fixes kept
+
 ### 261227.0720
 - Skips $Recycle.Bin and System Volume Information folders
 
