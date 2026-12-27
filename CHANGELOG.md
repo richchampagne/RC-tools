@@ -110,6 +110,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261227.1333
+- Every line starts at column 1 like RCflac; names fit the real window width, not 80 (the old limit). Info view and help shifted left one
+
 ### 261224.0856
 - Help: best-of-kind audio order reworded (TrueHD with Atmos / plain TrueHD, E-AC-3 with Atmos / plain E-AC-3)
 
@@ -182,6 +185,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 ---
 
 ## RCsum
+
+### 261227.1331
+- Every line starts at column 1 like RCflac (the copy under a kept file, or the files of a group, one space in); names fit the real window width, not 79. Help shifted too
 
 ### 261227.0751
 - /x byte check reads both files at once and one chunk ahead (same output as before)
