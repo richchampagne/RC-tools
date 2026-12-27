@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261227.0740
+- Human check: the missing item is now randomly a letter (a to z) or a digit (1 to 9), for people who can't read English
+
 ### 261226.1358
 - Search list, copies pane: Clear finished takes the finished copies off the pane and their downloads out of Transfers; Transfers' Clear finished clears them from the pane too
 
