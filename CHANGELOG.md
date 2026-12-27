@@ -174,6 +174,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261227.0659
+- /x is much faster: threaded folder walk, no full hashing, then the byte check runs on all cores. Biggest files go first
+
 ### 261227.0633
 - /u updates rcsum.exe from GitHub (like RCmux and RCflac)
 
