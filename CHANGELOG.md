@@ -110,6 +110,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261227.1750
+- Faster up-to-date check: reads 64 KB of each header, and asks the drive type once per volume, not for every file
+
 ### 261227.1746
 - The up-to-date check at the start of each file reads 1 MB of the header, not a whole 16-64 MB buffer, so a folder of finished files goes by faster
 
