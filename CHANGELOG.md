@@ -276,6 +276,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261227.1622
+- Help lists what each run does first (/f, /ff, /t, /x), then what to keep, then where and how it shows, then setup.
+
 ### 261227.1621
 - Help lists the options in alphabetical order, like RCmux.
 
