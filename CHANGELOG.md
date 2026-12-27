@@ -276,6 +276,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261227.1620
+- `/h`: no title line.
+- The pause line also shows `q quit`.
+
 ### 261227.1325
 - Names fit the console window's real width (checked for every file, so resizing works); output to a file or pipe shows full names.
 
