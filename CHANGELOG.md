@@ -174,6 +174,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261227.0631
+- Skips .RC*.BAD folders (.RCflac.BAD, ...) and *.rcseek files (partial downloads): corrupt files and unfinished downloads are not copies
+
 ### 261226.1809
 - /x header folder ends in a backslash
 
