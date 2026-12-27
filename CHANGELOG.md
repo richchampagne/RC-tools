@@ -276,6 +276,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261227.1621
+- Help lists the options in alphabetical order, like RCmux.
+
 ### 261227.1620
 - `/h`: no title line.
 - The pause line also shows `q quit`.
