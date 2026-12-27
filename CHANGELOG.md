@@ -177,6 +177,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261227.0751
+- /x byte check reads both files at once and one chunk ahead (same output as before)
+
 ### 261227.0744
 - /x deletes live while it scans again (as in 261227.0633); the threaded version is dropped. /q and recycle bin fixes kept
 
