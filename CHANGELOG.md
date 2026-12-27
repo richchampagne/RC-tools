@@ -110,6 +110,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261227.1415
+- `p` and `q` now work between files too, so they work while it goes through up-to-date files
+
 ### 261227.1402
 - /h:command removed
 
