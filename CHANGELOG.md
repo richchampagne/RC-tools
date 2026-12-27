@@ -261,6 +261,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261227.1325
+- Names fit the console window's real width (checked for every file, so resizing works); output to a file or pipe shows full names.
+
 ### 261227.1323
 - Help lists the options by how often they're used.
 
