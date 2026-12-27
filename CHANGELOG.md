@@ -261,6 +261,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261227.1317
+- Lines use the full 80 columns (was 79).
+
 ### 261226.1344
 - The up to date check reads 64 KB instead of 256 KB (files with big metadata still read the rest).
 
