@@ -261,6 +261,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261227.1322
+- No leading space: every line (output and help) starts at column 1, so names get one more character.
+
 ### 261227.1317
 - Lines use the full 80 columns (was 79).
 
