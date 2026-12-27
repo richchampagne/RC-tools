@@ -110,6 +110,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261227.1402
+- /h:command removed
+
 ### 261227.1333
 - Every line starts at column 1 like RCflac; names fit the real window width, not 80 (the old limit). Info view and help shifted left one
 
