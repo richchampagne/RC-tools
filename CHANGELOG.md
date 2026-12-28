@@ -327,6 +327,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.1027
+- New RC tools colors: help in color (headings white, switches and keys cyan; `/w` turns it off), "repaired" in yellow, summary numbers green, pause-line keys cyan.
+
 ### 261228.1019
 - Without progress bars, no blank lines between up to date and re-encoded files.
 
