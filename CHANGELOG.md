@@ -324,6 +324,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.0235
+- `/r:bits,rate,channels,vendor` requires a format (e.g. `/r:16,44100,2,RCflac`, any part can be left out); other files are moved to `.RCflac.BAD\BITS`, `KHZ`, `CHANNELS` or `VENDOR`.
+
 ### 261228.0230
 - `/i` prints `ok|bits|rate|channels|vendor|name` per file; with `/t` (`/ti`) each file is tested first and failures print `bad|...` and are left in place for the script.
 
