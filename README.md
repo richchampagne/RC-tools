@@ -202,7 +202,7 @@ rclnk [/min | /max] [/o file.lnk | folder] target [args...]
 - **Clear results:** names turn bright green when done, dark green when already up to date, and red when bad.
 
 ```
-rcflac 261228.0235
+rcflac 261228.0938
 ```
 
 | Switch | Meaning |
@@ -217,6 +217,7 @@ rcflac 261228.0235
 | `/q` | quiet; letters show parts: `e` errors, `f` files, `p` progress, `s` summary (`/qes`) |
 | `/c` | compatible: fixed 4096-sample blocks, no escape codes, 4-bit rice parameters for 16-bit audio |
 | `/mt:n` | threads 1–64 (default: all logical processors) |
+| `/b` | drop an undecodable last frame (old FFmpeg bug) instead of failing |
 | `/h` | no title line |
 | `/r:bits,rate,channels,vendor` | require a format; others go to `.RCflac.BAD\BITS`, `KHZ`, `CHANNELS` or `VENDOR` |
 | `/i` | info for scripts: `ok\|bits\|rate\|channels\|vendor\|name` per file; `/ti` tests first, failures print `bad\|...` and stay put |

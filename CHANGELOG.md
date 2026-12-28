@@ -327,6 +327,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.0938
+- `/b` repairs files whose last frame can't be decoded (written wrong by old FFmpeg versions): the frame is dropped (usually about 40 ms) and the rest is re-encoded. Without `/b` they are reported as "bad last frame".
+- "bad frame (CRC)" now reads "bad frame".
+
 ### 261228.0235
 - `/r:bits,rate,channels,vendor` requires a format (e.g. `/r:16,44100,2,RCflac`, any part can be left out); other files are moved to `.RCflac.BAD\BITS`, `KHZ`, `CHANNELS` or `VENDOR`.
 
