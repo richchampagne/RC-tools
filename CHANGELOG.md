@@ -116,6 +116,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261228.0133
+- c cancels a q (stop after this file); the message says so
+
 ### 261228.0122
 - s shows the summary so far and pauses (also while paused)
 
