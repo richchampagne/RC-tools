@@ -116,6 +116,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261228.1337
+- /u colors match the palette (name cyan, version gray, up to date dark green, updated bright green)
+- /u no longer schedules a delete at reboot: the old exe is deleted on the next run
+
 ### 261228.1329
 - Colors now match the shared RC tools palette (bar, numbers, help, title)
 
@@ -236,6 +240,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 ---
 
 ## RCsum
+
+### 261228.1337
+- /u colors match the palette (name cyan, version gray, up to date dark green, updated bright green)
+- /u no longer schedules a delete at reboot: the old exe is deleted on the next run
 
 ### 261228.1125
 - Help header: name and version, copyright, GitHub link
