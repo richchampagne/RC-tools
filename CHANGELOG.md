@@ -116,6 +116,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261228.1125
+- Help and info header: name and version, copyright, GitHub link (no name on the title line)
+
 ### 261228.0133
 - c cancels a q (stop after this file); the message says so
 
@@ -227,6 +230,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 ---
 
 ## RCsum
+
+### 261228.1125
+- Help header: name and version, copyright, GitHub link
 
 ### 261228.1040
 - Colors match the shared RC tools palette (RCsum bright cyan, versions gray, switches and keys cyan, numbers green, bar cyan on gray)
