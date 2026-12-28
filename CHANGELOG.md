@@ -116,6 +116,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261228.1232
+- Removed the ETA from the bar (it kept jumping); elapsed time still shows at the end
+
 ### 261228.1125
 - Help and info header: name and version, copyright, GitHub link (no name on the title line)
 
