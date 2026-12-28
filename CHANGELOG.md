@@ -116,6 +116,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261228.1329
+- Colors now match the shared RC tools palette (bar, numbers, help, title)
+
 ### 261228.1232
 - Removed the ETA from the bar (it kept jumping); elapsed time still shows at the end
 
