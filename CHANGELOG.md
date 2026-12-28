@@ -225,6 +225,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261228.0129
+- s shows the summary so far under the status line, then the paused line
+
 ### 261228.0118
 - /x: the folder line under the scan status shows the full folder path (a . argument showed a lone dot)
 
