@@ -116,6 +116,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261228.0113
+- The stops-after-this-file and paused messages go on their own line under the bar and are erased when the file ends
+
 ### 261228.0108
 - q stops after the current file; q again (or Ctrl+C) stops now
 
