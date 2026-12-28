@@ -202,7 +202,7 @@ rclnk [/min | /max] [/o file.lnk | folder] target [args...]
 - **Clear results:** names turn bright green when done, dark green when already up to date, and red when bad.
 
 ```
-rcflac 261228.0215
+rcflac 261228.0230
 ```
 
 | Switch | Meaning |
@@ -218,7 +218,7 @@ rcflac 261228.0215
 | `/c` | compatible: fixed 4096-sample blocks, no escape codes, 4-bit rice parameters for 16-bit audio |
 | `/mt:n` | threads 1–64 (default: all logical processors) |
 | `/h` | no title line |
-| `/i` | info: `bits rate channels vendor` per file, for scripts |
+| `/i` | info for scripts: `ok\|bits\|rate\|channels\|vendor\|name` per file; `/ti` tests first, failures print `bad\|...` and stay put |
 | `/w` | no color |
 | `/u` | update `rcflac.exe` to the latest version on GitHub |
 

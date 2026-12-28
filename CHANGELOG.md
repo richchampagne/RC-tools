@@ -324,6 +324,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.0230
+- `/i` prints `ok|bits|rate|channels|vendor|name` per file; with `/t` (`/ti`) each file is tested first and failures print `bad|...` and are left in place for the script.
+
 ### 261228.0215
 - `/i`: one line per file for scripts: bits, sample rate, channels, vendor (`0 0 0 -` if it isn't FLAC). Nothing is written or moved.
 
