@@ -324,6 +324,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.0144
+- Names are measured in screen columns: accents written as separate marks take no space and CJK/emoji take two, so "up to date" stays aligned.
+
 ### 261227.1624
 - The pause line also shows `s keep open`.
 
