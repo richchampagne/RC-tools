@@ -116,6 +116,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261228.0107
+- p pauses right away, mid-file; the bar line shows paused with p continues, q quit
+
 ### 261228.0058
 - Info view: the writing application shows as RCmux and the library as rcebml, names in green; the version is dark green when it is this build or newer, red when older
 
@@ -212,6 +215,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 ---
 
 ## RCsum
+
+### 261228.0107
+- p now shows paused with p continues, q quit next to the bar
 
 ### 261227.1331
 - Every line starts at column 1 like RCflac (the copy under a kept file, or the files of a group, one space in); names fit the real window width, not 79. Help shifted too
