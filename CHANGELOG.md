@@ -339,6 +339,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.1129
+- Help options sorted by what the tool does first, then the helpers.
+
 ### 261228.1125
 - Help starts with the standard RC tools block: name and versions, copyright, GitHub link.
 
