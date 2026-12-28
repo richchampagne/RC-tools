@@ -17,6 +17,12 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261227.2341
+- Uploads: Pause sharing / Resume sharing button (no new uploads start, searches aren't answered; running ones finish)
+- Transfers status shows Sharing for a person turned away for sharing too little; hover has the full reason
+- Slots box lines up with its label
+- Notes tab sits after Chat
+
 ### 261227.1256
 - Leftover .tmp files from a crash during a save are deleted at start
 
