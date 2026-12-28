@@ -38,7 +38,7 @@ RCrd, the old folder remover, is retired: RCdel does its job now.
 
 RCmux rewrites video files without touching a single frame. It cleans them up, drops the tracks you don't want, adds subtitle files, and converts MP4 and Blu-ray/TV transport streams to MKV. It does all of this with its own Matroska writer, **rcebml ('First Night')**, written from scratch in assembly.
 
-- **127 KB**, about 16,000 lines of hand-written x64 assembly.
+- **134 KB**, about 18,000 lines of hand-written x64 assembly.
 - **Faster than mkvmerge** in testing: an 805 MB transport stream took 3.2 s against mkvmerge's 4.0 s.
 - **Packet-identical** to mkvmerge on the TS/M2TS test files (H.264, HEVC, MPEG-2, AAC, AC-3, E-AC-3, DTS-HD, TrueHD, MP3 and PGS): every packet has the same bytes, and decoding gives identical frames and audio.
 
@@ -65,7 +65,7 @@ RCmux rewrites video files without touching a single frame. It cleans them up, d
 - **SDH is spotted** from the hearing-impaired flag or "SDH", "CC" or "hearing" in the track name, for picking the best subtitle. Like every other flag except default, it isn't written to the output.
 - **A guard against dropping the last video, audio or English subtitle track** by accident. Subtitles that are all in other languages can all go, and a file with no subtitles may lose all its video or all its audio, to make an audio-only or a silent file.
 - **Lossless rotation** with `/r:left`, `/r:right`, `/r:down` (180°) or `/r:up` (none). Not a single frame is re-encoded: RCmux sets Matroska's rotation flag, which players such as MPC-BE, mpv and anything built on FFmpeg follow. It turns from how the video plays now, and the info view shows `rotated left`, `rotated right` or `upside down`. Phone videos keep their rotation when MP4 becomes MKV.
-- **Keys while it remuxes:** `i` prints the file's info and tracks right above the bar, and does the same for every file in the batch until you press `i` again. `d` pauses the remux and asks which tracks to drop: pick some and that file starts over without them, or press Enter and it carries on where it was.
+- **Keys while it remuxes:** `i` prints the file's info and tracks right above the bar, and does the same for every file in the batch until you press `i` again. `d` pauses the remux and asks which tracks to drop: pick some and that file starts over without them, or press Enter and it carries on where it was. `p` pauses at once, mid-file (`p` again carries on), `s` pauses and shows the summary. `q` stops after the current file, `q` again or Ctrl+C stops now, `c` cancels the stop. The messages show on their own line under the bar and are erased afterwards.
 - **Default cleanup:**
   - strips track names, tags, chapters and attachments
   - titles the file by its name, less a `.dovi` or `.av1` marker (`movie.dovi.mkv` is titled `movie`)
@@ -84,7 +84,7 @@ RCmux rewrites video files without touching a single frame. It cleans them up, d
 - **Up-to-date check:** files already written by the current rcebml, still clean (no chapters, attachments, tags, track names or flags other than default) and titled by their file name are skipped. `/f` forces a remux anyway.
 - **Subtitle files beside the source go in:** `name.srt`, `.ass`, `.ssa`, `.vtt`, `.sup`, and tagged ones like `name.en.forced.srt` or `name.English.sdh.srt`. They're deleted once the remux succeeds.
 - **MP4, MOV and M2TS become MKV** next to the original, and the original is removed once the remux succeeds. `/m` (Matroska only) makes wildcards skip them.
-- **Batches** with wildcards and several masks, a summary with totals and speed, `p` to pause between files.
+- **Batches** with wildcards and several masks, a summary with totals and speed.
 
 ```
 rcmux [/a] [/d list] [/f] [/k] [/m] [/o] [/p] [/r:dir]
