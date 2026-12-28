@@ -330,6 +330,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.1031
+- Usage lines in help show the switches in cyan too.
+
 ### 261228.1027
 - New RC tools colors: help in color (headings white, switches and keys cyan; `/w` turns it off), "repaired" in yellow, summary numbers green, pause-line keys cyan.
 
