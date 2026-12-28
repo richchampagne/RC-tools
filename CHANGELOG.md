@@ -339,6 +339,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.1226
+- Errors (bad frame, not FLAC, etc.) show at the right edge like "up to date".
+
 ### 261228.1133
 - /u: "updated" in bright green, "up to date" in dark green.
 
