@@ -342,6 +342,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.1307
+- Deletes the rcflac.exe.old left by /u each time it runs.
+
 ### 261228.1226
 - Errors (bad frame, not FLAC, etc.) show at the right edge like "up to date".
 
