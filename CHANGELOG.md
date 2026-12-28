@@ -116,6 +116,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261228.0122
+- s shows the summary so far and pauses (also while paused)
+
 ### 261228.0113
 - The stops-after-this-file and paused messages go on their own line under the bar and are erased when the file ends
 
