@@ -116,6 +116,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261228.0108
+- q stops after the current file; q again (or Ctrl+C) stops now
+
 ### 261228.0107
 - p pauses right away, mid-file; the bar line shows paused with p continues, q quit
 
