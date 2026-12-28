@@ -333,6 +333,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.1125
+- Help starts with the standard RC tools block: name and versions, copyright, GitHub link.
+
 ### 261228.1037
 - Tool name in bright cyan (title, help, usage); the corrupt-files note in help is yellow.
 
