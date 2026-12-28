@@ -327,6 +327,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.0942
+- Character widths come from the full Unicode 15.1 tables, so rare symbols and accents no longer throw off the 80-column layout.
+
 ### 261228.0938
 - `/b` repairs files whose last frame can't be decoded (written wrong by old FFmpeg versions): the frame is dropped (usually about 40 ms) and the rest is re-encoded. Without `/b` they are reported as "bad last frame".
 - "bad frame (CRC)" now reads "bad frame".
