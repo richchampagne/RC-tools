@@ -353,6 +353,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.1341
+- No blank line before the title (runs, help and /u).
+
 ### 261228.1308
 - Deletes the rcflac.exe.old left by /u each time it runs (no delete-at-restart).
 
