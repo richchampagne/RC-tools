@@ -116,6 +116,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261228.0058
+- Info view: the writing application shows as RCmux and the library as rcebml, names in green; the version is dark green when it is this build or newer, red when older
+
 ### 261227.1750
 - Faster up-to-date check: reads 64 KB of each header, and asks the drive type once per volume, not for every file
 
