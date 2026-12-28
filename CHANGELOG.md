@@ -17,6 +17,12 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261228.1431
+- Stats: new Searches tab (every search with who asked, found or not); Lately shows up/down arrows; scrolling no longer jumps back and the view holds still while you're scrolled down
+- Command-line switches: /u (update now), /q (quit), /min, /tray
+- After an update RCseek comes back as it was: tray, minimized or normal window
+- Resumed downloads go back up to 16 MB before continuing
+
 ### 261227.2341
 - Uploads: Pause sharing / Resume sharing button (no new uploads start, searches aren't answered; running ones finish)
 - Transfers status shows Sharing for a person turned away for sharing too little; hover has the full reason
