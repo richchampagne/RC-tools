@@ -327,6 +327,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.0953
+- Files repaired with `/b` show "repaired" at the right edge of their line, like "up to date" (also with `/q` letters).
+
 ### 261228.0942
 - Character widths come from the full Unicode 15.1 tables, so rare symbols and accents no longer throw off the 80-column layout.
 
