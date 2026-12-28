@@ -228,6 +228,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261228.0843
+- /x: counts the files first, then the live line shows scanning n / total files
+
 ### 261228.0130
 - s no longer pauses: it keeps the window open at the end (press any key) after the summary
 
