@@ -228,6 +228,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261228.1030
+- Title line RCsum <version> on top of the output; /h leaves it out
+
 ### 261228.0843
 - /x: counts the files first, then the live line shows scanning n / total files
 
