@@ -339,6 +339,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.1133
+- /u: "updated" in bright green, "up to date" in dark green.
+
 ### 261228.1129
 - Help options sorted by what the tool does first, then the helpers.
 
