@@ -330,6 +330,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.1037
+- Tool name in bright cyan (title, help, usage); the corrupt-files note in help is yellow.
+
 ### 261228.1031
 - Usage lines in help show the switches in cyan too.
 
