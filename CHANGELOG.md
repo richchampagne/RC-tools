@@ -228,6 +228,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261228.1040
+- Colors match the shared RC tools palette (RCsum bright cyan, versions gray, switches and keys cyan, numbers green, bar cyan on gray)
+
 ### 261228.1030
 - Title line RCsum <version> on top of the output; /h leaves it out
 
