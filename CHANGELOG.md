@@ -222,6 +222,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261228.0114
+- The paused message goes on its own line under the status line, not in it
+
 ### 261228.0107
 - p now shows paused with p continues, q quit next to the bar
 
