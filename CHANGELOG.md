@@ -327,6 +327,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.1019
+- Without progress bars, no blank lines between up to date and re-encoded files.
+
 ### 261228.0953
 - Files repaired with `/b` show "repaired" at the right edge of their line, like "up to date" (also with `/q` letters).
 
