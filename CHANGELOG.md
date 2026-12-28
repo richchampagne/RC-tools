@@ -225,6 +225,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 261228.0130
+- s no longer pauses: it keeps the window open at the end (press any key) after the summary
+
 ### 261228.0129
 - s shows the summary so far under the status line, then the paused line
 
