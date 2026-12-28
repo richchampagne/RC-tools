@@ -324,6 +324,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCflac
 
+### 261228.0215
+- `/i`: one line per file for scripts: bits, sample rate, channels, vendor (`0 0 0 -` if it isn't FLAC). Nothing is written or moved.
+
 ### 261228.0144
 - Names are measured in screen columns: accents written as separate marks take no space and CJK/emoji take two, so "up to date" stays aligned.
 
