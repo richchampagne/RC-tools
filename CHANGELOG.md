@@ -116,6 +116,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261228.1345
+- /u: no blank line above the update line
+
 ### 261228.1337
 - /u colors match the palette (name cyan, version gray, up to date dark green, updated bright green)
 - /u no longer schedules a delete at reboot: the old exe is deleted on the next run
