@@ -122,6 +122,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1309
+- Info view: new layout, gray labels, Size and Duration on one line, Written on one line, blue codecs and container, dark yellow track labels
+
 ### 261229.1255
 - /u: "up to date" is bright white like "updated"
 
