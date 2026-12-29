@@ -122,6 +122,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1403
+- Info view: labels flush left, values lined up at column 14
+
 ### 261229.1356
 - /h: also no folder or file name and no blank lines above the info view (a script's header shows them)
 
