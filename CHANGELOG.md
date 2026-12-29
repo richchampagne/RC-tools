@@ -122,6 +122,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1407
+- Info view: labels right-aligned again, Library lined up with Application
+
 ### 261229.1403
 - Info view: labels flush left, values lined up at column 14
 
