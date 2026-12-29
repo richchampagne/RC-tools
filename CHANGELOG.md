@@ -122,6 +122,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1350
+- /h: no blank line above the first file; info view leaves no blank line after the last file; Library label flush left
+
 ### 261229.1344
 - /h: no program line above the info view (was a help alias; /? still shows help)
 
