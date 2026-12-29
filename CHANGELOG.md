@@ -122,6 +122,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1831
+- /p: blank line between the info view and the drop tracks prompt
+
 ### 261229.1825
 - Info view: yellow 4K after the resolution when the video is 3840 wide or more
 
