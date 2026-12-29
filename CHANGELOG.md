@@ -122,6 +122,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1835
+- /p: new drop tracks prompt, three lines with colored keys
+
 ### 261229.1831
 - /p: blank line between the info view and the drop tracks prompt
 
