@@ -122,6 +122,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1408
+- A file that ends up with 3 tracks or fewer gets und written as en on every track
+
 ### 261229.1407
 - Info view: labels right-aligned again, Library lined up with Application
 
