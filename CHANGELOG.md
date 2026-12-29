@@ -122,6 +122,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1336
+- Info view: Application and Library on separate lines again
+
 ### 261229.1323
 - Info view: title dark yellow, an older version in Written is dark red
 
