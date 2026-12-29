@@ -122,6 +122,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1344
+- /h: no program line above the info view (was a help alias; /? still shows help)
+
 ### 261229.1336
 - Info view: Application and Library on separate lines again
 
