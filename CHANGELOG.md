@@ -122,6 +122,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1246
+- Up to date lines: file name dark green, status word bright white
+- Info view text values (title, container, codec, language) are yellow again
+
 ### 261229.1243
 - Info view duration is hours:minutes, no seconds or milliseconds
 
