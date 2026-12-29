@@ -122,6 +122,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1356
+- /h: also no folder or file name and no blank lines above the info view (a script's header shows them)
+
 ### 261229.1350
 - /h: no blank line above the first file; info view leaves no blank line after the last file; Library label flush left
 
