@@ -122,6 +122,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1323
+- Info view: title dark yellow, an older version in Written is dark red
+
 ### 261229.1317
 - File name while working is yellow again
 
