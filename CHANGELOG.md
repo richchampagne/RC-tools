@@ -122,6 +122,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1255
+- /u: "up to date" is bright white like "updated"
+
 ### 261229.1251
 - Info view: file name and track labels (v1, a1, s1) are yellow again (non-English labels still red)
 
