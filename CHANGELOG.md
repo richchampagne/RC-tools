@@ -122,6 +122,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1243
+- Info view duration is hours:minutes, no seconds or milliseconds
+
 ### 261229.1241
 - "up to date" is dark green, as in the palette
 
