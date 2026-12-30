@@ -122,6 +122,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 261229.1922
+- /u: updated is bright green, up to date is dark green, like the other tools
+
 ### 261229.1917
 - File name while working is dark yellow
 
