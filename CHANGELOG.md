@@ -17,6 +17,14 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261231.1141
+- Transfers: a gap under the Slots / Pause sharing / Find row so the list header doesn't touch it
+- The log now says how RCseek ended (window closed, quit or update, Windows ending the session) and notes at the next start if the last run ended without a normal exit
+- The update check only looks at RCseek's own releases, so other tools' releases can't push it out of sight
+
+### 261229.2128
+- Transfers: a gap under the Slots / Pause sharing / Find row so the list header doesn't touch it
+
 ### 261228.1431
 - Stats: new Searches tab (every search with who asked, found or not); Lately shows up/down arrows; scrolling no longer jumps back and the view holds still while you're scrolled down
 - Command-line switches: /u (update now), /q (quit), /min, /tray
