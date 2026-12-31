@@ -17,6 +17,12 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261231.1209
+- Settings: Backup folder and Back up every N days (0 = off): a new "RCseek backup yymmdd.hhmm" folder with your settings, lists, history, stats and RCseek.db
+- RCseek.db beside rcseek.exe, ready to hold things a little at a time (nothing moved into it yet)
+- Distributed network: takes the lowest-level parent when several are offered
+- Log: "shares N files: turned away" once per person per 10 minutes; they also get the reason as a PM, once a day
+
 ### 261231.1141
 - Transfers: a gap under the Slots / Pause sharing / Find row so the list header doesn't touch it
 - The log now says how RCseek ended (window closed, quit or update, Windows ending the session) and notes at the next start if the last run ended without a normal exit
