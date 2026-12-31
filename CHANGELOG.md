@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 261231.1215
+- Settings: Browse for the backup and download folders opens where you've typed (b: is the root of b:, a folder that isn't there yet opens at the nearest one that is)
+
 ### 261231.1209
 - Settings: Backup folder and Back up every N days (0 = off): a new "RCseek backup yymmdd.hhmm" folder with your settings, lists, history, stats and RCseek.db
 - RCseek.db beside rcseek.exe, ready to hold things a little at a time (nothing moved into it yet)
