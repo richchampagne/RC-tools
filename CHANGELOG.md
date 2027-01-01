@@ -17,6 +17,14 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 270101.1524
+- The log, transfers, buddies and other lists, saved searches and saved browse lists are now kept in RCseek.db (the old files are moved in)
+- Live tab shows downloading and finished files; Online/Away/Offline follows the server
+- Browse and Search list show when Search filters are on; click to switch them off there
+- Only a private message about something else blinks the Chat tab; a human check answer does not
+- "Share at least" chats are grouped with the human check; human check notes are no longer logged
+- Speed shows when hovering the taskbar button, not on the open window
+
 ### 270101.1500
 - Chat tab no longer blinks for the human check or their answers
 - A new message moves the chat to the top, in blue until read; buddies keep the buddy color
