@@ -17,6 +17,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 270101.1827
+- Right-click a person: Allow without sharing (the human check and speed limit still apply)
+
 ### 270101.1815
 - Settings are kept in RCseek.db (rcseek.ini is moved in), and so is the "running" flag (rcseek.run)
 - rcseek.hang is written to %TEMP%
