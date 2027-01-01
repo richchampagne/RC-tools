@@ -17,6 +17,15 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 270101.1419
+- Human check question is delivered again (the server drops messages with line breaks); ones that never arrived are sent again
+- Transfer status is one short word; hover for the reason and retry time
+- Auto rescan: pick off, 1, 3, 6, 9, 12 hours or daily
+- Chat lines that stayed blank until highlighted are redrawn
+- Right-click menus on a person in Transfers act on what you clicked; the menu no longer cuts off its bottom items
+- Add to buddies sends what they have waiting or failed right away; buddies are never judged for speed
+- The Chat tab blinks until the message is read
+
 ### 270101.1342
 - Live tab: who is online and what they are doing (downloading, waiting, browsing you, searches you matched, messages)
 - Buddies are watched for online status
