@@ -17,6 +17,12 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 270101.1500
+- Chat tab no longer blinks for the human check or their answers
+- A new message moves the chat to the top, in blue until read; buddies keep the buddy color
+- Up/down speed on hovering the taskbar or tray icon (also in the title bar)
+- A closed Test port result shows what to check when you hover it
+
 ### 270101.1452
 - Live tab: Find (Ctrl+F), Pause, and why someone is still queued; When sorts newest first
 - Log shows newest first by default
