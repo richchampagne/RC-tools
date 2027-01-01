@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 270101.1316
+- First run: the window is sized to your screen and scaling (maximized if it won't fit)
+- Settings: in a narrow window the credits move below the page instead of being cut off
+
 ### 270101.1209
 - Notify when online: right-click a user for a tray note and a line in Chat when they come online
 - Search tab: Clear finished on the right-click menu
