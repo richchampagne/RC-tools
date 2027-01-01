@@ -139,6 +139,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 270101.0039
+- n skips the movie being remuxed (partial output deleted) and goes on to the next.
+
 ### 261229.2145
 - Info view: duration shown as 2h 38m (38m under an hour)
 
