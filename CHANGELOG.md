@@ -17,6 +17,12 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 270101.1815
+- Settings are kept in RCseek.db (rcseek.ini is moved in), and so is the "running" flag (rcseek.run)
+- rcseek.hang is written to %TEMP%
+- Search history no longer falls back to a file when the database is busy
+- The title bar shows the name and version again; speeds show there while the mouse is on the taskbar or when minimized
+
 ### 270101.1539
 - Log: keeps your place while you read; Ctrl+F find; Pause; Days to keep
 - Hovering the taskbar button shows up/down speed (title bar no longer shows text)
