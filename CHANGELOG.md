@@ -17,6 +17,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 270101.1539
+- Log: keeps your place while you read; Ctrl+F find; Pause; Days to keep
+- Hovering the taskbar button shows up/down speed (title bar no longer shows text)
+- Searches tab under stats shows searches again
+- "Tried to reach you" is only logged when nobody has connected in since login
+- Transfer status says "Transfer"
+
 ### 270101.1524
 - The log, transfers, buddies and other lists, saved searches and saved browse lists are now kept in RCseek.db (the old files are moved in)
 - Live tab shows downloading and finished files; Online/Away/Offline follows the server
