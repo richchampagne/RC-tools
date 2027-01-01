@@ -17,6 +17,12 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 270101.1342
+- Live tab: who is online and what they are doing (downloading, waiting, browsing you, searches you matched, messages)
+- Buddies are watched for online status
+- Test port button in Settings, next to the listening port
+- Log: says when someone tried to reach you and couldn't
+
 ### 270101.1316
 - First run: the window is sized to your screen and scaling (maximized if it won't fit)
 - Settings: in a narrow window the credits move below the page instead of being cut off

@@ -322,6 +322,7 @@ Roughly flac 1.5's `-8 -e -p -r 8` plus variable block sizes and exact final cos
   - **By hand:** right-click their chat: **Pass human check** lets through only what they have waiting now (it doesn't let them in for good: later requests still need the answer or fit in the daily share); **Ask human check again** resends it, saying which time it is. Right-click the **Human check only** title to remove everyone past the final reminder.
 - **Transfers** with find (Ctrl+F), retry failed, sortable columns, and how long each one took.
 - **Notes:** albums and people you want to come back to, with your own notes, on their own tab.
+- **Live** tab: who is online and what they are doing right now.
 - **Notify when online** for the people you pick, and **automatic backups** every few hours or days.
 - Buddies, blocked users, your own user info with a description and a picture, and an all-time stats window.
 - Tooltips on everything, and they can be turned off in Settings.
