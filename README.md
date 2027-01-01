@@ -308,7 +308,7 @@ Roughly flac 1.5's `-8 -e -p -r 8` plus variable block sizes and exact final cos
 
 **A fast Soulseek client.**
 
-> **Keep the `data` folder with rcseek.exe.** RCseek makes a `data` folder next to rcseek.exe the first time it runs, and keeps everything in it: your login and settings, searches, Search list, transfers, buddies, blocked users, Notes, chat and stats. Nothing goes in AppData, and the only registry entry is the **Start with Windows** one, which follows rcseek.exe when you move it. If you move rcseek.exe, move the `data` folder with it, or it starts fresh. To back up or copy RCseek to another PC, copy both.
+> **Keep the `data` folder with rcseek.exe.** RCseek makes a `data` folder and **RCseek.db** next to rcseek.exe the first time it runs, and keeps everything in them: your login and settings, searches, Search list, transfers, buddies, blocked users, Notes, chat and stats. Nothing goes in AppData, and the only registry entry is the **Start with Windows** one, which follows rcseek.exe when you move it. If you move rcseek.exe, move the `data` folder and RCseek.db with it, or it starts fresh. To back up or copy RCseek to another PC, copy all three.
 
 - Written in **C with the native Win32 GUI**: no frameworks and no web views.
 - Search and download, sharing and uploads, browsing a user's files, and chat and rooms.
@@ -322,9 +322,10 @@ Roughly flac 1.5's `-8 -e -p -r 8` plus variable block sizes and exact final cos
   - **By hand:** right-click their chat: **Pass human check** lets through only what they have waiting now (it doesn't let them in for good: later requests still need the answer or fit in the daily share); **Ask human check again** resends it, saying which time it is. Right-click the **Human check only** title to remove everyone past the final reminder.
 - **Transfers** with find (Ctrl+F), retry failed, sortable columns, and how long each one took.
 - **Notes:** albums and people you want to come back to, with your own notes, on their own tab.
+- **Notify when online** for the people you pick, and **automatic backups** every few hours or days.
 - Buddies, blocked users, your own user info with a description and a picture, and an all-time stats window.
 - Tooltips on everything, and they can be turned off in Settings.
-- **Updates itself:** it checks the releases here every 6 hours, downloads a newer RCseek, and switches to it the next time it starts (or right away from **Update to ... and restart** on the window's icon menu). It can be turned off in Settings.
+- **Updates itself:** it checks the releases here every half hour, downloads a newer RCseek, and switches to it the next time it starts (or right away from **Update to ... and restart** on the window's icon menu). It can be turned off in Settings.
 
 ## RCnsp
 

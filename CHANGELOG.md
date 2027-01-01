@@ -17,6 +17,15 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 270101.1209
+- Notify when online: right-click a user for a tray note and a line in Chat when they come online
+- Search tab: Clear finished on the right-click menu
+- Backups every 3, 6, 9 or 12 hours, or days
+- Transfer history and stats are kept in RCseek.db (the old files are copied in on first start, then removed)
+- Transfers status shows "Closed" (hover for the full reason)
+- A rcseek.exe_ that isn't newer is removed at the update check
+- Minimize / X button: tray and taskbar in yellow
+
 ### 270101.0213
 - Notes, Search list, chat history, download history, search and filter history are kept in RCseek.db (the old files are copied in on first start, then removed)
 - Browse: double-click a file or folder that is still downloading to cancel it (Ctrl+Z brings it back)
