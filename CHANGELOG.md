@@ -343,6 +343,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCsum
 
+### 270101.0123
+- s again cancels keep open
+
 ### 261231.1910
 - s shows "stays open" at the end of the live line (scan, bar and /x), so you can see it took
 - The paused line lists s too: p continues, s keep open, q quit
