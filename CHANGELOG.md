@@ -139,6 +139,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 270101.0048
+- Pause line shows n skip
+
 ### 270101.0039
 - n skips the movie being remuxed (partial output deleted) and goes on to the next.
 
