@@ -17,6 +17,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 270101.0213
+- Notes, Search list, chat history, download history, search and filter history are kept in RCseek.db (the old files are copied in on first start, then removed)
+- Browse: double-click a file or folder that is still downloading to cancel it (Ctrl+Z brings it back)
+- Backups: Keep box (newest N, 0 = all) and Back up now
+- RCseek.db is a single file
+- A waiting rcseek.exe_ is checked for every half hour, like GitHub
+
 ### 261231.1215
 - Settings: Browse for the backup and download folders opens where you've typed (b: is the root of b:, a folder that isn't there yet opens at the nearest one that is)
 
