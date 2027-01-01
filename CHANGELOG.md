@@ -208,6 +208,9 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCmux
 
+### 270101.1819
+- + subtitle lines line up with the name after ->
+
 ### 270101.0100
 - MP4/MOV: track names and default flags are read, so SDH subtitles are picked
 
