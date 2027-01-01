@@ -17,6 +17,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 270101.1452
+- Live tab: Find (Ctrl+F), Pause, and why someone is still queued; When sorts newest first
+- Log shows newest first by default
+- Ask quiz in the Transfers right-click menu; quiz messages go out 20 to 30 seconds apart
+- Passing the quiz removes a chat that was only the quiz
+- A stalled or slow upload gets the slot back after 15 seconds when nobody else wants it; status says Stalled or Slow
+
 ### 270101.1419
 - Human check question is delivered again (the server drops messages with line breaks); ones that never arrived are sent again
 - Transfer status is one short word; hover for the reason and retry time
