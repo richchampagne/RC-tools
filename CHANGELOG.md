@@ -17,6 +17,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 270101.1908
+- Send a file...: right-click a person. They are asked first, and the files go after they reply yes.
+- Ask and send: right-click aborted or failed uploads in Transfers to ask, then offer them again.
+- Files are accepted from a person after you reply yes to their question, until RCseek closes.
+- Send them the list: message a person the files that were not sent.
+- F3 and Shift+F3 find the next and previous match in every Ctrl+F box.
+
 ### 270101.1827
 - Right-click a person: Allow without sharing (the human check and speed limit still apply)
 
