@@ -17,6 +17,10 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 
 ## RCseek
 
+### 270101.1918
+- Send now on many files no longer locks up the window: they go 20 at a time.
+- Files waiting their turn after Send now show "Sending next".
+
 ### 270101.1908
 - Send a file...: right-click a person. They are asked first, and the files go after they reply yes.
 - Ask and send: right-click aborted or failed uploads in Transfers to ask, then offer them again.
