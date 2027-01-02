@@ -8,6 +8,7 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 - [RCmux](#rcmux)
 - [RCsum](#rcsum)
 - [RCflac](#rcflac)
+- [RCsixel](#rcsixel)
 - [RCcopy](#rccopy)
 - [RCdel](#rcdel)
 - [RClnk](#rclnk)
@@ -739,6 +740,13 @@ Older entries are the highlights, gathered from the build notes, so not every bu
 - About 3 times faster encoding through smarter search pruning, multithreaded.
 - `/q` letter options like RCcopy (`/qefps`), and file names colored by result: green done, dark green already done, red bad.
 - Replaces the old flac2flac.cmd.
+
+---
+
+## RCsixel
+
+### 270102.0856
+- First version: shows a PNG as a small picture in the terminal (Sixel), for Windows Terminal 1.22 and newer.
 
 ---
 

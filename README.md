@@ -12,6 +12,7 @@ Most of the RC tools are written in **pure x64 assembly (NASM)**. There's no C r
 | [**RCdel**](#rcdel) | Multithreaded file and folder deleter | x64 assembly |
 | [**RClnk**](#rclnk) | Shortcut (.lnk) maker | x64 assembly |
 | [**RCflac**](#rcflac) | FLAC encoder / re-encoder with its own FLAC codec | x64 assembly |
+| [**RCsixel**](#rcsixel) | Shows a PNG as a small picture in the terminal | C, native Win32 |
 | [**RCseek**](#rcseek) | Soulseek client | C, native Win32 |
 | [**RCnsp**](#rcnsp) | Switch game cleaner, fixer, renamer and compressor | Python, one exe |
 
@@ -301,6 +302,22 @@ Roughly flac 1.5's `-8 -e -p -r 8` plus variable block sizes and exact final cos
 - **86 KB.**
 
 **Building:** NASM 2.16 and mingw-w64 `ld` and `windres`. The sources are `rcflac.asm` (front end, files, WAV, pipeline, threads, output), `enc.inc` (encoder and per-frame verify), `dec.inc` (decoder), `md5.inc`, `rcflac.rc` and `rcflac.ico`. The AVX-VNNI instruction is emitted as raw bytes by the `VDPW` macro, because NASM 2.16 can't encode it.
+
+---
+
+## RCsixel
+
+**Shows a PNG as a small picture right in the terminal.**
+
+- **Sixel graphics:** works in Windows Terminal 1.22 and newer (Preview and Canary), and other Sixel terminals.
+- **Reads any PNG:** 1 to 16 bits, gray, palette, color and alpha, interlaced too, with its own decoder.
+- **Fits the window:** scaled down to 400 pixels on the longest side (`/s:n` for another size), never enlarged.
+- **256 colors with dithering,** so photos stay smooth.
+- Big scans show in about a second.
+
+```
+rcsixel [/s:n] [/w] file.png
+```
 
 ---
 
